@@ -1,0 +1,78 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_27",
+      "name": "王丽",
+      "age": "17周岁",
+      "age_numeric": 17,
+      "gender": "女",
+      "occupation": "高三学生（上学期）",
+      "education": "高中在读",
+      "family_status": "家住成都郊县，与父母同住；父母很疼爱她，对她寄予厚望，也比较爱面子，亲戚家孩子学习都很好。初中时常和父母因想法不同激烈争吵，高二起懒得吵、几乎不跟父母说话，与父亲彼此疏远。此次是父亲打电话预约、父母陪同前来。",
+      "children": [],
+      "medical_history": "数月前在成都一家公立医院精神科就诊（约十分钟）被诊断为重度抑郁症并开了西药，父母担心副作用未让她服用，近半年一直在吃中药调理。从初二开始，一旦做不好事情就用刀割左手臂，留有淡淡疤痕。睡眠差、常做噩梦，情绪低落、浑身无力，经期腹痛；成绩下降、不想上学。曾流露轻生念头，需重点评估自伤自杀风险。未做量表评估，家族史不详。",
+      "language_features": "表情满不在乎，挑离咨询师最远的位置坐，眼睛一直不看人；声音很小，但讲症状时流畅得像背好的台词，几乎不用情绪词；被问到真实想法时会沉默或叹气，说'说了也白说'；被触动后会突然崩溃大哭。",
+      "main_problem": "高三上学期，她睡不好、常做噩梦、情绪低落、没力气，和班上同学关系不好，成绩下滑，越来越不想上学。她觉得班上几个爱议论人的同学在说她坏话，想转学、不想写作业，内心其实已不想参加高考，想去打工或上职校，但认定爱面子的父母绝对不会同意，也早已不和父母说话。自初二起有割手自伤的习惯，近来流露出轻生念头。",
+      "topic": "抑郁情绪",
+      "core_beliefs": [
+        "我不考大学，就是整个家的耻辱",
+        "我说什么爸妈都不会听，说了也白说",
+        "别人都在背后说我坏话"
+      ],
+      "growth_experiences": [
+        "小时候性格开朗、朋友多，和爸爸很亲，常拉着他的手玩；长大后父女之间越来越生疏，谁也不看谁。",
+        "初中时常因想法不同和父母激烈争吵，从初二开始一做不好事情就割手；高二学习压力大，与同学渐渐疏远，表姐对她说'你高考考不好就是整个家庭的耻辱'。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "高二时听到传话，说班上几个爱评论人的同学在议论她",
+          "conditional_assumptions": "如果有人在议论，那一定是在说我的坏话",
+          "compensatory_strategies": "不再和同学来往，下课趴在桌上，想转学、不想去学校",
+          "automatic_thoughts": "她们都看我不顺眼，在背后说我坏话。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "想跟父母说自己不想参加高考、想去打工或上职校，话到嘴边又咽了回去",
+          "conditional_assumptions": "只要我说不想读书，爸妈一定会坚决反对，说也没用",
+          "compensatory_strategies": "不说话、不理父母，用生病、症状加重来逃避上学，做不好事情就割手",
+          "automatic_thoughts": "绝对不会同意的，我说了也白说，只能一直这样下去。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "家庭聚会上，表姐当着她的面说'你高考考不好，就是整个家庭的耻辱'",
+          "conditional_assumptions": "如果我考不上大学，爸妈在亲戚朋友面前丢的脸都是我造成的",
+          "compensatory_strategies": "硬撑着去上学却完全学不进去，晚上睡不着时想用伤害自己来解脱",
+          "automatic_thoughts": "爸妈那么爱面子，我要是不上大学，全家都会因为我抬不起头。",
+          "cognitive_pattern": "Personalization"
+        }
+      ],
+      "core_demands": "（起初是父母要求来访）希望咨询师帮她找到办法把'不想参加高考、想去打工或上职校'的真实想法告诉父母，并被父母理解；缓解低落、失眠和噩梦；不再用割手和轻生念头来应对压力；修复和父亲之间的疏离。",
+      "first_talk": "我睡眠不好，经常做噩梦，情绪很低落，身上没力气，每个月经期肚子还疼，跟同学关系也不好，成绩下降了。",
+      "difficulty": "hard",
+      "distortion_types": [
+        "Mind Reading",
+        "Fortune Telling",
+        "Personalization"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 26,
+        "source_title": "重度抑郁症的高中女生",
+        "source_category": [
+          "抑郁症"
+        ],
+        "source_techniques": [
+          "家庭治疗"
+        ],
+        "inferred_fields": [
+          "name",
+          "language_features"
+        ],
+        "note": "原文由父亲预约、父母陪同，但实际接受咨询的是女儿，故以女儿为画像主体；原疗法为家庭治疗，咨询师关于'症状是对父母的抗议/继发获益'的推测未写入画像。"
+      }
+    }
+  ]
+}

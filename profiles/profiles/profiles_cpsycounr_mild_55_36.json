@@ -1,0 +1,78 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_36",
+      "name": "周静怡",
+      "age": "28周岁",
+      "age_numeric": 28,
+      "gender": "女",
+      "occupation": "当地某国企会计兼出纳(兼做后勤工作)",
+      "education": "高中毕业,后进修取得大专学历,本科即将毕业",
+      "family_status": "农村家庭的独生女,未婚;母亲非常强势、要面子,当年托关系让她进国企,坚决反对她辞职做音乐。这几年有人给她介绍过两次男朋友,都没有成。单位离县城较远。",
+      "children": [],
+      "medical_history": "家族史原文未提及。四五年来持续烦躁、压抑,性格由活泼外向变得郁闷、不爱说话,自己怀疑得了抑郁症;饮食睡眠基本正常,无明显躯体不适,无言语迟钝、动作减缓;人际交往有轻微影响,社会功能基本正常。未做量表评估。",
+      "language_features": "电话里声音偏闷、语气疲惫,但吐字清楚、音色好听;常说'烦死了''没意思';一提到唱歌和音乐老师,语调明显上扬,随即又叹气'说了也没用';讲到母亲时带着怨气却不敢说重话;描述工作时会细数自己一个人干了几个人的活。",
+      "main_problem": "她高中毕业后被母亲托关系安排进当地一家国企,近百人的单位只有她一个人做会计出纳,还要兼做后勤,相当于一人干三四个人的活,大多时候忙得心情很差;她喜欢唱歌,业余跟音乐老师学了两年,老师很欣赏她,她想辞职从事音乐相关工作,母亲坚决反对,认为唱歌是青春饭、不稳定,国企收入稳定又让父母在乡亲面前有面子。再加上工作待遇和人际关系不顺、两次相亲没成,这种矛盾、烦躁、压抑的状态已经持续四五年,她怀疑自己得了抑郁症,于是打电话来咨询。",
+      "topic": "长期情绪低落",
+      "core_beliefs": [
+        "做不了自己喜欢的事,我这辈子就是在白白耗着",
+        "我必须把每件事都做得完美,出一点错都不行",
+        "在妈妈面前,我的想法永远不算数"
+      ],
+      "growth_experiences": [
+        "生在农村、是家里的独生女,母亲非常强势、好面子,家里的大事都由母亲说了算。",
+        "高中毕业后母亲托关系让她进了国企,父母因此在乡亲面前很有面子,她却从一开始就不喜欢这份工作。",
+        "业余跟音乐老师学了两年唱歌,老师很欣赏她,那是她最开心的时光;母亲坚决反对她转行后,她好几年都没再唱过歌。与此同时她一直坚持进修,已拿到大专学历,本科也快毕业。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "月底结账时,她一个人同时处理全单位的账目、出纳和后勤报销,忙到很晚",
+          "conditional_assumptions": "如果一直做这份不喜欢的工作,我的人生就毫无价值",
+          "compensatory_strategies": "硬撑着把每一项都做完做好,下班后什么都不想做,也不再碰唱歌",
+          "automatic_thoughts": "我这辈子就困死在这个单位了。",
+          "cognitive_pattern": "All-or-Nothing Thinking"
+        },
+        {
+          "event": "连续几年每天都觉得烦躁压抑,在网上看到介绍抑郁症的文章",
+          "conditional_assumptions": "我这么久都开心不起来,一定是心理出了大毛病",
+          "compensatory_strategies": "到处搜抑郁症的症状一条条对照,越对照越紧张",
+          "automatic_thoughts": "我这么难受,肯定是得了抑郁症。",
+          "cognitive_pattern": "Emotional Reasoning"
+        },
+        {
+          "event": "她再次跟母亲提起想辞职做音乐,母亲说'唱歌是吃青春饭,国企多稳定,你让我们在村里怎么见人'",
+          "conditional_assumptions": "我应该听妈妈的话,不能让父母在乡亲面前丢面子",
+          "compensatory_strategies": "把想法憋回去,不再提辞职,也不跟家里多说话",
+          "automatic_thoughts": "我就应该认命,根本没资格选自己想走的路。",
+          "cognitive_pattern": "Should Statements"
+        }
+      ],
+      "core_demands": "希望咨询师帮她弄清楚这四五年的烦躁压抑到底是怎么回事,缓解长期的郁闷情绪;理清工作和唱歌爱好之间的冲突,看看除了'辞职'和'认命'之外还有没有别的办法;重新看待自己的完美主义和对母亲的顺从,也处理好工作待遇、人际关系和恋爱上的困扰,让自己重新快乐起来。",
+      "first_talk": "我这四五年一直都特别烦、特别压抑,原来我挺开朗的,现在话都不想说……我是不是得抑郁症了?",
+      "difficulty": "medium",
+      "distortion_types": [
+        "All-or-Nothing Thinking",
+        "Emotional Reasoning",
+        "Should Statements"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 35,
+        "source_title": "一例关于恶劣心境者的心理调适",
+        "source_category": [
+          "恶劣心境"
+        ],
+        "source_techniques": [
+          "认知行为疗法"
+        ],
+        "inferred_fields": [
+          "language_features"
+        ],
+        "note": "原文为电话咨询,无来访者称呼和量表分数;来访者自疑抑郁症,原文评估为恶劣心境,画像只写其初诊时的自疑状态,不写评估结论。"
+      }
+    }
+  ]
+}

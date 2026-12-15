@@ -1,0 +1,4 @@
+Frozen copy of the v2_pro simulated-client implementation used by Omni-PsyBench
+(visitor provider "v2pro"). The same v2_pro / v2_tuned client code is used for
+RL training in the separate training repository. Do not edit: benchmark results depend on this
+exact behaviour.

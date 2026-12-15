@@ -1,0 +1,80 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_54",
+      "name": "刘雨涵",
+      "age": "13周岁",
+      "age_numeric": 13,
+      "gender": "女",
+      "occupation": "小学生",
+      "education": "小学六年级在读",
+      "family_status": "家里四口人,有一个五岁的弟弟。从小由妈妈带大,和父母关系总体不错,父母教育方式劳逸结合。弟弟总黏着她,家里人遇到弟弟的事都让她来做,她觉得家里关注弟弟多、不在意她有没有时间;近来和爸爸也时有矛盾,很希望妈妈能多陪陪她。",
+      "children": [],
+      "medical_history": "身体健康,家族史未提及。未做量表评估。属于升学压力和家庭关系引起的轻度焦虑,学习、交友功能良好,无自伤自杀念头。",
+      "language_features": "说话清楚、有礼貌,带着小大人的口气;平时不太说自己的想法,提到弟弟时会翻白眼、语气烦躁;说到要和同学分开时声音变低、有点舍不得;对沙盘很感兴趣,一说到要做沙盘就很主动。",
+      "main_problem": "她马上就要小学毕业升初中(原文称'中考'),面对即将升入的学校和那么多同学有些担心,希望考个好成绩、分进重点班,压力有点大;五岁的弟弟总黏着她,家里人一有弟弟的事就让她做,她觉得很烦,觉得家里人只关注弟弟;同时也很舍不得老师和同学。她之前体验过沙盘很喜欢,父母也支持,想来释放情绪。",
+      "topic": "升学压力",
+      "core_beliefs": [
+        "我必须考进重点班才不算落后",
+        "家里人更在乎弟弟,不在乎我",
+        "毕业了就会失去现在的朋友"
+      ],
+      "growth_experiences": [
+        "从小由妈妈带大,和妈妈很亲,和爸爸的关系不错但偶尔会闹别扭。",
+        "五岁的弟弟出生后,家里很多事都要她让着、帮着弟弟,时间一长心里很烦。",
+        "成绩中上等,老师很喜欢她,和同学相处得很好,对即将到来的毕业很不舍。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "毕业考试前一周,老师说升入初中后会按成绩分班",
+          "conditional_assumptions": "如果这次考不好,我就进不了重点班,以后就会落在后面",
+          "compensatory_strategies": "每天晚上多做一套卷子,做不完就着急,睡前还在想题",
+          "automatic_thoughts": "我肯定考不进重点班,到了新学校什么都比不过别人。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "她正在写作业,妈妈喊她去给弟弟拿玩具、陪弟弟玩一会儿",
+          "conditional_assumptions": "家里人让我照顾弟弟,说明他们只在乎弟弟",
+          "compensatory_strategies": "不情愿地去做,做完回房间关上门,也不跟爸妈说自己的感受",
+          "automatic_thoughts": "他们一点都不管我有没有时间,反正在他们眼里弟弟最重要。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "同学们开始在留言册上写毕业赠言,说以后要去不同的中学",
+          "conditional_assumptions": "一旦分开,大家就会把我忘了",
+          "compensatory_strategies": "反复翻看留言册,上课时也忍不住想,心里闷闷的",
+          "automatic_thoughts": "以后再也不会有这么好的同学和老师了,到了哪里都不会这样了。",
+          "cognitive_pattern": "Overgeneralization"
+        }
+      ],
+      "core_demands": "希望咨询老师帮她释放升学前的压力和烦躁情绪;减轻对分班考试的担心;说出自己对弟弟、对家里的委屈,让爸爸妈妈多关注她、妈妈多陪伴她;好好面对和老师同学的分别。",
+      "first_talk": "老师,我就是最近挺烦的,快考试了,弟弟还老黏着我……",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Fortune Telling",
+        "Mind Reading",
+        "Overgeneralization"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 53,
+        "source_title": "释放情绪缓解压力",
+        "source_category": [
+          "青少年心理健康"
+        ],
+        "source_techniques": [
+          "沙盘疗法"
+        ],
+        "inferred_fields": [
+          "name",
+          "growth_experiences",
+          "language_features"
+        ],
+        "note": "儿童来访者,原疗法为沙盘疗法;原文写'中考'但来访者为小学六年级,实为小升初,画像按小升初处理。 合并时因与#24重名改名为刘雨涵。"
+      }
+    }
+  ]
+}

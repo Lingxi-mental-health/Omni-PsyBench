@@ -1,0 +1,282 @@
+{
+  "source_corpus_sha256": "2cefb1a1bb725d3d84f934e31fce673b8100163f5ae79b2f74ac0a485291d41d",
+  "published_corpus_sha256": "7e178f36036919defc27aefa6455200e50763d082a07d13096c328b76195125a",
+  "count": 30,
+  "difficulty_counts": {
+    "easy": 10,
+    "medium": 15,
+    "hard": 5
+  },
+  "profiles": [
+    {
+      "profile_id": "mom_5_1_2_06",
+      "selector": "mom/mom_5_1_2_06",
+      "file": "profiles_mom_5_1_2_06.json",
+      "difficulty": "medium",
+      "topic": "家庭经济负担",
+      "age": 29,
+      "occupation": "自由撰稿人（离职前为杂志编辑）"
+    },
+    {
+      "profile_id": "mom_8_2_3_03",
+      "selector": "mom/mom_8_2_3_03",
+      "file": "profiles_mom_8_2_3_03.json",
+      "difficulty": "hard",
+      "topic": "求助渠道与认知障碍",
+      "age": 41,
+      "occupation": "辽宁鞍山家政钟点工"
+    },
+    {
+      "profile_id": "mom_1_1_2_05",
+      "selector": "mom/mom_1_1_2_05",
+      "file": "profiles_mom_1_1_2_05.json",
+      "difficulty": "medium",
+      "topic": "焦虑相关症状",
+      "age": 35,
+      "occupation": "互联网公司后端程序员"
+    },
+    {
+      "profile_id": "mom_3_1_3_07",
+      "selector": "mom/mom_3_1_3_07",
+      "file": "profiles_mom_3_1_3_07.json",
+      "difficulty": "medium",
+      "topic": "职业发展压力",
+      "age": 33,
+      "occupation": "苏州制造业外企工艺工程师"
+    },
+    {
+      "profile_id": "mom_2_3_4_04",
+      "selector": "mom/mom_2_3_4_04",
+      "file": "profiles_mom_2_3_4_04.json",
+      "difficulty": "easy",
+      "topic": "孕产期社会角色与环境问题",
+      "age": 26,
+      "occupation": "长沙一家奶茶连锁店储备店长(产假将满)"
+    },
+    {
+      "profile_id": "mom_2_2_3_06",
+      "selector": "mom/mom_2_2_3_06",
+      "file": "profiles_mom_2_2_3_06.json",
+      "difficulty": "medium",
+      "topic": "孕产期抑郁成因",
+      "age": 33,
+      "occupation": "电子厂品质主管"
+    },
+    {
+      "profile_id": "mom_8_2_1_03",
+      "selector": "mom/mom_8_2_1_03",
+      "file": "profiles_mom_8_2_1_03.json",
+      "difficulty": "hard",
+      "topic": "求助渠道与认知障碍",
+      "age": 42,
+      "occupation": "河北某县城超市理货员"
+    },
+    {
+      "profile_id": "mom_4_1_3_05",
+      "selector": "mom/mom_4_1_3_05",
+      "file": "profiles_mom_4_1_3_05.json",
+      "difficulty": "easy",
+      "topic": "育儿负担",
+      "age": 38,
+      "occupation": "市税务局公务员"
+    },
+    {
+      "profile_id": "mom_7_3_1_06",
+      "selector": "mom/mom_7_3_1_06",
+      "file": "profiles_mom_7_3_1_06.json",
+      "difficulty": "hard",
+      "topic": "不健康的生活习惯",
+      "age": 30,
+      "occupation": "自由职业插画师"
+    },
+    {
+      "profile_id": "mom_6_2_3_01",
+      "selector": "mom/mom_6_2_3_01",
+      "file": "profiles_mom_6_2_3_01.json",
+      "difficulty": "easy",
+      "topic": "生理变化相关困扰",
+      "age": 29,
+      "occupation": "公办中学英语教师"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_50",
+      "selector": "mom/cpsycounr_mild_55_50",
+      "file": "profiles_cpsycounr_mild_55_50.json",
+      "difficulty": "medium",
+      "topic": "学校恐惧",
+      "age": 8,
+      "occupation": "小学生"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_32",
+      "selector": "mom/cpsycounr_mild_55_32",
+      "file": "profiles_cpsycounr_mild_55_32.json",
+      "difficulty": "medium",
+      "topic": "亲子关系",
+      "age": 14,
+      "occupation": "初二学生"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_46",
+      "selector": "mom/cpsycounr_mild_55_46",
+      "file": "profiles_cpsycounr_mild_55_46.json",
+      "difficulty": "medium",
+      "topic": "婚姻关系",
+      "age": 40,
+      "occupation": "个体经商"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_44",
+      "selector": "mom/cpsycounr_mild_55_44",
+      "file": "profiles_cpsycounr_mild_55_44.json",
+      "difficulty": "medium",
+      "topic": "自我价值感低",
+      "age": 31,
+      "occupation": "某公司客户接待专员"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_07",
+      "selector": "mom/cpsycounr_mild_55_07",
+      "file": "profiles_cpsycounr_mild_55_07.json",
+      "difficulty": "medium",
+      "topic": "职业挫折",
+      "age": 43,
+      "occupation": "县工业园一般干部(一个多月前任某乡镇党委书记,因安全生产事故被撤职)"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_13",
+      "selector": "mom/cpsycounr_mild_55_13",
+      "file": "profiles_cpsycounr_mild_55_13.json",
+      "difficulty": "medium",
+      "topic": "婚恋挫折与抑郁情绪",
+      "age": 31,
+      "occupation": "某公司职员"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_40",
+      "selector": "mom/cpsycounr_mild_55_40",
+      "file": "profiles_cpsycounr_mild_55_40.json",
+      "difficulty": "easy",
+      "topic": "人际交往",
+      "age": 40,
+      "occupation": "某公司文职人员"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_28",
+      "selector": "mom/cpsycounr_mild_55_28",
+      "file": "profiles_cpsycounr_mild_55_28.json",
+      "difficulty": "easy",
+      "topic": "职场焦虑",
+      "age": 45,
+      "occupation": "宁波某综合性医院护士(新病区骨干,负责带教新护士和科室业务学习)"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_16",
+      "selector": "mom/cpsycounr_mild_55_16",
+      "file": "profiles_cpsycounr_mild_55_16.json",
+      "difficulty": "medium",
+      "topic": "自卑与社交退缩",
+      "age": 19,
+      "occupation": "大一学生"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_22",
+      "selector": "mom/cpsycounr_mild_55_22",
+      "file": "profiles_cpsycounr_mild_55_22.json",
+      "difficulty": "easy",
+      "topic": "考试焦虑",
+      "age": 15,
+      "occupation": "初三学生"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_43",
+      "selector": "mom/cpsycounr_mild_55_43",
+      "file": "profiles_cpsycounr_mild_55_43.json",
+      "difficulty": "hard",
+      "topic": "精神分裂症康复期适应",
+      "age": 27,
+      "occupation": "验光师(原在北京一家眼镜店工作,一个月前发病后回家休养)"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_52",
+      "selector": "mom/cpsycounr_mild_55_52",
+      "file": "profiles_cpsycounr_mild_55_52.json",
+      "difficulty": "medium",
+      "topic": "抑郁情绪",
+      "age": 30,
+      "occupation": "培训机构教师"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_39",
+      "selector": "mom/cpsycounr_mild_55_39",
+      "file": "profiles_cpsycounr_mild_55_39.json",
+      "difficulty": "easy",
+      "topic": "考试焦虑",
+      "age": 18,
+      "occupation": "高三理科学生"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_38",
+      "selector": "mom/cpsycounr_mild_55_38",
+      "file": "profiles_cpsycounr_mild_55_38.json",
+      "difficulty": "easy",
+      "topic": "新生适应",
+      "age": 19,
+      "occupation": "某重点大学一年级学生"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_35",
+      "selector": "mom/cpsycounr_mild_55_35",
+      "file": "profiles_cpsycounr_mild_55_35.json",
+      "difficulty": "medium",
+      "topic": "情感挫折",
+      "age": 29,
+      "occupation": "某大学后勤技师"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_11",
+      "selector": "mom/cpsycounr_mild_55_11",
+      "file": "profiles_cpsycounr_mild_55_11.json",
+      "difficulty": "easy",
+      "topic": "求职与备考焦虑",
+      "age": 27,
+      "occupation": "待业（离职在家一段时间，正在找工作，同时通过网课备考）"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_23",
+      "selector": "mom/cpsycounr_mild_55_23",
+      "file": "profiles_cpsycounr_mild_55_23.json",
+      "difficulty": "medium",
+      "topic": "失恋",
+      "age": 22,
+      "occupation": "某大学历史系大三学生（住校）"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_36",
+      "selector": "mom/cpsycounr_mild_55_36",
+      "file": "profiles_cpsycounr_mild_55_36.json",
+      "difficulty": "medium",
+      "topic": "长期情绪低落",
+      "age": 28,
+      "occupation": "当地某国企会计兼出纳(兼做后勤工作)"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_54",
+      "selector": "mom/cpsycounr_mild_55_54",
+      "file": "profiles_cpsycounr_mild_55_54.json",
+      "difficulty": "easy",
+      "topic": "升学压力",
+      "age": 13,
+      "occupation": "小学生"
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_27",
+      "selector": "mom/cpsycounr_mild_55_27",
+      "file": "profiles_cpsycounr_mild_55_27.json",
+      "difficulty": "hard",
+      "topic": "抑郁情绪",
+      "age": 17,
+      "occupation": "高三学生（上学期）"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "mom_4_1_3_05",
+      "name": "孙晓娟",
+      "age": "38周岁",
+      "age_numeric": 38,
+      "gender": "女",
+      "occupation": "市税务局公务员",
+      "education": "本科",
+      "family_status": "丈夫是本市中学体育老师,时间较规律;儿子10岁读四年级,女儿4岁上幼儿园。一家四口住在沈阳自有的三居室,双方父母偶尔来帮忙。收入稳定、经济普通,家庭氛围融洽,但每年汇算清缴等业务高峰期她要连续加班一两个月。",
+      "children": [
+        {
+          "gender": "男",
+          "age": "10岁"
+        },
+        {
+          "gender": "女",
+          "age": "4岁"
+        }
+      ],
+      "medical_history": "家族史无特殊;本人体检正常,近一个月偶有紧张性头痛。SAS得分52,轻度焦虑;SDS得分49,未达抑郁临界,情绪总体平稳但自责感反复。",
+      "language_features": "谈吐平和、用词规矩,像在做工作汇报;说到孩子会自然地笑,但提到'加班季'三个字时会叹气、揉太阳穴;会主动问咨询师'您觉得我这算不算问题',在意自己的表现是否'合格'。",
+      "main_problem": "近一个多月进入业务高峰期,她天天加班,儿子的作业和女儿的睡前故事全落在丈夫身上,她开始内疚'孩子是不是觉得妈妈只关心工作',周末补偿式陪娃又累又烦躁,来咨询想在情绪变严重前调整。",
+      "topic": "育儿负担",
+      "core_beliefs": [
+        "妈妈的陪伴别人替代不了,爸爸带得再好也差一层",
+        "既然选了稳定工作,就更没有理由陪不好孩子",
+        "好妈妈应该情绪稳定,不该跟孩子发火"
+      ],
+      "growth_experiences": [
+        "在双职工家庭长大,母亲是纺织厂会计,忙起来顾不上她,她记得的都是父亲做饭的背影,由此认定'妈妈缺席孩子会记一辈子'。",
+        "考公上岸后一直被亲友夸'工作又稳又清闲',这让她在加班季的疲惫无处诉说——'说了也没人信'。",
+        "去年女儿在幼儿园学会一首儿歌,是跟着爸爸学的,她当时心里咯噔一下,觉得自己'被替代了'。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "加班回家,女儿已被丈夫哄睡,睡前故事又没轮上她讲",
+          "conditional_assumptions": "如果孩子的日常都由爸爸包了,妈妈就成了可有可无的人",
+          "compensatory_strategies": "再晚也进房间亲一下孩子,周末把两个孩子的活动排得满满当当",
+          "automatic_thoughts": "在孩子心里,我快变成一个影子妈妈了。",
+          "cognitive_pattern": "Magnification/Minimization"
+        },
+        {
+          "event": "周末补偿式陪娃,儿子磨蹭写作业,她忍不住吼了他",
+          "conditional_assumptions": "好不容易陪一次还发火,说明我连仅有的陪伴都搞砸了",
+          "compensatory_strategies": "事后道歉并加倍顺着孩子,晚上跟丈夫复盘'我今天是不是很凶'",
+          "automatic_thoughts": "我这种陪伴还不如不陪。",
+          "cognitive_pattern": "Should Statements"
+        }
+      ],
+      "core_demands": "希望在情绪问题变严重之前学会应对加班季的内疚感;想调整'爸爸带娃再好也不算数'的想法,真正放心地与丈夫分工;学习把周末陪伴安排得松弛一些,减少补偿心态带来的烦躁;掌握一两个缓解紧张性头痛和自责反刍的具体方法。",
+      "first_talk": "我这个情况可能不算严重哈,就是每年一到加班的时候,我就特别过意不去,总觉得欠孩子的。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Magnification/Minimization",
+        "Should Statements"
+      ]
+    }
+  ]
+}

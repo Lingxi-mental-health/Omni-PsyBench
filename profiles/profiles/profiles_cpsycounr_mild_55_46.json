@@ -1,0 +1,87 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_46",
+      "name": "孙秀梅",
+      "age": "40周岁",
+      "age_numeric": 40,
+      "gender": "女",
+      "occupation": "个体经商",
+      "education": "高中",
+      "family_status": "已婚,丈夫原是某学校副校长。三个多月前她发现丈夫与一名女同事出轨,一气之下吵到学校,事情公开后满城风雨,丈夫被组织调到别的单位,对出轨心怀愧疚,但对她的处理方式也不满。夫妻目前同住,关系僵持,育有一个上初中的女儿。",
+      "children": [
+        {
+          "gender": "女",
+          "age": "14岁"
+        }
+      ],
+      "medical_history": "体检(含生殖系统)无异常;家族史未提及。参考SDS量表评估排除抑郁症(原文未给出分值)。丈夫出轨后失眠、焦虑、郁闷三个多月,能正常经商,痛苦但可自我控制;对与丈夫的性生活存在回避和厌恶感。无自伤自杀念头,无精神病性症状。",
+      "language_features": "说话干脆、语气强势,习惯用'我这个人就是……'来定性;面对男性咨询师谈到性的问题时明显害羞,先绕着说'想挽回感情',兜了很多圈子才说出真实困扰;提到丈夫时会下意识皱眉、别过脸去,说到'脏'字时声音压低。",
+      "main_problem": "三个多月前她发现身为副校长的丈夫和女同事出轨,吵到学校弄得满城风雨,丈夫被调岗;此后她一直失眠、焦虑、郁闷。丈夫有性要求时,她不愿沟通也不愿过性生活,觉得丈夫很'脏',心里有阴影;她既想挽回这段婚姻,又过不了心里这道坎,终于鼓起勇气来求助。",
+      "topic": "婚姻关系",
+      "core_beliefs": [
+        "我这么能干、这么尽心,他就不该背叛我",
+        "被背叛过一次,这个人就再也干净不起来",
+        "家里的事都得我说了算,我不能输"
+      ],
+      "growth_experiences": [
+        "从小在传统家庭长大,做事能干、好强、执著,认定的事一定要做到底。",
+        "婚后一边经商一边操持家里,责任心强,家里大小事基本由她拿主意,丈夫常说她'太霸道'。",
+        "发现丈夫出轨后,她冲到学校当面吵闹,事情闹大后丈夫被调走,她既觉得解气,又隐约后悔让家丑传遍全城。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "深夜丈夫靠过来表示想亲热,她一下子僵住,把他推开",
+          "conditional_assumptions": "如果我一想到就恶心,就说明他确实已经脏了",
+          "compensatory_strategies": "找借口晚睡、跟女儿一起睡,尽量避免和丈夫单独待在卧室",
+          "automatic_thoughts": "我一碰他就想到那个女的,恶心,他就是脏。",
+          "cognitive_pattern": "Emotional Reasoning"
+        },
+        {
+          "event": "丈夫调到新单位后,每天下班回家沉着脸,很少和她说话",
+          "conditional_assumptions": "他出过一次轨,就再也不是原来那个人,这个婚姻已经被彻底毁了",
+          "compensatory_strategies": "冷着脸对他,用查手机、追问行踪来确认,吵完又一个人失眠",
+          "automatic_thoughts": "他已经背叛过我了,以前那些好全是假的。",
+          "cognitive_pattern": "All-or-Nothing Thinking"
+        },
+        {
+          "event": "和娘家姐妹聊起这件事,对方说'男人嘛,你也别太强势了'",
+          "conditional_assumptions": "我付出了这么多,他就应该一辈子对我忠诚,错只能在他",
+          "compensatory_strategies": "听不得任何'你也有问题'的说法,当场翻脸,回家后更加严厉地数落丈夫",
+          "automatic_thoughts": "我这么能干、这么顾家,他凭什么这么对我?他就不该这样。",
+          "cognitive_pattern": "Should Statements"
+        }
+      ],
+      "core_demands": "希望咨询师帮她缓解丈夫出轨后的失眠、焦虑和郁闷;理清自己在婚姻中的选择(放弃、包容还是僵持);处理'他已经脏了'的厌恶感和性方面的阴影;也看看自己在经营感情中的问题,学会和丈夫重新沟通,修复夫妻关系。",
+      "first_talk": "我今天来呢……主要是想问问,两口子出了点事,这感情还能不能挽回。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Emotional Reasoning",
+        "All-or-Nothing Thinking",
+        "Should Statements"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 45,
+        "source_title": "老公出轨后，不愿过性生活怎么办？",
+        "source_category": [
+          "性心理障碍"
+        ],
+        "source_techniques": [
+          "精神分析"
+        ],
+        "inferred_fields": [
+          "name",
+          "education",
+          "family_status",
+          "children",
+          "growth_experiences"
+        ],
+        "note": "原疗法为精神分析/空椅子技术,咨询师为男性;原文未提子女,补全为一个女儿;画像以来访者自身的痛苦和婚姻抉择为中心。"
+      }
+    }
+  ]
+}

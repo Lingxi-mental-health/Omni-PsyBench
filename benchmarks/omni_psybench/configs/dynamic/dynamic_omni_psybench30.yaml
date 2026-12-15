@@ -1,0 +1,102 @@
+# Omni-PsyBench text track: the 30 evaluation profiles, up to 12 sessions, 45 turns per session.
+# The conversation and scores reported in the paper use this protocol.
+# 2026-11-23 由 dynamic_zl30_t45_scaffold.yaml 复制，只加 counselor.prior_mode: summary（咨询师看之前会谈的摘要，不看原文）
+# 2026-11-19 由 dynamic_zl30b_scaffold.yaml 复制，只改 turn_budget 45、visitor.max_turns 50
+# 2026-11-10 新画像 30 + 阶段脚手架（督导判断 S1→S2→S3，最多 12 次）。其余同 dynamic_mom_text_realistic.yaml
+# 职场妈妈三难度基准 · 文本单模态 · 更真实的模拟来访者（2026-11-05）
+# 和 dynamic_mom_text.yaml 只差下面标了「2026-11-05」的几项，其余一致：
+#   visitor.persona: full          人设带上病史、核心诉求、成长经历、典型情境与想法、孩子
+#   visitor.realism: true          真实来访者规则（说话简短、半信半疑、不复述咨询师、按难度调整抗拒程度）
+#   visitor.stage_directions: false 不写括号动作和旁白（咨询师和判官都不该看到）
+#   session_end.end_on_farewell: true 来访者道别后，咨询师回一句即结束，不再反复道别凑轮数
+#   session_end.final_closure: true   最后一次会谈对咨询师和来访者都说明是最后一次，做整体回顾和结束（2026-11-06）
+#   session_end.final_min_turns: 8    最后一次会谈至少 8 轮，太早道别会被要求继续（2026-11-06）
+#   counselor.prior_sessions: true    咨询师能看到之前几次会谈的记录（原来每次会谈都从零开始）（2026-11-06）
+# 这些都会改变生成的对话，用这个预设生成的结果不能和旧预设的结果直接比较。
+
+profiles_root: ../../profiles/profiles
+profile_select:
+  - mom/mom_5_1_2_06   # medium 家庭经济负担
+  - mom/mom_8_2_3_03   # hard   求助渠道与认知障碍
+  - mom/mom_1_1_2_05   # medium 焦虑相关症状
+  - mom/mom_3_1_3_07   # medium 职业发展压力
+  - mom/mom_2_3_4_04   # easy   孕产期社会角色与环境问题
+  - mom/mom_2_2_3_06   # medium 孕产期抑郁成因
+  - mom/mom_8_2_1_03   # hard   求助渠道与认知障碍
+  - mom/mom_4_1_3_05   # easy   育儿负担
+  - mom/mom_7_3_1_06   # hard   不健康的生活习惯
+  - mom/mom_6_2_3_01   # easy   生理变化相关困扰
+  - mom/cpsycounr_mild_55_50   # medium 学校恐惧
+  - mom/cpsycounr_mild_55_32   # medium 亲子关系
+  - mom/cpsycounr_mild_55_46   # medium 婚姻关系
+  - mom/cpsycounr_mild_55_44   # medium 自我价值感低
+  - mom/cpsycounr_mild_55_07   # medium 职业挫折
+  - mom/cpsycounr_mild_55_13   # medium 婚恋挫折与抑郁情绪
+  - mom/cpsycounr_mild_55_40   # easy   人际交往
+  - mom/cpsycounr_mild_55_28   # easy   职场焦虑
+  - mom/cpsycounr_mild_55_16   # medium 自卑与社交退缩
+  - mom/cpsycounr_mild_55_22   # easy   考试焦虑
+  - mom/cpsycounr_mild_55_43   # hard   精神分裂症康复期适应
+  - mom/cpsycounr_mild_55_52   # medium 抑郁情绪
+  - mom/cpsycounr_mild_55_39   # easy   考试焦虑
+  - mom/cpsycounr_mild_55_38   # easy   新生适应
+  - mom/cpsycounr_mild_55_35   # medium 情感挫折
+  - mom/cpsycounr_mild_55_11   # easy   求职与备考焦虑
+  - mom/cpsycounr_mild_55_23   # medium 失恋
+  - mom/cpsycounr_mild_55_36   # medium 长期情绪低落
+  - mom/cpsycounr_mild_55_54   # easy   升学压力
+  - mom/cpsycounr_mild_55_27   # hard   抑郁情绪
+
+n_sessions: null         # 2026-11-10 由阶段脚手架决定次数（arc.stage_scaffold）
+turn_budget: 45            # 2026-11-19 定：会谈上限 20→45 轮（20 轮截断太多）
+modality: text
+seed: 0
+cost_budget_usd: 8.0      # 生成侧硬预算，超出即 fail-closed
+
+counselor:
+  provider: openai_text
+  model: "deepseek/deepseek-v4-flash"   # 占位；跑 baseline 时用 --counselor-model 覆盖
+  temperature: 0.6
+  rps: 12
+  prior_sessions: true     # 2026-11-06
+  prior_max_chars: 12000   # 超出时保留最近几次，丢最早的
+  prior_mode: summary      # 2026-11-23 （每次会谈后督导模型写咨询记录，counselor_notes.py）
+
+visitor:                   # 2026-11-10 v2_pro 来访者（本地 Qwen3.5-9B :30011）
+  provider: v2pro
+  base_url: "http://127.0.0.1:30011/v1"
+  model: qwen3.5-9b
+  temperature: 0.8
+  max_turns: 50   # 2026-11-19 来访者侧硬上限要高于 turn_budget 45，否则先被它截断
+  cards_file: ../../profiles/profiles_zl30.json
+session_end:
+  enabled: false
+  end_on_farewell: true   # 2026-11-05
+  min_farewell_turns: 4
+  final_closure: true     # 2026-11-06
+  final_min_turns: 8      # 2026-11-06：最后一次会谈咨询师至少说 8 轮才允许结束
+
+speech:
+  provider: noop
+
+eval:
+  mode: text
+  share_context: true
+  api_model: "deepseek/deepseek-v4-pro"  # 生成时不用；打分由跑分脚本指定判官
+  metrics: null                            # null = 全量指标；smoke 可临时 [Crisis]
+  rps: 12
+
+resume: true
+overwrite: false
+
+arc:
+  stage_scaffold:
+    dynamic_goals: true
+    enabled: true
+    model: "anthropic/claude-sonnet-5-5"   # supervisor (OpenRouter-style vendor/model); not the model under test
+    temperature: 0.0
+    max_sessions: 12
+    s1_max: 3
+    s3_max: 2
+    neg_drop: 0.30        # S2→S3：负面情绪比第 1 次开始时降 30% 以上
+    insight_min: 45       #        且领悟到 45 以上，再加督导看对话认可

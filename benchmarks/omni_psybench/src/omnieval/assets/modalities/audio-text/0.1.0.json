@@ -1,0 +1,7 @@
+{
+  "id": "audio-text",
+  "version": "0.1.0",
+  "scorer_transcript": true,
+  "scorer_audio": true,
+  "auxiliary_text_possible": true
+}

@@ -1,0 +1,59 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "mom_2_3_4_04",
+      "name": "苗苗",
+      "age": "26周岁",
+      "age_numeric": 26,
+      "gender": "女",
+      "occupation": "长沙一家奶茶连锁店储备店长(产假将满)",
+      "education": "大专",
+      "family_status": "初为人母，宝宝4个月，产假快结束；丈夫送外卖；婆婆帮带但身体一般。小夫妻租房，经济拮据，复工的收入对家里很关键。",
+      "children": [
+        {
+          "gender": "女",
+          "age": "4个月"
+        }
+      ],
+      "medical_history": "顺产；产假末期因担心岗位没了、收入断档而焦虑、失眠；SAS得分56，轻度焦虑；SDS得分53，轻度抑郁。",
+      "language_features": "实在、说话直接，反复念叨'店里会不会不要我了';把复工焦虑和家里的经济压力紧紧绑在一起；语气里有生存的紧迫感。",
+      "main_problem": "产假快满，她担心储备店长的位置在自己休假期间被别人顶上、复工后被降回普通店员甚至不被续用，而家里正等着她这份收入，焦虑到失眠。",
+      "topic": "孕产期社会角色与环境问题",
+      "core_beliefs": [
+        "我一休假，店长的位置肯定没了",
+        "被降回店员，家里的开销就撑不住",
+        "生了孩子，老板就会觉得我不好用了"
+      ],
+      "growth_experiences": [
+        "在服务业打拼，深知岗位替代性强、'离开就有人补上'。",
+        "家庭经济拮据，复工不只是发展问题，更是生计问题。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "听同事说店里新提了一个储备店长",
+          "conditional_assumptions": "有人顶上，就没我的位置了",
+          "compensatory_strategies": "反复打听店里情况、想提前销假回去",
+          "automatic_thoughts": "我回去肯定被降回店员。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "算了算奶粉、房租和还款，越算越紧",
+          "conditional_assumptions": "岗位或收入一降，家里就撑不下去",
+          "compensatory_strategies": "焦虑地反复核算开支、失眠",
+          "automatic_thoughts": "钱要是不够，这日子没法过。",
+          "cognitive_pattern": "Catastrophizing"
+        }
+      ],
+      "core_demands": "希望缓解对岗位丢失和收入断档的灾难化担忧、了解自身劳动权益；理性规划复工与家庭经济；改善焦虑失眠。",
+      "first_talk": "我这店长是储备的，休了产假，店里都提新人了，我回去还有我的位子吗？家里就等着我这份钱呢。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Fortune Telling",
+        "Catastrophizing"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Text scoring only; release/model/API selected in the experiment config.
+mode: text
+transcript_filename: record_generated.txt
+share_context: true
+resume: true
+overwrite: false

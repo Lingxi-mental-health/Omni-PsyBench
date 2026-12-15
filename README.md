@@ -1,0 +1,56 @@
+# Omni-PsyBench
+
+[English](README.md) · [简体中文](README_zh.md)
+
+Omni-PsyBench evaluates counseling across sessions using 30 simulated client profiles. The repository also includes the independent PsychEval scorer.
+
+## Installation and offline test
+
+Use Python 3.11 or later from the repository root. The offline test uses a synthetic fixture and requires no keys.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+pip install -e './benchmarks/omni_psybench[live,course,dotenv]'
+(cd benchmarks/omni_psybench && python -m omnieval.dynamic --config configs/dynamic/dynamic_smoke.yaml --run-dir ../../runs/dynamic_smoke)
+```
+
+Open `runs/dynamic_smoke/report.html` to check the pipeline. For live runs, export `COUNSELOR_MODEL`, the visitor endpoint and provider keys using [.env.example](.env.example). Review the supervisor and judge settings in the [protocol](benchmarks/omni_psybench/configs/dynamic/dynamic_omni_psybench30.yaml). Live calls may incur charges.
+
+## Evaluation
+
+### Omni-PsyBench
+
+```bash
+bash scripts/run_omni_psybench.sh
+```
+
+Each of the 30 simulated clients receives a course of up to 12 sessions with at most 45
+turns. A supervisor decides transitions and writes post-session summaries; the counselor
+sees summaries, never prior transcripts.
+
+| Phase | Metrics |
+|---|---|
+| S1 — conceptualization | WAI, TES, CCC-RS, goal formulation |
+| S2 — intervention | WAI, TES, CTRS |
+| S3 — consolidation | WAI, TES, goal attainment |
+
+`Overall` is the unweighted mean of S1–S3 on a 0–10 scale. CCC-RS, goal formulation, goal
+attainment, CCS-R, crisis handling, closure success, and client-side metrics are reported
+in separate columns and excluded from `Overall`.
+
+### PsychEval
+
+```bash
+bash scripts/run_psycheval.sh "/absolute/path/to/runner-output"
+```
+
+Up to 20 sessions of at most 45 turns, model-generated inter-session summaries, skill
+retrieval enabled, Gemini-3-Flash as the judge. The 100 evaluation profiles are the first 20
+by identifier from each of five schools. The pre-registered primary metric is the mean of
+the two client-side columns under error-corrected scoring.
+
+---
+
+[Omni-PsyBench](benchmarks/omni_psybench/README.md) · [Profiles](profiles/README.md) · [PsychEval](benchmarks/psycheval/README.md)

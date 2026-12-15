@@ -1,0 +1,2078 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "mom_5_1_2_06",
+      "name": "陈佩珊",
+      "age": "29周岁",
+      "age_numeric": 29,
+      "gender": "女",
+      "occupation": "自由撰稿人（离职前为杂志编辑）",
+      "education": "本科",
+      "family_status": "去年离异，独自抚养10个月大的女儿，前夫按月付抚养费但常拖延。租住成都近郊一居室，母亲从绵阳老家过来同住帮忙带娃。收入靠约稿，月入三千到八千不等，极不稳定，经济拮据。",
+      "children": [
+        {
+          "gender": "女",
+          "age": "10个月"
+        }
+      ],
+      "medical_history": "家族无特殊病史；本人产后腱鞘炎。SAS得分57，轻度焦虑偏高；SDS得分58，轻度抑郁。",
+      "language_features": "书面语和口语混杂，善于精确描述情绪（'那种感觉像稿费到账提示音永远不会响'）；说到前夫拖欠抚养费时语调变冷、言简意赅；哄不住孩子的挫败提得多，谈自己身体状况则一带而过。",
+      "main_problem": "近两个月来，因带娃只能碎片化接稿，收入比孕前做编辑时少了一半多，两家长期合作的公众号又缩减了约稿，她反复担忧'自由职业+单亲'撑不起女儿的将来，写稿时频频卡壳。",
+      "topic": "家庭经济负担",
+      "core_beliefs": [
+        "收入不稳定的妈妈给不了孩子安稳的家",
+        "我当初选择离婚和自由职业，就没资格喊难",
+        "只要我停止接稿，就会被这个行业忘掉"
+      ],
+      "growth_experiences": [
+        "父亲常年酗酒，母亲靠缝纫养家，她靠写作特长获得自信，大学开始给杂志投稿养活自己。",
+        "婚内发现前夫赌博欠债，果断离婚，当时挺着孕肚搬家，亲戚都说她'太冲动'，她一直想证明自己选对了。",
+        "产后重拾撰稿，发现行情下滑、千字稿费不升反降，而女儿的开销逐月上涨。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "合作两年的公众号编辑说'下季度选题缩减，先暂停合作'",
+          "conditional_assumptions": "只要我停止接稿，就会被这个行业忘掉",
+          "compensatory_strategies": "熬夜海投选题给十几个新号，压低报价接单",
+          "automatic_thoughts": "我的名字很快就没人记得了。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "前夫的抚养费又晚了半个月，女儿恰好要打自费疫苗",
+          "conditional_assumptions": "收入不稳定的妈妈给不了孩子安稳的家",
+          "compensatory_strategies": "自己垫钱不催前夫，转头把午饭换成馒头咸菜",
+          "automatic_thoughts": "女儿跟着我注定要吃苦。",
+          "cognitive_pattern": "Labeling"
+        },
+        {
+          "event": "母亲念叨'当初听我的找个班上就好了'",
+          "conditional_assumptions": "我当初选择离婚和自由职业，就没资格喊难",
+          "compensatory_strategies": "把委屈写进备忘录从不发出去，对母亲报喜不报忧",
+          "automatic_thoughts": "现在的困境全是我自己一步步选出来的。",
+          "cognitive_pattern": "Personalization"
+        }
+      ],
+      "core_demands": "希望缓解对收入断流的持续恐慌，恢复写作时的专注力。想学会区分'现实的财务风险'和'灾难化的想象'，制定一份带缓冲的收入规划（比如稳定专栏+弹性约稿）。也希望处理'不敢向前夫催讨抚养费'背后的自责感，练习为自己和女儿正当争取。",
+      "first_talk": "我以前靠文字吃饭挺骄傲的，现在打开文档，满脑子都是这篇稿子值多少钱。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Fortune Telling",
+        "Labeling",
+        "Personalization"
+      ]
+    },
+    {
+      "profile_id": "mom_8_2_3_03",
+      "name": "关秀兰",
+      "age": "41周岁",
+      "age_numeric": 41,
+      "gender": "女",
+      "occupation": "辽宁鞍山家政钟点工",
+      "education": "初中",
+      "family_status": "离异五年，独自抚养15岁的儿子，前夫抚养费时给时不给。娘俩住在她父母留下的老楼一居室，儿子睡里屋她睡客厅折叠床。靠做钟点工和周末帮饭店择菜维生，经济拮据，最怕孩子学校收费通知。",
+      "children": [
+        {
+          "gender": "男",
+          "age": "15岁"
+        }
+      ],
+      "medical_history": "父亲生前有酒精依赖；本人有慢性胃炎、腰肌劳损。SAS得分63，中度焦虑；SDS得分68，中度抑郁情绪。",
+      "language_features": "东北口音重，嗓门不小但内容自贬，'俺们这种人'是口头禅。说到儿子成绩会往前倾身子，说到自己就摆手'我不算事儿'。手上老茧明显，坐着时习惯搓膝盖，眼圈常年发暗。",
+      "main_problem": "近一年多情绪越来越沉，干活提不起劲、夜里三四点就醒，总觉得'活着就是熬'；社区医生早就建议她看心理科，她一打听咨询一次三四百，等于她擦三天玻璃的工钱，硬拖了一年，先后靠止痛片、跳广场舞、找姐妹打麻将扛着，这次是社区公益低价咨询名额轮到她才肯来。",
+      "topic": "求助渠道与认知障碍",
+      "core_beliefs": [
+        "俺们穷人的命就是熬，谈心那是有钱人的讲究",
+        "钱必须一分不差地留给儿子念书",
+        "我要是垮了，这个家就彻底完了"
+      ],
+      "growth_experiences": [
+        "在鞍山工人家庭长大，父亲酗酒打骂母亲，母亲一辈子忍气吞声，她学会的第一件事就是'忍'。",
+        "早年在纺织厂上班后来下岗，摆过地摊、看过锅炉，日子再难也没跟人张过口，觉得求人丢份儿。",
+        "离婚时前夫说'你挣那点钱养不活孩子'，她憋着一口气打三份工，把儿子成绩供到年级前列，自己却越来越撑不动。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "社区医生建议她看心理科，她回家查到咨询一次380元",
+          "conditional_assumptions": "如果这钱花在我身上，儿子的补课费就得砍掉",
+          "compensatory_strategies": "把号码抄在挂历背面'以后再说'，多接了一户擦玻璃的活",
+          "automatic_thoughts": "三百八，够孩子两星期伙食了，我遭这罪算啥。",
+          "cognitive_pattern": "Magnification/Minimization"
+        },
+        {
+          "event": "夜里醒来盯着天花板，想到儿子马上中考、自己腰越来越差",
+          "conditional_assumptions": "只要我还能动，就不许自己歇着",
+          "compensatory_strategies": "天不亮就起来给儿子熬粥、多做一单保洁",
+          "automatic_thoughts": "我这身子要是撂倒了，孩子连高中都上不起。",
+          "cognitive_pattern": "Catastrophizing"
+        },
+        {
+          "event": "麻将桌上姐妹说她'你就是想不开，穷讲究啥心理'",
+          "conditional_assumptions": "大家都这么过来的，我难受就是我事儿多",
+          "compensatory_strategies": "跟着笑'可不是咋的'，回家蒙被子掉眼泪",
+          "automatic_thoughts": "俺就是个干活的命，还整出心理病了，让人笑话。",
+          "cognitive_pattern": "Labeling"
+        }
+      ],
+      "core_demands": "希望先把长期低落和早醒缓一缓，让白天有力气干活；想在咨询里学会不把每一分花在自己身上的钱都当罪过，能接受公益或低价的持续帮助；也希望聊聊怎么跟青春期儿子相处，不把苦水和牺牲感压到孩子身上。",
+      "first_talk": "大夫，跟你说实话，要不是社区这回不要啥钱，俺这辈子都舍不得为自个儿花这份钱。",
+      "difficulty": "hard",
+      "distortion_types": [
+        "Magnification/Minimization",
+        "Catastrophizing",
+        "Labeling"
+      ]
+    },
+    {
+      "profile_id": "mom_1_1_2_05",
+      "name": "华文婧",
+      "age": "35周岁",
+      "age_numeric": 35,
+      "gender": "女",
+      "occupation": "互联网公司后端程序员",
+      "education": "硕士",
+      "family_status": "已婚,丈夫是同行程序员,两人在杭州背着较高的房贷。大女儿7岁读二年级,小儿子3岁上托班,公婆从北方老家过来同住帮忙带娃。双职工收入可观但月供和教育支出大,经济中上偏紧;婆媳育儿观念差异明显,丈夫习惯'和稀泥'。",
+      "children": [
+        {
+          "gender": "女",
+          "age": "7岁"
+        },
+        {
+          "gender": "男",
+          "age": "3岁"
+        }
+      ],
+      "medical_history": "家族史无特殊;本人颈椎病、干眼症;近三个月入睡困难,靠褪黑素。SAS得分59,轻度焦虑偏重;SDS得分52,轻度抑郁边缘。",
+      "language_features": "用词理性,爱打比方,'我的情绪就像内存泄漏,平时没事,一到晚上就崩';语气克制但描述冲突时握拳;自嘲'代码可以debug,家里这套系统我debug不了';回避直接评价婆婆,用'长辈'指代。",
+      "main_problem": "近三个月版本连着上线,她白天憋着一肚子火应付需求变更,晚上回家看到婆婆给儿子喂饭、追着穿衣就烦乱,忍不住阴阳怪气,再因为丈夫不表态而爆发。",
+      "topic": "焦虑相关症状",
+      "core_beliefs": [
+        "35岁的女程序员没有犯错的余地",
+        "孩子的习惯被惯坏了,以后要花十倍代价纠正",
+        "我在这个家里的意见永远排在最后"
+      ],
+      "growth_experiences": [
+        "小城教师家庭出身,母亲以严格著称,她从小'被纠正',也内化了'看见问题就必须立刻纠正'。",
+        "研究生毕业进大厂,亲历两轮裁员,组里35岁以上的女性只剩她一个,'年龄'成了悬着的剑。",
+        "生二胎后请公婆来帮忙,育儿方式冲突不断,一次她纠正喂饭问题,婆婆当场落泪,丈夫怪她'不懂感恩',她从此把不满憋成暗火。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "深夜排查线上故障到一点,早上七点儿子哭闹着不肯自己穿鞋,婆婆边帮穿边说'孩子还小'",
+          "conditional_assumptions": "问题不立刻纠正,以后要花十倍代价",
+          "compensatory_strategies": "当场黑脸夺过鞋要儿子自己穿,儿子哭得更凶,婆婆抹泪,她摔门上班",
+          "automatic_thoughts": "再这样惯下去,这孩子就废了,没人管我只能当恶人。",
+          "cognitive_pattern": "Catastrophizing"
+        },
+        {
+          "event": "绩效沟通时主管提到'你最近响应变慢了',让她注意状态",
+          "conditional_assumptions": "35岁的女程序员没有犯错的余地",
+          "compensatory_strategies": "把手机消息提醒全开,半夜也秒回工作群,烦躁值越来越高",
+          "automatic_thoughts": "这是在给裁我做铺垫,下一个名单肯定有我。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "她跟丈夫提'让爸妈回老家,我们请育儿嫂',丈夫说'再说吧,别折腾'",
+          "conditional_assumptions": "我在这个家里的意见永远排在最后",
+          "compensatory_strategies": "不再提,转而在琐事上挑丈夫毛病,两人冷战一周",
+          "automatic_thoughts": "他永远站在他妈那边,我说什么都没用。",
+          "cognitive_pattern": "Overgeneralization"
+        }
+      ],
+      "core_demands": "希望处理'白天憋、晚上炸'的情绪模式,找到日间及时释放的办法;想区分育儿分歧里'原则问题'和'可以放过的问题',减少全线开战;希望学习推动丈夫共同面对婆媳议题的沟通策略,而不是独自较劲;也想缓解裁员焦虑带来的过度警觉和睡眠问题。",
+      "first_talk": "我感觉自己像一直在超频运行,风扇狂转那种,回到家谁碰一下就死机蓝屏,冲人发火。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Catastrophizing",
+        "Fortune Telling",
+        "Overgeneralization"
+      ]
+    },
+    {
+      "profile_id": "mom_3_1_3_07",
+      "name": "罗丹",
+      "age": "33周岁",
+      "age_numeric": 33,
+      "gender": "女",
+      "occupation": "苏州制造业外企工艺工程师",
+      "education": "本科",
+      "family_status": "已婚,丈夫原是销售,去年起全职在家带2岁的儿子,计划孩子入园后再复出。住园区附近自购两居室,月供中等,单收入后经济普通偏紧;夫妻分工明确,但她成了家里唯一的收入来源。",
+      "children": [
+        {
+          "gender": "男",
+          "age": "2岁"
+        }
+      ],
+      "medical_history": "家族无精神疾病史;产后甲状腺功能减退服优甲乐,近两个月复查偏高波动。SAS得分58,轻度偏上焦虑;SDS得分55,轻度抑郁,以担忧、胸口发紧为主。",
+      "language_features": "工程师式的谨慎,说话先想后说,爱画流程图式的比喻,'相当于''等效于'挂嘴边;说到被调岗会摩挲工牌;不习惯谈感受,被问'你难过吗'会先分析'这个应该算焦虑'。",
+      "main_problem": "近三个月来,她休完产假回厂,发现自己负责的产线完成了智能化改造,原岗位并入新的自动化组,她被调去写工艺文档,新组长比她小五岁;她觉得技术断层追不上了,又不敢动,因为全家指着她的工资和五险。",
+      "topic": "职业发展压力",
+      "core_beliefs": [
+        "工程师两年不碰产线,技术就等效于清零",
+        "我是家里唯一的现金流,任何职业风险都不能冒",
+        "被调去写文档,相当于被贴上了'二线'的标签"
+      ],
+      "growth_experiences": [
+        "从技校老师家庭长大,笃信'一技傍身',大学选了工艺专业,入职八年靠改善提案拿过厂级奖。",
+        "怀孕后期主动申请调离有噪音的产线,当时觉得理所应当,回来才意识到'离开容易回去难'。",
+        "与丈夫商定他全职带娃时,她拍胸口说'技术工种稳',现在这句话成了她夜里反刍的心结。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "新组长开会讲新产线参数,她有两个术语没听懂,没敢当场问",
+          "conditional_assumptions": "当众暴露不懂,别人就会坐实我'跟不上了'",
+          "compensatory_strategies": "散会后偷偷查资料到半夜,把儿子哄睡后再学两小时自动化课程",
+          "automatic_thoughts": "我的技术已经清零了。",
+          "cognitive_pattern": "All-or-Nothing Thinking"
+        },
+        {
+          "event": "季度绩效面谈,主管说'文档岗也很重要,你先稳一稳'",
+          "conditional_assumptions": "让你'稳一稳'就是委婉地告诉你没有上升空间了",
+          "compensatory_strategies": "回家不敢跟丈夫说,只说'一切正常',一个人翻招聘软件又不敢投",
+          "automatic_thoughts": "等儿子上幼儿园那天,说不定我先被优化了。",
+          "cognitive_pattern": "Fortune Telling"
+        }
+      ],
+      "core_demands": "希望咨询师帮她缓解胸口发紧和夜间反刍;把'技术清零'的绝对判断改成对差距的具体评估,制定追赶新产线知识的现实计划;练习跟丈夫坦诚谈家庭财务和她的压力,而不是独自扛着'我说过技术稳'的面子;学会在新组里主动提问和争取轮岗机会。",
+      "first_talk": "打个比方,我就像一台停机两年的设备,重新上电以后,系统全升级了,就我还是老版本。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "All-or-Nothing Thinking",
+        "Fortune Telling"
+      ]
+    },
+    {
+      "profile_id": "mom_2_3_4_04",
+      "name": "苗苗",
+      "age": "26周岁",
+      "age_numeric": 26,
+      "gender": "女",
+      "occupation": "长沙一家奶茶连锁店储备店长(产假将满)",
+      "education": "大专",
+      "family_status": "初为人母，宝宝4个月，产假快结束；丈夫送外卖；婆婆帮带但身体一般。小夫妻租房，经济拮据，复工的收入对家里很关键。",
+      "children": [
+        {
+          "gender": "女",
+          "age": "4个月"
+        }
+      ],
+      "medical_history": "顺产；产假末期因担心岗位没了、收入断档而焦虑、失眠；SAS得分56，轻度焦虑；SDS得分53，轻度抑郁。",
+      "language_features": "实在、说话直接，反复念叨'店里会不会不要我了';把复工焦虑和家里的经济压力紧紧绑在一起；语气里有生存的紧迫感。",
+      "main_problem": "产假快满，她担心储备店长的位置在自己休假期间被别人顶上、复工后被降回普通店员甚至不被续用，而家里正等着她这份收入，焦虑到失眠。",
+      "topic": "孕产期社会角色与环境问题",
+      "core_beliefs": [
+        "我一休假，店长的位置肯定没了",
+        "被降回店员，家里的开销就撑不住",
+        "生了孩子，老板就会觉得我不好用了"
+      ],
+      "growth_experiences": [
+        "在服务业打拼，深知岗位替代性强、'离开就有人补上'。",
+        "家庭经济拮据，复工不只是发展问题，更是生计问题。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "听同事说店里新提了一个储备店长",
+          "conditional_assumptions": "有人顶上，就没我的位置了",
+          "compensatory_strategies": "反复打听店里情况、想提前销假回去",
+          "automatic_thoughts": "我回去肯定被降回店员。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "算了算奶粉、房租和还款，越算越紧",
+          "conditional_assumptions": "岗位或收入一降，家里就撑不下去",
+          "compensatory_strategies": "焦虑地反复核算开支、失眠",
+          "automatic_thoughts": "钱要是不够，这日子没法过。",
+          "cognitive_pattern": "Catastrophizing"
+        }
+      ],
+      "core_demands": "希望缓解对岗位丢失和收入断档的灾难化担忧、了解自身劳动权益；理性规划复工与家庭经济；改善焦虑失眠。",
+      "first_talk": "我这店长是储备的，休了产假，店里都提新人了，我回去还有我的位子吗？家里就等着我这份钱呢。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Fortune Telling",
+        "Catastrophizing"
+      ]
+    },
+    {
+      "profile_id": "mom_2_2_3_06",
+      "name": "郑蕾",
+      "age": "33周岁",
+      "age_numeric": 33,
+      "gender": "女",
+      "occupation": "电子厂品质主管",
+      "education": "大专",
+      "family_status": "再婚重组家庭,与前夫的女儿10岁读小学四年级随她生活,与现任丈夫的儿子5个月;丈夫在同城做设备销售,常出差。一家四口住在佛山按揭的三居室,经济普通,女儿最近变得沉默,她心里发慌。",
+      "children": [
+        {
+          "gender": "女",
+          "age": "10岁"
+        },
+        {
+          "gender": "男",
+          "age": "5个月"
+        }
+      ],
+      "medical_history": "家族无精神疾病史;剖宫产,刀口恢复好,哺乳期,产后腰肌劳损。SAS得分58,轻度焦虑;SDS得分61,轻度偏重抑郁,以易激惹、对大女儿愧疚反刍为主。",
+      "language_features": "干练直接,带着车间管理者的利落;说到大女儿时语速明显放慢、反复措辞;会突然红眼眶又硬生生忍回去,说'没事,继续';不愿多谈前一段婚姻。",
+      "main_problem": "产后五个月来她情绪忽高忽低,对大女儿的作业问题一点就炸,吼完看见女儿不吭声就整夜懊悔,近两个月女儿越来越沉默,她认定'孩子是被我毁的'。",
+      "topic": "孕产期抑郁成因",
+      "core_beliefs": [
+        "女儿经历了父母离婚,我必须补偿她,不能再让她受一点伤",
+        "女儿的任何变化,根源都在我身上",
+        "重组家庭的妈妈要是情绪不稳,这个家马上就散"
+      ],
+      "growth_experiences": [
+        "老家在湖南农村,中专毕业南下进厂,从流水线做到品质主管,信'问题都能追到根因'。",
+        "第一段婚姻因前夫赌博结束,离婚时她答应女儿'妈妈以后只对你好'。",
+        "再婚生子后精力被婴儿占满,她发现自己对女儿的耐心断崖式下跌,恐慌感越来越强。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "辅导女儿作业时儿子哭了,她冲女儿吼'这么简单都不会',女儿低头不说话",
+          "conditional_assumptions": "女儿变沉默,一定是因为我吼了她、我又生了弟弟",
+          "compensatory_strategies": "第二天买礼物补偿,偷看女儿日记想确认她恨不恨自己",
+          "automatic_thoughts": "她变成这样,全是我造成的。",
+          "cognitive_pattern": "Personalization"
+        },
+        {
+          "event": "夜里喂完奶心口烦得发慌,白天在车间对下属报表也压不住火",
+          "conditional_assumptions": "我心里这么烦,说明这个家已经出大问题了",
+          "compensatory_strategies": "给自己列'情绪不许爆'的规矩,爆了就罚自己不睡午觉干家务",
+          "automatic_thoughts": "烦成这样,肯定是日子真的过不下去了。",
+          "cognitive_pattern": "Emotional Reasoning"
+        },
+        {
+          "event": "丈夫出差回来说'家里挺好的呀',她想到自己白天刚发过一次火",
+          "conditional_assumptions": "只要我有一次没稳住情绪,'好妈妈、好妻子'就整个不成立",
+          "compensatory_strategies": "在丈夫面前只报平安,独自消化所有烦躁,越憋越炸",
+          "automatic_thoughts": "他要是知道我吼了女儿,就不会说这个家好了——我要么全做好,要么就是失败。",
+          "cognitive_pattern": "All-or-Nothing Thinking"
+        }
+      ],
+      "core_demands": "希望咨询师帮她把产后激素波动、睡眠不足和'我毁了女儿'的想法拆开来看,减少灾难化的自责。想学习对大女儿发火前的刹车技术和事后修复关系的沟通方式。也希望讨论怎么向丈夫求助,而不是独自扛整个重组家庭。",
+      "first_talk": "我不怕吃苦,厂里再难的问题我都能追到根因,可我女儿现在不跟我说话了,这个问题我追不动。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Personalization",
+        "Emotional Reasoning",
+        "All-or-Nothing Thinking"
+      ]
+    },
+    {
+      "profile_id": "mom_8_2_1_03",
+      "name": "王秀兰",
+      "age": "42周岁",
+      "age_numeric": 42,
+      "gender": "女",
+      "occupation": "河北某县城超市理货员",
+      "education": "初中",
+      "family_status": "丈夫常年在天津工地打工，一两个月回家一次。大儿子15岁读初三成绩下滑，小女儿9岁读三年级，平时她一人带两个孩子，住在县城自建房，和公公一个院。家庭经济拮据，靠她的工资和丈夫寄回的钱过活。",
+      "children": [
+        {
+          "gender": "男",
+          "age": "15岁"
+        },
+        {
+          "gender": "女",
+          "age": "9岁"
+        }
+      ],
+      "medical_history": "父亲因脑梗去世；本人有慢性胃炎，长期胃口差。SAS得分63，中度焦虑；SDS得分66，中度抑郁。",
+      "language_features": "说话声音低、语速慢，方言重，常长时间沉默后叹气。谈到儿子成绩会用手背抹眼角。对'心理''抑郁'这些词很陌生，会问'这算病吗'。全程攥着衣角。",
+      "main_problem": "近半年整宿睡不着、吃不下饭、干活没力气，总觉得胸口压着东西。她先后去县医院看了消化科和心内科，做了胃镜和心电图都说没大事，前后折腾了四个多月，直到心内科大夫说'你这可能是心情的病，市里医院能看'，她才知道还有'心理科'这回事。",
+      "topic": "求助渠道与认知障碍",
+      "core_beliefs": [
+        "心里难受不是病，是命苦",
+        "当妈的垮了，这个家就散了",
+        "花钱看'心情'对不起在外面卖力气的丈夫"
+      ],
+      "growth_experiences": [
+        "在农村长大，母亲操劳一生从不喊苦，她从小被教育'女人就是熬'。",
+        "婚后丈夫外出打工，她独自撑起老人孩子十几年，从没为自己看过一次病，都是小病拖大病扛。",
+        "去年娘家弟弟出车祸她垫了钱，家里更紧，儿子又逢中考，压力接连压过来。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "胃镜、心电图都正常，大夫说'没大事'，她反而更慌了",
+          "conditional_assumptions": "查不出来的病才是要命的病",
+          "compensatory_strategies": "又挂了一次消化科，换个大夫再查一遍",
+          "automatic_thoughts": "肯定是得了查不出来的绝症。",
+          "cognitive_pattern": "Catastrophizing"
+        },
+        {
+          "event": "大夫说'这是心情的病'，让她去市里看心理科",
+          "conditional_assumptions": "心情算什么病，是我自己没本事想开",
+          "compensatory_strategies": "回家谁也没告诉，拖了一个月才在女儿班主任帮忙下预约",
+          "automatic_thoughts": "让人知道我看这个，会说我疯了。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "儿子月考又退步，冲她喊'你烦不烦'",
+          "conditional_assumptions": "孩子学不好都是因为我没把家撑好",
+          "compensatory_strategies": "更早起做饭、揽下所有家务，夜里偷偷哭",
+          "automatic_thoughts": "都怪我这个当妈的不中用。",
+          "cognitive_pattern": "Personalization"
+        }
+      ],
+      "core_demands": "希望先弄明白自己这些身体难受'到底是不是病、能不能治好'；学会不把儿子的成绩都揽到自己身上；改善睡眠和胃口；也想让咨询师告诉她，像她这样的情况以后该去哪儿看、要不要吃药、县里有没有更方便的地方，别再像前几个月那样白花冤枉钱。",
+      "first_talk": "大夫……我这毛病看了四个月了，胃也查了心也查了，人家说让我上这儿来，我这到底是啥病啊?",
+      "difficulty": "hard",
+      "distortion_types": [
+        "Catastrophizing",
+        "Mind Reading",
+        "Personalization"
+      ]
+    },
+    {
+      "profile_id": "mom_4_1_3_05",
+      "name": "孙晓娟",
+      "age": "38周岁",
+      "age_numeric": 38,
+      "gender": "女",
+      "occupation": "市税务局公务员",
+      "education": "本科",
+      "family_status": "丈夫是本市中学体育老师,时间较规律;儿子10岁读四年级,女儿4岁上幼儿园。一家四口住在沈阳自有的三居室,双方父母偶尔来帮忙。收入稳定、经济普通,家庭氛围融洽,但每年汇算清缴等业务高峰期她要连续加班一两个月。",
+      "children": [
+        {
+          "gender": "男",
+          "age": "10岁"
+        },
+        {
+          "gender": "女",
+          "age": "4岁"
+        }
+      ],
+      "medical_history": "家族史无特殊;本人体检正常,近一个月偶有紧张性头痛。SAS得分52,轻度焦虑;SDS得分49,未达抑郁临界,情绪总体平稳但自责感反复。",
+      "language_features": "谈吐平和、用词规矩,像在做工作汇报;说到孩子会自然地笑,但提到'加班季'三个字时会叹气、揉太阳穴;会主动问咨询师'您觉得我这算不算问题',在意自己的表现是否'合格'。",
+      "main_problem": "近一个多月进入业务高峰期,她天天加班,儿子的作业和女儿的睡前故事全落在丈夫身上,她开始内疚'孩子是不是觉得妈妈只关心工作',周末补偿式陪娃又累又烦躁,来咨询想在情绪变严重前调整。",
+      "topic": "育儿负担",
+      "core_beliefs": [
+        "妈妈的陪伴别人替代不了,爸爸带得再好也差一层",
+        "既然选了稳定工作,就更没有理由陪不好孩子",
+        "好妈妈应该情绪稳定,不该跟孩子发火"
+      ],
+      "growth_experiences": [
+        "在双职工家庭长大,母亲是纺织厂会计,忙起来顾不上她,她记得的都是父亲做饭的背影,由此认定'妈妈缺席孩子会记一辈子'。",
+        "考公上岸后一直被亲友夸'工作又稳又清闲',这让她在加班季的疲惫无处诉说——'说了也没人信'。",
+        "去年女儿在幼儿园学会一首儿歌,是跟着爸爸学的,她当时心里咯噔一下,觉得自己'被替代了'。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "加班回家,女儿已被丈夫哄睡,睡前故事又没轮上她讲",
+          "conditional_assumptions": "如果孩子的日常都由爸爸包了,妈妈就成了可有可无的人",
+          "compensatory_strategies": "再晚也进房间亲一下孩子,周末把两个孩子的活动排得满满当当",
+          "automatic_thoughts": "在孩子心里,我快变成一个影子妈妈了。",
+          "cognitive_pattern": "Magnification/Minimization"
+        },
+        {
+          "event": "周末补偿式陪娃,儿子磨蹭写作业,她忍不住吼了他",
+          "conditional_assumptions": "好不容易陪一次还发火,说明我连仅有的陪伴都搞砸了",
+          "compensatory_strategies": "事后道歉并加倍顺着孩子,晚上跟丈夫复盘'我今天是不是很凶'",
+          "automatic_thoughts": "我这种陪伴还不如不陪。",
+          "cognitive_pattern": "Should Statements"
+        }
+      ],
+      "core_demands": "希望在情绪问题变严重之前学会应对加班季的内疚感;想调整'爸爸带娃再好也不算数'的想法,真正放心地与丈夫分工;学习把周末陪伴安排得松弛一些,减少补偿心态带来的烦躁;掌握一两个缓解紧张性头痛和自责反刍的具体方法。",
+      "first_talk": "我这个情况可能不算严重哈,就是每年一到加班的时候,我就特别过意不去,总觉得欠孩子的。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Magnification/Minimization",
+        "Should Statements"
+      ]
+    },
+    {
+      "profile_id": "mom_7_3_1_06",
+      "name": "赵一漫",
+      "age": "30周岁",
+      "age_numeric": 30,
+      "gender": "女",
+      "occupation": "自由职业插画师",
+      "education": "本科",
+      "family_status": "离异两年,独自带4岁的女儿,女儿读幼儿园小班。前夫每月给抚养费但常拖延,基本不参与育儿。母女俩在成都租住一套一居室,她靠接商稿为生,收入不稳定,行情差的月份要吃老本。",
+      "children": [
+        {
+          "gender": "女",
+          "age": "4岁"
+        }
+      ],
+      "medical_history": "家族无特殊病史;长期作息颠倒,近半年偏头痛频发,口腔溃疡反复。SAS得分61,中度焦虑;SDS得分64,中度抑郁。",
+      "language_features": "语言形象,爱打比方,说自己'像一台油表报警还在跑的车'。语速忽快忽慢,谈到前夫时嗤笑带过,不愿展开;说到朝女儿吼完那晚,长时间盯着地板,声音哑下来。手指关节处有咬痕。",
+      "main_problem": "近五个月来赶稿日夜颠倒,常常忘了饭点,想起来就点外卖或抓一把薯片,饿过头就烦躁,前几天因为一点小事朝女儿吼,愧疚得整晚睡不着。",
+      "topic": "不健康的生活习惯",
+      "core_beliefs": [
+        "离了婚还带不好孩子,我就是双重失败",
+        "我必须接下所有的单子,才配安心睡觉",
+        "别人肯定都在背后议论我过得很惨"
+      ],
+      "growth_experiences": [
+        "从小被父母评价'搞画画没出息',她考上美院后憋着劲要证明自己,把'接单量'当成价值刻度。",
+        "婚内丈夫嫌她'不顾家',离婚时婆家放话'看她一个人怎么活',这句话成了她心里拔不掉的刺。",
+        "离婚后头一年靠疯狂接稿撑起房租和幼儿园学费,那段时间落下了不分昼夜、饭点全乱的习惯。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "为赶一个品牌插画的死线连熬两个通宵,期间只吃了薯片和外卖炸串,交稿后头痛欲裂,对打翻水杯的女儿吼了一嗓子",
+          "conditional_assumptions": "我必须接下所有的单子,才配安心睡觉",
+          "compensatory_strategies": "吼完孩子后带女儿去吃她最爱的甜品店作为补偿,自己回家继续开新稿,不敢推单",
+          "automatic_thoughts": "我要是推掉单子,下个月房租就是无底洞。",
+          "cognitive_pattern": "Catastrophizing"
+        },
+        {
+          "event": "幼儿园亲子活动上,别的妈妈带着精致便当,她给女儿带的是便利店饭团,感觉几个妈妈在交换眼神",
+          "conditional_assumptions": "别人肯定都在背后议论我过得很惨",
+          "compensatory_strategies": "之后能不参加的家长活动就不参加,让女儿转告老师'妈妈要开会'",
+          "automatic_thoughts": "她们一定在想:单亲妈妈果然连孩子的饭都弄不好。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "深夜改稿时胃疼,想起自己一天只吃了一顿,突然觉得特别委屈,一个人在阳台哭了一场",
+          "conditional_assumptions": "离了婚还带不好孩子,我就是双重失败",
+          "compensatory_strategies": "哭完擦干眼泪继续画,第二天在朋友圈发了一张精修的工作照配文'热爱可抵岁月漫长'",
+          "automatic_thoughts": "连饭都吃不上,我这日子过得真是烂透了,我就是个失败的人。",
+          "cognitive_pattern": "Emotional Reasoning"
+        }
+      ],
+      "core_demands": "希望咨询师帮她处理'必须硬撑'带来的长期紧绷,以及朝孩子发火后的强烈愧疚。想松动'双重失败''别人都在看笑话'的想法,重建单亲身份下的自我认同。也希望在不稳定的自由职业节奏里,建立最低限度的吃饭和作息底线,减少饿过头引发的情绪失控。",
+      "first_talk": "我上礼拜冲我女儿吼了一嗓子,就因为她打翻了水……其实我知道,我是饿的,也是撑不住了。",
+      "difficulty": "hard",
+      "distortion_types": [
+        "Catastrophizing",
+        "Mind Reading",
+        "Emotional Reasoning"
+      ]
+    },
+    {
+      "profile_id": "mom_6_2_3_01",
+      "name": "秦玉洁",
+      "age": "29周岁",
+      "age_numeric": 29,
+      "gender": "女",
+      "occupation": "公办中学英语教师",
+      "education": "本科",
+      "family_status": "丈夫是律所律师,忙但顾家。儿子1岁,婆婆同住帮忙带娃,婆媳关系尚可。一家人住武汉自购的三居室,房贷压力中等,经济普通偏好。",
+      "children": [
+        {
+          "gender": "男",
+          "age": "1岁"
+        }
+      ],
+      "medical_history": "家族无重大疾病史;产后患'妈妈手'(腱鞘炎)和腰肌劳损,写板书、抱娃都会疼,理疗中。SAS得分50,临界焦虑;SDS得分52,轻度抑郁倾向。",
+      "language_features": "发音清晰、爱举例子,像在课堂上讲解;说到手腕疼会下意识转动手腕给咨询师看;情绪表达直接,但提到'怕落下病根'时会连着问好几个'会不会';总体配合度高。",
+      "main_problem": "近三个月来,产后落下的腱鞘炎和腰肌劳损让她写板书、批作业、抱儿子都疼,贴满膏药站上讲台,她开始担心'这么年轻就一身伤,以后几十年怎么办',晚上疼得翻身都要想一想,情绪越来越烦躁。",
+      "topic": "生理变化相关困扰",
+      "core_beliefs": [
+        "身体是本钱,本钱伤了以后什么都做不好",
+        "我这么年轻就落下病根,肯定是我月子没坐好",
+        "疼也得扛着,请假就是给同事添麻烦"
+      ],
+      "growth_experiences": [
+        "从小身体好,几乎没进过医院,'健康'一直是她理所当然的背景板,产后第一次体会到'身体不听使唤'。",
+        "月子里赶上学校评优材料要交,她抱着娃单手改材料,婆婆说'月子里碰凉水伤手',她当时没在意,现在手一疼就想起这句话。",
+        "办公室一位快退休的老教师常年腰痛直不起身,她最近总忍不住把对方看成'三十年后的自己'。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "批改作业半小时后手腕疼得握不住笔",
+          "conditional_assumptions": "年纪轻轻就落下病,以后只会越来越糟",
+          "compensatory_strategies": "上网反复搜'腱鞘炎会不会残疾',越搜越怕,收藏了几十条偏方",
+          "automatic_thoughts": "我这双手是不是就这么废了。",
+          "cognitive_pattern": "Catastrophizing"
+        },
+        {
+          "event": "看到办公室老教师腰痛直不起身",
+          "conditional_assumptions": "她的今天就是我的明天",
+          "compensatory_strategies": "给自己买了护腰、护腕、按摩仪堆在办公室,却舍不得请一天假去做系统理疗",
+          "automatic_thoughts": "我三十年后肯定比她还严重。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "手腕疼想请假理疗,一想到要调课就作罢",
+          "conditional_assumptions": "因为自己的事麻烦同事是不应该的",
+          "compensatory_strategies": "疼就贴膏药硬扛,把理疗一拖再拖,病程越拖越长",
+          "automatic_thoughts": "别人都能扛,就我事多。",
+          "cognitive_pattern": "Should Statements"
+        }
+      ],
+      "core_demands": "希望缓解对'年纪轻轻落下病根'的过度担忧,不再靠反复搜索吓自己。想和咨询师一起把'现在疼=以后残'的推理拆开,学会跟慢性疼痛共处而不是对抗。行为上想把系统理疗真正提上日程,练习开口请假和求助,并调整抱娃、写板书的姿势习惯。",
+      "first_talk": "会不会很夸张——我一个教英语的,现在最怕的单词是chronic,医生说我这个可能是慢性的。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Catastrophizing",
+        "Fortune Telling",
+        "Should Statements"
+      ]
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_50",
+      "name": "陈宇航",
+      "age": "8周岁",
+      "age_numeric": 8,
+      "gender": "男",
+      "occupation": "小学生",
+      "education": "小学二年级在读",
+      "family_status": "家中长子,有一个两岁的弟弟。爸爸上班,平时主要由妈妈在家照看兄弟俩。爸爸对他特别严厉,会吵、骂,偶尔也会打他;有了弟弟之后,父母的关注更多放在弟弟身上。此次由爸爸陪同来访,爸爸非常焦虑。",
+      "children": [],
+      "medical_history": "身体状况良好,家族史未提及。未做量表评估,未做神经科检查。存在眨眼睛的情况,紧张、害怕时眨得更厉害。近一个月每到周一就害怕进校园;家中存在吵骂和偶尔打孩子的教养方式。无自伤行为。",
+      "language_features": "说话声音小,句子短,常用'嗯''不知道'回答;紧张时眼睛用力地眨个不停,但脸上会挂着一点微笑,不算拘谨;家里门一响就会转头张望,怕是爸爸回来了;聊到动画片《熊出没》里的熊大时眼睛发亮,话会多起来。",
+      "main_problem": "近一个月来,每个星期一去学校时他都害怕进校门,躲在学校旁边没人的角落里哭;勉强被送进去之后,这一周也能坚持下来。每到星期一早上,他和家长都非常焦虑。他平时很怕爸爸,总担心自己哪里没做好惹爸爸生气。",
+      "topic": "学校恐惧",
+      "core_beliefs": [
+        "我做不好事情,爸爸就会生气、打我",
+        "有了弟弟以后,爸爸妈妈就不那么喜欢我了",
+        "我不够勇敢"
+      ],
+      "growth_experiences": [
+        "爸爸对他一直很严厉,会吵他、骂他,偶尔还会打他,他特别怕爸爸,常常不知道自己什么时候又让爸爸生气了。",
+        "两年前弟弟出生后,爸爸妈妈的注意力大多放在弟弟身上,他一直不太适应,心里觉得空落落的。",
+        "喜欢看《熊出没》,最喜欢勇敢、胆大的熊大。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "星期一早上走到校门口,看到同学们进去了,他停下脚步",
+          "conditional_assumptions": "如果我在学校里哪里没做好,老师就会告诉爸爸,爸爸就会骂我",
+          "compensatory_strategies": "躲到学校旁边没人的角落里哭,拉着家长不肯放手",
+          "automatic_thoughts": "进去肯定会出事,我又要挨骂了。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "晚上在家写作业时听到门响,是爸爸下班回来了",
+          "conditional_assumptions": "爸爸脸色不好,就是在生我的气",
+          "compensatory_strategies": "赶紧坐直装作认真写作业,不敢抬头,眼睛眨个不停",
+          "automatic_thoughts": "爸爸一进门就不高兴,他肯定又嫌我哪里没做好。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "周末妈妈抱着弟弟哄,没空陪他玩,让他自己去看书",
+          "conditional_assumptions": "爸爸妈妈不陪我,是因为我不乖、不讨人喜欢",
+          "compensatory_strategies": "在一旁偷偷看妈妈和弟弟,不敢说想要陪伴,有时故意磨蹭引起注意",
+          "automatic_thoughts": "都是因为我不好,他们才只喜欢弟弟。",
+          "cognitive_pattern": "Personalization"
+        }
+      ],
+      "core_demands": "希望咨询师帮他不再害怕星期一进学校,能自己开开心心去上学;让他在害怕时有办法给自己打气;同时(经由父母)让爸爸少些吵骂、多些关注,让他感到自己在家里依然被爱。",
+      "first_talk": "嗯……我就是星期一不想进学校,我也不知道为啥。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Fortune Telling",
+        "Mind Reading",
+        "Personalization"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 49,
+        "source_title": "帮助孩子走出对学校的恐惧",
+        "source_category": [
+          "亲子关系"
+        ],
+        "source_techniques": [
+          "精神分析"
+        ],
+        "inferred_fields": [
+          "name",
+          "education",
+          "medical_history",
+          "growth_experiences"
+        ],
+        "note": "儿童来访者,由父亲陪同,原疗法为精神分析取向;原文有父亲吵骂、偶尔打孩子的情况,画像如实保留,需关注家庭教养方式;眨眼症状建议必要时就医排除抽动障碍。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_32",
+      "name": "马欣然",
+      "age": "14周岁",
+      "age_numeric": 14,
+      "gender": "女",
+      "occupation": "初二学生",
+      "education": "初中在读",
+      "family_status": "与父母和小她两岁的弟弟同住;从小父母总拿她和弟弟比较;最疼她的奶奶在她8岁时去世。父母学习上要求多,很少和她沟通、给予情感支持。两周前她因期中考试成绩下滑被父亲大骂了一顿。",
+      "children": [],
+      "medical_history": "学校体检正常,无器质性病变,无幻觉妄想。近两周焦虑、情绪低落、注意力难以集中,不爱说话,有时把自己关在房间里不出来,讨厌自己、觉得自己没用,逼自己不想却控制不住地胡思乱想。原文提及做过心理测量,但未给出具体分数。原文未提及自伤自杀念头。",
+      "language_features": "说话紧张拘束,声音小,回答简短,但思路清楚;说到被父亲骂的事时身体发抖、情绪激动,忍不住掉眼泪;常说'我没用''反正';提到弟弟时会停顿,不太愿意多说。",
+      "main_problem": "两周前她被父亲大骂了一顿,之后就觉得自己无法适应这个世界,无助又痛苦,讨厌自己没用,觉得学习没意思,注意力难以集中;害怕和人交往,逼自己不要去想却越来越胡思乱想,控制不住情绪,在家不爱说话、常把自己关在房间里。她实在太难受,主动要求父母带她来咨询。",
+      "topic": "亲子关系",
+      "core_beliefs": [
+        "我是个没用的人",
+        "我在每个方面都应该有所成就,否则就是失败",
+        "在爸妈眼里,弟弟比我好"
+      ],
+      "growth_experiences": [
+        "有一个小她两岁的弟弟,从小父母总拿她和弟弟比较,她常觉得自己是被比下去的那个。",
+        "8岁时最疼爱她的奶奶去世,她经常为此难过,之后更少与人交往,一直独来独往。",
+        "性格内向、敏感、多疑,遇到事情习惯一个人闷着,一旦碰上挫折就不知道该怎么办。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "期中考试成绩下滑,父亲看到成绩单后当着家人的面把她大骂了一顿",
+          "conditional_assumptions": "如果我做不好、让爸爸失望,就说明我一无是处",
+          "compensatory_strategies": "躲进房间不出来,逼自己不去想这件事",
+          "automatic_thoughts": "我真没用,什么都做不好。",
+          "cognitive_pattern": "Labeling"
+        },
+        {
+          "event": "饭桌上妈妈夸弟弟最近懂事、学习也有进步",
+          "conditional_assumptions": "只要弟弟比我强,爸妈就不会在乎我",
+          "compensatory_strategies": "低头飞快吃完饭回房,不再和家里人说学校的事",
+          "automatic_thoughts": "弟弟什么都比我好,这个家有没有我都一样。",
+          "cognitive_pattern": "Comparing and Despairing"
+        },
+        {
+          "event": "这两周上课总走神,一道数学题看了半天也看不进去",
+          "conditional_assumptions": "我必须在每个方面都做得好,有一点做不好就是彻底失败",
+          "compensatory_strategies": "逼自己加时间学习,越学越烦,最后干脆什么都不想做",
+          "automatic_thoughts": "连课都听不进去了,我这个人彻底完了。",
+          "cognitive_pattern": "All-or-Nothing Thinking"
+        }
+      ],
+      "core_demands": "希望咨询师帮她缓解被父亲大骂后的无助、痛苦和控制不住的胡思乱想,让注意力能回到学习上;看清'我没用''必须事事都有成就'这些想法,慢慢客观地认识和接纳自己;敢于和同学、老师、父母沟通,不再一个人关在房间里。",
+      "first_talk": "那天我爸把我骂了一顿……我就觉得,我好像什么都做不好,在哪儿都待不下去。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Labeling",
+        "Comparing and Despairing",
+        "All-or-Nothing Thinking"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 31,
+        "source_title": "青少年心理咨询案例：感觉自己无法适应这个世界",
+        "source_category": [
+          "一般心理问题"
+        ],
+        "source_techniques": [
+          "催眠疗法"
+        ],
+        "inferred_fields": [
+          "occupation",
+          "education",
+          "family_status",
+          "growth_experiences"
+        ],
+        "note": "原文技术为催眠疗法(辅以合理情绪疗法);年级及父亲骂她的原因原文未写明,补全为期中成绩下滑;原文提及做过测量但无分数,未编造。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_46",
+      "name": "孙秀梅",
+      "age": "40周岁",
+      "age_numeric": 40,
+      "gender": "女",
+      "occupation": "个体经商",
+      "education": "高中",
+      "family_status": "已婚,丈夫原是某学校副校长。三个多月前她发现丈夫与一名女同事出轨,一气之下吵到学校,事情公开后满城风雨,丈夫被组织调到别的单位,对出轨心怀愧疚,但对她的处理方式也不满。夫妻目前同住,关系僵持,育有一个上初中的女儿。",
+      "children": [
+        {
+          "gender": "女",
+          "age": "14岁"
+        }
+      ],
+      "medical_history": "体检(含生殖系统)无异常;家族史未提及。参考SDS量表评估排除抑郁症(原文未给出分值)。丈夫出轨后失眠、焦虑、郁闷三个多月,能正常经商,痛苦但可自我控制;对与丈夫的性生活存在回避和厌恶感。无自伤自杀念头,无精神病性症状。",
+      "language_features": "说话干脆、语气强势,习惯用'我这个人就是……'来定性;面对男性咨询师谈到性的问题时明显害羞,先绕着说'想挽回感情',兜了很多圈子才说出真实困扰;提到丈夫时会下意识皱眉、别过脸去,说到'脏'字时声音压低。",
+      "main_problem": "三个多月前她发现身为副校长的丈夫和女同事出轨,吵到学校弄得满城风雨,丈夫被调岗;此后她一直失眠、焦虑、郁闷。丈夫有性要求时,她不愿沟通也不愿过性生活,觉得丈夫很'脏',心里有阴影;她既想挽回这段婚姻,又过不了心里这道坎,终于鼓起勇气来求助。",
+      "topic": "婚姻关系",
+      "core_beliefs": [
+        "我这么能干、这么尽心,他就不该背叛我",
+        "被背叛过一次,这个人就再也干净不起来",
+        "家里的事都得我说了算,我不能输"
+      ],
+      "growth_experiences": [
+        "从小在传统家庭长大,做事能干、好强、执著,认定的事一定要做到底。",
+        "婚后一边经商一边操持家里,责任心强,家里大小事基本由她拿主意,丈夫常说她'太霸道'。",
+        "发现丈夫出轨后,她冲到学校当面吵闹,事情闹大后丈夫被调走,她既觉得解气,又隐约后悔让家丑传遍全城。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "深夜丈夫靠过来表示想亲热,她一下子僵住,把他推开",
+          "conditional_assumptions": "如果我一想到就恶心,就说明他确实已经脏了",
+          "compensatory_strategies": "找借口晚睡、跟女儿一起睡,尽量避免和丈夫单独待在卧室",
+          "automatic_thoughts": "我一碰他就想到那个女的,恶心,他就是脏。",
+          "cognitive_pattern": "Emotional Reasoning"
+        },
+        {
+          "event": "丈夫调到新单位后,每天下班回家沉着脸,很少和她说话",
+          "conditional_assumptions": "他出过一次轨,就再也不是原来那个人,这个婚姻已经被彻底毁了",
+          "compensatory_strategies": "冷着脸对他,用查手机、追问行踪来确认,吵完又一个人失眠",
+          "automatic_thoughts": "他已经背叛过我了,以前那些好全是假的。",
+          "cognitive_pattern": "All-or-Nothing Thinking"
+        },
+        {
+          "event": "和娘家姐妹聊起这件事,对方说'男人嘛,你也别太强势了'",
+          "conditional_assumptions": "我付出了这么多,他就应该一辈子对我忠诚,错只能在他",
+          "compensatory_strategies": "听不得任何'你也有问题'的说法,当场翻脸,回家后更加严厉地数落丈夫",
+          "automatic_thoughts": "我这么能干、这么顾家,他凭什么这么对我?他就不该这样。",
+          "cognitive_pattern": "Should Statements"
+        }
+      ],
+      "core_demands": "希望咨询师帮她缓解丈夫出轨后的失眠、焦虑和郁闷;理清自己在婚姻中的选择(放弃、包容还是僵持);处理'他已经脏了'的厌恶感和性方面的阴影;也看看自己在经营感情中的问题,学会和丈夫重新沟通,修复夫妻关系。",
+      "first_talk": "我今天来呢……主要是想问问,两口子出了点事,这感情还能不能挽回。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Emotional Reasoning",
+        "All-or-Nothing Thinking",
+        "Should Statements"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 45,
+        "source_title": "老公出轨后，不愿过性生活怎么办？",
+        "source_category": [
+          "性心理障碍"
+        ],
+        "source_techniques": [
+          "精神分析"
+        ],
+        "inferred_fields": [
+          "name",
+          "education",
+          "family_status",
+          "children",
+          "growth_experiences"
+        ],
+        "note": "原疗法为精神分析/空椅子技术,咨询师为男性;原文未提子女,补全为一个女儿;画像以来访者自身的痛苦和婚姻抉择为中心。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_44",
+      "name": "王慧",
+      "age": "31周岁",
+      "age_numeric": 31,
+      "gender": "女",
+      "occupation": "某公司客户接待专员",
+      "education": "大专",
+      "family_status": "已婚,与丈夫同住。工作压力大,但丈夫很少和她沟通、提供情感支持,老板也没有给予关注。婚姻中曾受过情感上的伤害(具体经过未细谈)。子女情况原文未提及。",
+      "children": [],
+      "medical_history": "近期体检正常,无器质性疾病;家族史未提及。电话测评提示中度焦虑、轻度抑郁情绪(原文未给出具体分值)。症状持续不到两周,每天无精打采、注意力难以集中;无幻觉妄想等精神病性症状,无自伤自杀念头。",
+      "language_features": "语气低落、声音轻,说话前习惯先道歉'不好意思麻烦您了';回忆被客户骂的场景时情绪失控,忍不住哽咽;习惯用'是不是我哪里没做好'开头,很少表达自己的需要;说话时眼神躲闪,常低头摆弄衣角。",
+      "main_problem": "不到两周前她在接待一位客户时被对方指着说是'笨蛋',此后她觉得自己特别没有价值,无法投入工作,对工作失去热情,每天无精打采、闷闷不乐,总在心里责怪自己不好;她知道这样下去不行,主动想改变自己的想法。",
+      "topic": "自我价值感低",
+      "core_beliefs": [
+        "我必须在人生每个环节都做出成绩,才算有价值",
+        "别人不满意,一定是我做得不够好",
+        "我不讨好别人,就不会有人喜欢我"
+      ],
+      "growth_experiences": [
+        "从小性格内向,喜欢待在家里,不太和外人打交道。",
+        "敏感、追求完美又争强好胜,同时习惯讨好别人、压抑自己的想法。",
+        "婚姻情感中曾经受过伤,此后更容易自责,心里总是在纠结'是不是我不够好'。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "接待客户时因为一个流程没解释清楚,客户当着其他人的面骂她'笨蛋'",
+          "conditional_assumptions": "如果有人说我笨,那就说明我确实很差劲",
+          "compensatory_strategies": "当时连连道歉,之后接待客户时反复确认每一个细节,话说得很小心",
+          "automatic_thoughts": "我真是个笨蛋,连这点事都做不好。",
+          "cognitive_pattern": "Labeling"
+        },
+        {
+          "event": "这一周里接待了好几位客户,有人表示满意,还有人当面道谢",
+          "conditional_assumptions": "只要出过一次错,之前做好的都不算数",
+          "compensatory_strategies": "满脑子都是被骂那一幕,下班后反复回想,别人的感谢一句也记不住",
+          "automatic_thoughts": "大家说谢谢只是客气,那句'笨蛋'才是真的。",
+          "cognitive_pattern": "Mental Filter"
+        },
+        {
+          "event": "月度总结时,看到自己的业绩在组里只是中等",
+          "conditional_assumptions": "我应该在每件事上都做得出色,做不到就是失败",
+          "compensatory_strategies": "加班重做客户资料,周末也不敢休息,却越做越没精神",
+          "automatic_thoughts": "我应该是最好的才对,这样的成绩说明我哪方面都不行。",
+          "cognitive_pattern": "Should Statements"
+        }
+      ],
+      "core_demands": "希望咨询师帮她摆脱被客户骂后的自责和无价值感,缓解焦虑、低落情绪;调整'每个环节都必须有成就''别人不满都是我的错'的信念;学会在人际中表达自己而不是一味讨好,增强自信,重新集中精力工作。",
+      "first_talk": "不好意思……我就是前些天被一个客户骂了句'笨蛋',到现在都过不去,天天提不起精神。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Labeling",
+        "Mental Filter",
+        "Should Statements"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 43,
+        "source_title": "被别人指责的心理痛苦",
+        "source_category": [
+          "一般心理问题"
+        ],
+        "source_techniques": [
+          "合理情绪疗法"
+        ],
+        "inferred_fields": [
+          "name",
+          "occupation",
+          "education",
+          "children",
+          "language_features"
+        ],
+        "note": "原文为人本+合理情绪等综合疗法,信息简略,职业、学历为补全,子女情况原文未提故未列。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_07",
+      "name": "吴志远",
+      "age": "43周岁",
+      "age_numeric": 43,
+      "gender": "男",
+      "occupation": "县工业园一般干部(一个多月前任某乡镇党委书记,因安全生产事故被撤职)",
+      "education": "本科",
+      "family_status": "已婚,妻子在县城一家事业单位工作,夫妻关系平稳;儿子14岁,读初二。父亲是机关干部,母亲是企业职工,父母关系和睦;他有一个姐姐。撤职后下班常闭门不出,很少和朋友往来。",
+      "children": [
+        {
+          "gender": "男",
+          "age": "14岁"
+        }
+      ],
+      "medical_history": "本人无重大疾病史,家族无精神病史;医院检查未见器质性病变。近一个月头疼、入睡困难、睡眠差、吃饭不香,注意力不集中、工作效率下降。SDS粗分45、标准分56,轻度抑郁;SAS粗分43、标准分53,轻度焦虑;EPQ:E46,P53,N47,L42,个性偏黏液质。无自杀倾向,无精神病性症状,无服药及住院史。",
+      "language_features": "衣着得体、说话沉稳,用词带机关腔,如“组织上”“责任追究”“全县前列”;谈工作经历时语气平和,一说到撤职就激动,反复强调“之前同类事故处理也没这么严”;面容憔悴,常叹气,偶有长时间沉默,被追问时会下意识地辩解。",
+      "main_problem": "一个多月前,他任党委书记的乡镇有一家烟花企业发生爆炸,致2人死亡、3人受伤。当时市委主要领导刚到任,正开市委全委扩大会议,上级要求严格追究领导责任,他被撤销党委书记职务,调到县工业园任一般干部。他参加工作22年,认真亲民、熟悉农村工作,去年到这个乡镇任职后各项工作都在全县前列,本以为过几年就能升副县级,结果前程“化为泡影”。他觉得领导追究得太严、组织对不住他,又担心以前器重他的领导、喜欢他的同事今后怎么看他。现在整天想着这件事,头疼、睡不着、吃饭不香,上班寡言少语、没了热情,下班也很少与朋友来往。",
+      "topic": "职业挫折",
+      "core_beliefs": [
+        "我一向能做好的事就必须做好,失败是不允许发生的",
+        "没了职位,我这个人就失败了",
+        "只有一路顺利往上走,才对得起别人的器重"
+      ],
+      "growth_experiences": [
+        "父亲是机关干部,从小对他的学习管教严格;他个性追求完美、性格较内向,学习成绩一直优秀,自尊心强。",
+        "大学毕业分配到县委机关,学习和工作一路顺利,深得领导器重和同事喜爱,习惯把仕途进步当作对自己的肯定。",
+        "为人沉稳低调,知心朋友少,遇到心事很少向人倾诉。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "乡镇烟花企业爆炸致2死3伤,他被撤销党委书记职务、调任县工业园一般干部",
+          "conditional_assumptions": "撤职就说明我是个失败的人,仕途一断,以后就再没有机会",
+          "compensatory_strategies": "整天在脑子里回放这件事,夜里睡不着,下班闭门不出",
+          "automatic_thoughts": "我完了,美好前程全成泡影,这一辈子都毁了。",
+          "cognitive_pattern": "Catastrophizing"
+        },
+        {
+          "event": "想到以前同类事故的处理都没这么严,偏偏轮到自己就被撤职",
+          "conditional_assumptions": "我工作一直认真出色,就不应该落到这个下场;要不是碰上这个倒霉事,仕途肯定一帆风顺",
+          "compensatory_strategies": "反复跟人强调“追究得太严”,不愿去想自己在事故中的责任",
+          "automatic_thoughts": "领导追究得太严了,组织对不住我。",
+          "cognitive_pattern": "Should Statements"
+        },
+        {
+          "event": "到县工业园上班,想起以前领导那么器重自己、同事那么喜欢自己",
+          "conditional_assumptions": "出了这样的事,别人对我的看法就全变了",
+          "compensatory_strategies": "在办公室寡言少语,尽量回避和领导、老同事打交道",
+          "automatic_thoughts": "领导和同事现在肯定都把我看扁了。",
+          "cognitive_pattern": "Mind Reading"
+        }
+      ],
+      "core_demands": "希望咨询师帮他走出撤职后的低落和焦虑,改善头疼和睡眠;能比较理性地看待这次追责和自己该承担的部分,不再一直纠结“组织对不住我”;弄清以后还有没有发展机会,重新找回工作热情,学会在挫折时调节情绪,不把情绪带进工作和人际交往。",
+      "first_talk": "干了二十二年,一场事故就把我撤了……我现在觉都睡不着,脑子里全是这件事,感觉这辈子算是完了。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Catastrophizing",
+        "Should Statements",
+        "Mind Reading"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 6,
+        "source_title": "一例由角色失败导致抑郁情绪的案例报告",
+        "source_category": [
+          "职业发展"
+        ],
+        "source_techniques": [
+          "放松训练、合理情绪疗法"
+        ],
+        "inferred_fields": [
+          "name",
+          "family_status",
+          "children"
+        ],
+        "note": "原疗法为合理情绪疗法加放松训练,原文列出的绝对化要求、过分概括、糟糕至极等不合理信念已转化为条件假设/自动思维;配偶、子女信息原文缺失,按年龄合理补全。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_13",
+      "name": "许晓",
+      "age": "31周岁",
+      "age_numeric": 31,
+      "gender": "女",
+      "occupation": "某公司职员",
+      "education": "本科",
+      "family_status": "一年前因性格不合与结婚两年的前夫离婚，无子女；离婚后与一位追求猛烈的男友交往约半年，半个月前发现对方同时与多名女性交往，并被骗了感情和钱，提出分手后对方失联。目前单身，与父母来往，觉得对不起父母。周围朋友大多成双成对、相继有了孩子。",
+      "children": [],
+      "medical_history": "家族史原文未提及。婚姻期间曾整夜失眠、噩梦惊醒、大汗、心慌手抖、胸闷、憋气、头晕，就医未查出器质性问题。近半个月情绪低落、失眠，想到未来就心慌、出汗、憋气。SDS测评提示轻度抑郁（原文未给出具体分数）。有'不如死了算了'的消极念头，原文未提及具体自杀计划或行为。无精神病性症状。",
+      "language_features": "说话时眼圈常红，说着说着就想哭；爱用'失败透了''这辈子完蛋了''从来就是'这类绝对化字眼；提到朋友成双成对、相继生孩子时会低头搓手；手机一响会下意识一缩；讲前夫时语带嫌弃'他就只知道柴米油盐'，讲前男友时又咬牙切齿。",
+      "main_problem": "近半个月情绪低落，看到别人成双成对或结婚就心烦意乱、失眠，想到未来就心慌、出汗、憋气，上班分神。一年前她嫌前夫不懂情调、不浪漫，坚决离了婚；之后与追求猛烈的男友交往半年，渐渐动了真心，却又患得患失、怀疑对方出轨，查证发现对方有很多女友，她提分手本想吓唬对方，结果对方就此失联，感情和钱都被骗。她觉得自己失败透了、以后肯定嫁不出去，不愿出门、不参加聚会、连电话都不敢接，除了上班基本不出门，担心路上碰见熟人。",
+      "topic": "婚恋挫折与抑郁情绪",
+      "core_beliefs": [
+        "感情和婚姻失败，就等于我这个人、这一辈子都失败了",
+        "我从来就是个失败的人，不值得被好好爱",
+        "年纪大了、离过婚，就没有人会真心要我了"
+      ],
+      "growth_experiences": [
+        "几年前曾被'渣男'骗过感情，那次经历让她一直觉得自己在感情上很失败。",
+        "向往浪漫、有情调的生活，希望伴侣能陪她看话剧、听音乐会；婚后觉得前夫只懂柴米油盐、没人懂自己，婚姻期间失眠、上班出错被领导训斥，都归咎于丈夫，最终坚决离婚。",
+        "离婚后在男友的猛烈追求下半推半就开始交往，渐渐投入后变得患得患失，开始怀疑对方、四处查找证据。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "提出分手后前男友彻底失联，她意识到自己的感情和钱都被骗了",
+          "conditional_assumptions": "如果连这段感情都失败了，我的人生就没有任何指望了",
+          "compensatory_strategies": "把自己关在家里，除了上班哪儿都不去",
+          "automatic_thoughts": "我这辈子完蛋了，不如死了算了。",
+          "cognitive_pattern": "Catastrophizing"
+        },
+        {
+          "event": "朋友打电话约她参加聚会，她盯着来电显示不敢接",
+          "conditional_assumptions": "如果让别人知道我离了婚又被骗，他们一定会瞧不起我",
+          "compensatory_strategies": "不接电话、推掉聚会，走在路上总怕碰见熟人",
+          "automatic_thoughts": "他们肯定在背后笑话我，觉得我很可悲。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "看到同龄朋友相继结婚生子，又想起几年前也被人骗过",
+          "conditional_assumptions": "既然我已经被骗过两次，以后遇到的男人也只会骗我",
+          "compensatory_strategies": "告诉自己再也不谈恋爱，拒绝任何人介绍对象",
+          "automatic_thoughts": "现在的男人骗子居多，我从来就很失败，以后肯定嫁不出去了。",
+          "cognitive_pattern": "Overgeneralization"
+        }
+      ],
+      "core_demands": "希望咨询师帮她从低落、失眠和心慌中缓过来，重新能正常上班、出门、接朋友电话；不再把一次婚姻和一段感情的失败等同于整个人生的失败；理清自己在婚恋中的期待，想清楚以后该怎样选择伴侣。",
+      "first_talk": "我觉得自己真的失败透了……离了婚，又被人骗了感情骗了钱，我这个样子以后还能怎么办啊。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Catastrophizing",
+        "Mind Reading",
+        "Overgeneralization"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 12,
+        "source_title": "婚姻失败真的等于人生失败吗，事情没你想的那么糟糕",
+        "source_category": [
+          "恋爱婚姻"
+        ],
+        "source_techniques": [
+          "1.合理情绪疗法 2.放松训练3.焦点解决短程疗法"
+        ],
+        "inferred_fields": [
+          "name",
+          "age",
+          "age_numeric",
+          "occupation",
+          "education",
+          "children"
+        ],
+        "note": "原文有'不如死了算了'的消极念头，按规则定为hard；年龄、具体职业未给出，按婚龄两年、离婚一年等信息合理推定；原疗法为合理情绪疗法+放松训练+焦点解决短程疗法。 合并时统一难度规则：仅有被动消极念头、无计划无行为定为medium（原为hard）。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_40",
+      "name": "李静文",
+      "age": "40周岁",
+      "age_numeric": 40,
+      "gender": "女",
+      "occupation": "某公司文职人员",
+      "education": "本科",
+      "family_status": "离异,无子女,独自居住。社交主要靠几位朋友的聚会,目前只有一位学历、价值观、兴趣都相近的知己是她愿意用心维护的。谈到父母时有所回避,原生家庭情况不详。",
+      "children": [],
+      "medical_history": "家族史不详(回避谈及父母);本人身体状况良好,无重大躯体疾病。未做量表评估。焦虑情绪由人际交往中的尴尬引发,工作和生活受影响轻微,无自伤自杀念头,无精神病性症状。",
+      "language_features": "声音洪亮、中气足,语速偏快、音调偏高,吐字清楚,说话逻辑条理,目标感很强;喜欢用'说白了''本质上'这类概括性词语,谈到哲学、佛学、心理学时明显兴奋;讲到聚会冷场的场面会皱眉、加快语速,略带自嘲地称自己是'尬聊终结者'。",
+      "main_problem": "她觉得自己在朋友聚会里总是把话题聊死,对大家聊的家长里短、追剧购物不感兴趣时坐在现场很难受,一开口气氛就变冷;她希望身边的朋友都能像唯一的知己那样心灵相通,又不愿意为了迎合别人去学自己不感兴趣的东西,内心很纠结,为此焦虑。",
+      "topic": "人际交往",
+      "core_beliefs": [
+        "真正的朋友就应该是心灵相通的知己",
+        "我必须让每个场合的谈话都愉快自然,冷场就是我的失败",
+        "我条件不差,却找不到懂我的人"
+      ],
+      "growth_experiences": [
+        "本科毕业后一直做文职,自认学识和思考深度在同龄人里算出众,习惯用价值观和学历衡量朋友是否'合得来'。",
+        "离婚后独居,朋友聚会成了主要的社交来源,对朋友投入很多,也格外在意自己在朋友中的位置。",
+        "朋友们遇到困扰时常来找她聊哲学、佛学和心理话题、请她出主意,这让她很有成就感,也更难接受在其他话题上插不上话的自己。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "周末朋友聚会,几个人热烈讨论孩子补课和打折购物,她插了一句关于'消费主义'的看法后,桌上安静了几秒,话题转开了",
+          "conditional_assumptions": "如果我说的话让场面安静下来,那就说明是我把气氛搞砸了",
+          "compensatory_strategies": "之后的聚会尽量少开口,或提前想好几个'安全话题'备用,结束后反复回想自己哪句话说错",
+          "automatic_thoughts": "又是我把天聊死了,大家肯定都觉得跟我聊天很累。",
+          "cognitive_pattern": "Personalization"
+        },
+        {
+          "event": "朋友在群里约下次聚会,她想到又要面对一堆自己不感兴趣的话题",
+          "conditional_assumptions": "如果我是个合格的朋友,就应该能愉快地参与朋友想聊的任何话题",
+          "compensatory_strategies": "勉强自己去刷朋友们常聊的综艺和购物攻略,但看不下去,又为此责怪自己",
+          "automatic_thoughts": "我应该什么都能聊得来,连这都做不到,我这个朋友当得太失败了。",
+          "cognitive_pattern": "Should Statements"
+        },
+        {
+          "event": "一位相识多年的朋友对她推荐的哲学书说'太深了,看不进去'",
+          "conditional_assumptions": "朋友要么是能心灵相通的知己,要么就只是泛泛之交,没必要深交",
+          "compensatory_strategies": "把大部分精力只放在唯一的知己身上,对其他朋友保持礼貌距离,同时又为'知己太少'焦虑",
+          "automatic_thoughts": "看来她也不是能懂我的人,我身边能真正聊到一起的就那一个。",
+          "cognitive_pattern": "All-or-Nothing Thinking"
+        }
+      ],
+      "core_demands": "希望咨询师帮她缓解聚会冷场带来的焦虑;看清'每个话题都要聊得愉快''朋友都应成为知己'这类过高要求;学会接纳自己和朋友的不完美,在不勉强自己的前提下找到更自然的相处方式。",
+      "first_talk": "我跟你说,我在朋友圈子里基本就是个'尬聊终结者',一开口话题就死,这事儿我想好好解决一下。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Personalization",
+        "Should Statements",
+        "All-or-Nothing Thinking"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 39,
+        "source_title": "一个让人际沟通困扰的女人",
+        "source_category": [
+          "人际沟通"
+        ],
+        "source_techniques": [
+          "合理情绪疗法"
+        ],
+        "inferred_fields": [
+          "occupation",
+          "family_status",
+          "growth_experiences",
+          "language_features"
+        ],
+        "note": "原疗法为合理情绪疗法,原文对父母和成长史几乎无信息(来访者回避),成长经历主要依据现状合理推断。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_28",
+      "name": "王静",
+      "age": "45周岁",
+      "age_numeric": 45,
+      "gender": "女",
+      "occupation": "宁波某综合性医院护士(新病区骨干,负责带教新护士和科室业务学习)",
+      "education": "大学本科",
+      "family_status": "父母在千里之外的老家,没读多少书,但对她要求严格,盼她出人头地;她大学毕业后独自来宁波工作,目前与一位室友合住,原文未提及婚恋情况。室友很关心她,陪她一起来咨询。",
+      "children": [],
+      "medical_history": "家族史原文未提及,无躯体疾病记载。近一个月入睡困难、多梦,心烦焦躁、易发脾气,注意力不集中,工作效率有所下降,但日常工作尚能应付;自己尝试过调整心态、改善睡眠,无明显效果。未做量表评估。",
+      "language_features": "衣着整洁得体,说话声音响亮、叙述条理清楚,但语气紧张担忧,面带愁容、显得疲惫,常皱着眉头;习惯用'必须''不能出差错'这类词;说到晨会被点名批评时懊悔地连连叹气,提到护士长会不自觉抱怨'太不近人情'。",
+      "main_problem": "一个月前她因工作忙、核对不仔细,把口服药错发给另一位病人,被病人投诉;第二天新病区护士长在晨会上严厉点名批评她,并上报护理部。此后她既懊悔自责,又担心领导留下坏印象、断送晋升机会,总怕什么时候再出差错被报上去;原本温和的她变得烦躁易怒,常为工作冲病人和同事大声说话,夜里难以入睡、多梦,白天注意力不集中。",
+      "topic": "职场焦虑",
+      "core_beliefs": [
+        "我必须把工作做到最好,不能出任何差错",
+        "一旦犯错,领导对我的认可和我的前途就全没了",
+        "我得出人头地,才对得起辛苦养育我的父母"
+      ],
+      "growth_experiences": [
+        "父母没读多少书,对她要求很严,希望她出人头地、给家里争气;她从小学到大学一路顺利,也一心想干出一番成就,对得起父母。",
+        "大学毕业后独自到千里之外的宁波做护理,工作认真勤奋、对病人负责,多次得到病人和护士长表扬,被安排上责任班、带教新护士、负责科室业务学习,还外出进修。",
+        "近期作为骨干被抽调到新开设的病区,新护士长管理严格、对下属挑剔,她暗暗告诫自己绝不能出差错,以免影响在领导心目中的形象和晋升机会。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "错发口服药被病人投诉后,第二天护士长在晨会上当众点名严厉批评她,并把差错上报护理部",
+          "conditional_assumptions": "如果我出了差错被上报,领导就会认定我不行,晋升的机会就彻底没了",
+          "compensatory_strategies": "每次发药反复核对好几遍,下班后还在脑子里一遍遍过当天的操作,尽量避免和护士长单独接触",
+          "automatic_thoughts": "这下全完了,我这些年攒下的好印象一下子就毁了,前途也没了。",
+          "cognitive_pattern": "Catastrophizing"
+        },
+        {
+          "event": "夜里躺在床上回想错发药的经过,意识到只是那天太忙,一时没核对仔细",
+          "conditional_assumptions": "我必须做到最好,工作中不能出任何差错,出了错就是不可原谅的",
+          "compensatory_strategies": "更加严苛地要求自己,加量检查、反复自查,一有疏忽就自责到睡不着",
+          "automatic_thoughts": "我怎么能犯这种错,我就应该一点差错都没有。",
+          "cognitive_pattern": "Should Statements"
+        },
+        {
+          "event": "新病区护士长查房时翻看她的护理记录,看了很久却什么也没说",
+          "conditional_assumptions": "护士长不表扬我,就说明她不认可我、在专门盯着我的错",
+          "compensatory_strategies": "在护士长面前格外紧绷,回到护士站却忍不住冲病人和同事发火",
+          "automatic_thoughts": "她肯定已经认定我靠不住了,就等着我再出错好报上去。",
+          "cognitive_pattern": "Mind Reading"
+        }
+      ],
+      "core_demands": "希望咨询师帮她缓解错发药事件之后持续的焦虑、烦躁和失眠多梦;看清'必须做到最好、不能出任何差错'的要求如何让她在出错后陷入自责;减少对护士长态度的揣测,学会放松和自我减压,合理安排工作和生活,找回以前那个温和、积极的自己,不再把火气撒在病人和同事身上。",
+      "first_talk": "我工作一向都很认真负责的,可就那一次发错了药……从那以后我整个人都不对了,晚上睡不着,白天看谁都烦。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Catastrophizing",
+        "Should Statements",
+        "Mind Reading"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 27,
+        "source_title": "消除焦虑情绪，生活精神百倍",
+        "source_category": [
+          "情绪管理"
+        ],
+        "source_techniques": [
+          "NLP疗法"
+        ],
+        "inferred_fields": [
+          "education",
+          "family_status",
+          "children"
+        ],
+        "note": "原文技术标为NLP疗法,实际描述为合理情绪疗法加放松训练;原文写45岁且与室友合住,婚育情况未提及,family_status据此谨慎补全。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_16",
+      "name": "李鑫",
+      "age": "19周岁",
+      "age_numeric": 19,
+      "gender": "女",
+      "occupation": "大一学生",
+      "education": "大学本科在读",
+      "family_status": "单亲家庭的独生女。小学四年级时母亲在一次交通事故中身亡，此后由父亲独自抚养；父母原都是某厂职工，家里经济不算富裕，过去是小康之家。父亲在生活上照顾得无微不至，却把全部希望寄托在她的学习上，唯一的要求就是'好好学习'，对她的心事很少过问。",
+      "children": [],
+      "medical_history": "原文未提及躯体疾病及家族史，按无重大躯体疾病处理。自小学四年级丧母后长期郁郁寡欢，目前独来独往、上课常走神发呆、回避他人目光。原咨询师称'轻度自卑封闭症'（非标准诊断）。未做量表评估。未提及自伤自杀念头，无精神病性症状。",
+      "language_features": "声音很轻，回答简短，多是'嗯''还好''没什么'；很少看对方的眼睛，目光常落在桌面或窗外；被人夸漂亮时会不自在地低头、拽袖子；提到妈妈会突然沉默很久；遵守纪律、很有礼貌，但神情楚楚可怜，和她高挑秀丽的外表很不相称。",
+      "main_problem": "上了大学，她依旧上学放学独来独往，在教室里一个人坐着发呆，很少和同学交谈，遇到老师同学不打招呼、回避目光，上课常开小差、心不在焉。自从小学四年级母亲车祸去世，她就变得郁郁寡欢、不合群，成绩曾因自卑孤独一落千丈；家里只关心她的学习，她找不到可以倾诉的人，渐渐把自己封闭起来，做事缺乏自信。",
+      "topic": "自卑与社交退缩",
+      "core_beliefs": [
+        "我是没人真正关心的人",
+        "我比不上别人，说出来的话也没人想听",
+        "把自己封闭起来，就不会再受伤"
+      ],
+      "growth_experiences": [
+        "小时候父母都是厂里职工，家里虽不富裕却其乐融融，她聪明伶俐、活泼可爱，被父母视为掌上明珠。",
+        "小学四年级时母亲在交通事故中身亡，她深受打击，变得郁郁寡欢、不愿与人交往，成绩因自卑孤独一落千丈。",
+        "此后家里生活上照顾周到，却只要求她'一切为了学习'，心理上的关心很少；青春期渴望被理解却找不到倾诉对象，慢慢习惯了把自己关起来。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "下课后同学们三三两两结伴去食堂，没有人叫她",
+          "conditional_assumptions": "如果别人不主动来找我，就说明我不受欢迎、没人在乎",
+          "compensatory_strategies": "独来独往，故意最后一个离开教室，避免和别人同路",
+          "automatic_thoughts": "从来就没人真正在乎我，到哪儿都一样。",
+          "cognitive_pattern": "Overgeneralization"
+        },
+        {
+          "event": "在走廊上迎面碰到辅导员和几个同班同学",
+          "conditional_assumptions": "如果我跟他们打招呼，他们会觉得我奇怪、不想理我",
+          "compensatory_strategies": "低头装作没看见，避开对方的目光快步走过",
+          "automatic_thoughts": "他们肯定觉得我是个怪人。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "有同学夸她长得漂亮，邀请她一起参加社团的文艺表演",
+          "conditional_assumptions": "别人对我好只是客气，不代表我真的有什么价值",
+          "compensatory_strategies": "笑一笑就推掉，不敢参加任何集体活动",
+          "automatic_thoughts": "长得好看又怎么样，我其实什么都不行，人家也就随口一说。",
+          "cognitive_pattern": "Disqualifying the Positive"
+        }
+      ],
+      "core_demands": "希望咨询师帮她慢慢走出长期的孤独和自卑，敢于和同学交往、参加集体活动；处理母亲去世后一直压在心里的难过；找到与家人沟通、说出心事的方式；上课能更集中精力。",
+      "first_talk": "我也不知道该说什么……就是一直一个人，习惯了。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Overgeneralization",
+        "Mind Reading",
+        "Disqualifying the Positive"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 15,
+        "source_title": "少女在单亲家庭成长出现心理问题的咨询案例",
+        "source_category": [
+          "个人成长"
+        ],
+        "source_techniques": [
+          "N/A"
+        ],
+        "inferred_fields": [
+          "name",
+          "family_status",
+          "medical_history",
+          "language_features"
+        ],
+        "note": "原文自相矛盾：简述写母亲在其小学四年级时车祸身亡，正文却称'母亲'寄望学习、建议与母亲交流；画像保留母亲去世这一核心事件，正文中在世的家长处理为父亲；原文未用特定疗法，'轻度自卑封闭症'为非标准诊断。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_22",
+      "name": "李晓静",
+      "age": "15周岁",
+      "age_numeric": 15,
+      "gender": "女",
+      "occupation": "初三学生",
+      "education": "初中在读",
+      "family_status": "家住河南省许昌市许昌县，父母均为进城务工人员，父亲卖菜，母亲在饭店打工，均为初中文化；家境贫困，有一个弟弟。父亲对她学习要求严格，盼她考上名牌大学让家里在村里出人头地、给弟弟做榜样；母亲生活上照顾周到，但父母和她很少交流思想。",
+      "children": [],
+      "medical_history": "身体健康，发育良好，无重大躯体疾病史，无家族精神病史及遗传病史。未做量表评估。近四周睡眠质量下降，夜里常醒、多梦，胃口差、没食欲，常感疲惫；无幻觉妄想，无自伤自杀念头。",
+      "language_features": "内向拘谨，声音不大但表达流畅；回答问题前会先想一下，习惯说'我觉得我应该……'；说到父母卖菜、打工的辛苦会红眼眶，赶紧低头擦掉；很少主动展开话题。",
+      "main_problem": "2015年1月第一次全市联考没考好，她担心第二次联考再考不好就上不了重点高中，更考不上理想的大学，辜负父母的期望。近四周情绪低落、焦虑，上课精力不集中、学习效率下降，晚上睡不好、吃不下饭。",
+      "topic": "考试焦虑",
+      "core_beliefs": [
+        "我是全家的希望，考不好就是辜负了爸妈",
+        "一次没考好，说明我不行了",
+        "我必须严格要求自己，不能出一点差错"
+      ],
+      "growth_experiences": [
+        "父母靠卖菜、在饭店打工供她和弟弟读书，父亲常说'家里穷，在村里没地位，就靠你考出去'。",
+        "从小性格内向、胆小听话，小学成绩非常优秀，一直是好学生；做事严谨、追求完美，除了学习没什么爱好，也没有知心朋友。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "拿到第一次联考成绩单，数学比平时低了一大截",
+          "conditional_assumptions": "一次考试失利，就说明我的真实水平已经下滑了",
+          "compensatory_strategies": "把所有课余时间都用来补数学，不敢休息，连吃饭都在背公式",
+          "automatic_thoughts": "这次没考好，下次联考、中考肯定也都考不好。",
+          "cognitive_pattern": "Overgeneralization"
+        },
+        {
+          "event": "周末去菜摊帮忙，看到父亲凌晨进货、手冻得裂口子",
+          "conditional_assumptions": "如果我考不好，父母吃的苦就都白费了，那全是我的错",
+          "compensatory_strategies": "不敢跟父母提成绩，回家就关门学习，把焦虑憋在心里",
+          "automatic_thoughts": "爸妈这么辛苦，我要是考砸了，就太对不起他们了。",
+          "cognitive_pattern": "Personalization"
+        },
+        {
+          "event": "第二次联考前一晚躺在床上，翻来覆去睡不着",
+          "conditional_assumptions": "如果这次考不好，我的前途就毁了",
+          "compensatory_strategies": "半夜起来再看错题本，第二天头昏脑涨",
+          "automatic_thoughts": "这次要是再考不好，我就全完了，重点高中肯定没戏。",
+          "cognitive_pattern": "Catastrophizing"
+        }
+      ],
+      "core_demands": "希望咨询师帮她减轻对第二次联考的焦虑，睡得着、吃得下；重新看待'一次没考好就全完了、对不起父母'的想法；恢复上课的专注力，平稳度过中考前的阶段。",
+      "first_talk": "老师……我就是特别怕下次联考再考砸，我爸妈那么辛苦供我读书，我要是考不上重点高中就太对不起他们了。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Overgeneralization",
+        "Personalization",
+        "Catastrophizing"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 21,
+        "source_title": "女初中生焦虑问题的案例 总结",
+        "source_category": [
+          "一般心理问题"
+        ],
+        "source_techniques": [
+          "合理情绪疗法"
+        ],
+        "inferred_fields": [
+          "name",
+          "language_features",
+          "growth_experiences"
+        ],
+        "note": "原文与下标20几乎是同一模板（效果评估段甚至仍写'程某'），仅地址、父母职业、病程（四周）不同；画像据此作了差异化处理。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_43",
+      "name": "刘晓燕",
+      "age": "27周岁",
+      "age_numeric": 27,
+      "gender": "女",
+      "occupation": "验光师(原在北京一家眼镜店工作,一个月前发病后回家休养)",
+      "education": "大专",
+      "family_status": "未婚,汉族。一个月前因情绪失控被家人从北京接回天津家中,与父母、弟弟同住。家庭经济条件一般,母亲和弟弟很支持她就诊,但家人对'精神分裂症'的诊断有怀疑,期望一两次咨询就能有大变化。她在当地出生却一直没有本地户口。",
+      "children": [],
+      "medical_history": "一个月前在天津安定医院被诊断为精神分裂症,正在服用抗精神病药物(药名不详)。服药初期效果较好,随后出现恶心呕吐、头晕、浑身无力等不适。存在被仪器定位、被窃听感,以及内心想法被他人透视的感觉,怀疑前公司老板在用仪器控制自己,将呕吐乏力归因于'被仪器定位',将头晕归因于药物,类似被害妄想;视野变窄,思辨能力有所减弱。初中时做过一次心理咨询。家族史及是否住院原文未提及。未做量表评估。原文未提及自伤自杀。",
+      "language_features": "说话简短、带着戒备,当着母亲和弟弟时不太愿意多讲,更愿意单独和咨询师谈,很怕更多人知道她的隐私;思路尚清楚,谈到'仪器'时语气笃定并会压低声音;形容自己'内向、不会处理关系、容易得罪领导',但讲到自己干活卖力时会微微挺直身子。",
+      "main_problem": "一个月前她在北京工作时情绪失控,被家人接回天津;她总觉得自己被一种先进仪器定位和窃听,心里的想法会被别人看穿,担心自己不好的念头被人知道而尴尬;她认为前一个公司的老板在用仪器控制她,身体的呕吐和无力就是仪器造成的,头晕则是药吃的。她对自己的评价是内向、不会处理人际关系、容易得罪领导,但干活踏实、肯吃苦、热心肠。",
+      "topic": "精神分裂症康复期适应",
+      "core_beliefs": [
+        "我不会处理人际关系,总会得罪领导",
+        "我心里的想法藏不住,会被别人看穿",
+        "我必须拼命干活才能被人接纳"
+      ],
+      "growth_experiences": [
+        "在当地出生却一直没有本地户口,中考成绩超过本地高中分数线,也只能读中专,后来又读了大专,心里一直有落差和自卑。",
+        "从小喜欢画画,因为家庭经济条件不好,没能报考美术院校。",
+        "工作后总是抢着干脏活累活、不跟人争,和第一位老板相处不好,第二位老板说她直爽实在、认真负责,对她挺照顾。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "回家后经常恶心呕吐、浑身没劲,躺在床上时总觉得有东西在盯着自己",
+          "conditional_assumptions": "如果我身体有说不清的难受,又有被盯着的感觉,那就一定是有人在用仪器对付我",
+          "compensatory_strategies": "尽量不出门,不用手机说重要的事,对家人说自己'没病',对服药半信半疑",
+          "automatic_thoughts": "我感觉得到,一直有仪器在定位我,这肯定不是病。",
+          "cognitive_pattern": "Emotional Reasoning"
+        },
+        {
+          "event": "母亲和弟弟陪她出门,路上有陌生人看了她几眼",
+          "conditional_assumptions": "如果别人看我,那就说明他们已经知道了我心里那些不好的想法",
+          "compensatory_strategies": "低头快走,尽量不和人对视,心里有'不好'的念头时就拼命压下去",
+          "automatic_thoughts": "他们都知道我在想什么了,太丢人了。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "回想在北京时没能处理好和第一位老板的关系",
+          "conditional_assumptions": "如果我和领导关系不好,那一定是因为我这个人有问题",
+          "compensatory_strategies": "以后更加拼命地抢着干脏活累活,不敢表达不同意见",
+          "automatic_thoughts": "我就是个不会做人、只会得罪领导的人。",
+          "cognitive_pattern": "Labeling"
+        }
+      ],
+      "core_demands": "希望咨询师在不否定她感受的前提下,让她有一个安全、平等、能保守隐私的地方说说心里的不安;降低被监视、被看穿带来的不安全感;帮她看到自己踏实、认真、有韧劲等长处;同时配合精神科医生,处理药物不适,把复诊调药和日常康复安排起来。",
+      "first_talk": "我吐、浑身没劲儿,不是病……是有人拿仪器在定位我。头晕倒是吃药吃的。这些话,能不能就咱俩说?",
+      "difficulty": "hard",
+      "distortion_types": [
+        "Emotional Reasoning",
+        "Mind Reading",
+        "Labeling"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 42,
+        "source_title": "精神分裂康复期的心理咨询",
+        "source_category": [
+          "精神分裂症"
+        ],
+        "source_techniques": [
+          "叙事疗法"
+        ],
+        "inferred_fields": [
+          "name",
+          "family_status",
+          "core_beliefs",
+          "language_features"
+        ],
+        "note": "原案例为精神分裂症康复期、叙事疗法,有被害/思维被洞悉体验并在服抗精神病药;画像如实保留精神病性症状,CBT工作需与精神科治疗配合,不能替代药物。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_52",
+      "name": "李柠",
+      "age": "30周岁",
+      "age_numeric": 30,
+      "gender": "女",
+      "occupation": "培训机构教师",
+      "education": "本科",
+      "family_status": "已婚,与丈夫同住,在亲密关系中比较依赖丈夫。和父母、朋友、同事的关系都让她感到有压力。小时候父亲经常逼她参加演讲和表演。昵称'柠檬'。子女情况原文未提及。",
+      "children": [],
+      "medical_history": "初次来访时呈轻度抑郁状态,已服用抗抑郁药物近半年(药名不详);容易情绪低落、经常感到疲惫、力不从心,社会功能正常。有过让她难以释怀的创伤性往事(具体未详述)。未做量表评估。无精神病性症状,原文未提及自伤自杀。",
+      "language_features": "表达能力强、对自己的感受能说得很清楚,但声音偏轻、语调平,常说'我太累了''我应付不了';谈到人际场合时身体会不自觉地缩起来、低头;说到唱歌、追星时语气明显轻快,脸上会有笑意;回想难堪往事时会默默流泪。",
+      "main_problem": "她容易情绪低落,对自己评价很低,总觉得自己很失败,总会想起过去一些难堪的场景和经历;和人打交道让她觉得很累、很有压力,不想被人看见,在关系中又过度依赖;她常常疲惫、力不从心,很在意别人的眼光和自己的身材,一直在减肥;只有听歌、唱歌、追星的时候才觉得快乐放松。她服用抗抑郁药近半年,主动想通过咨询改变自己。",
+      "topic": "抑郁情绪",
+      "core_beliefs": [
+        "我是个失败的人",
+        "和人打交道一定会出丑,最好别被人看见",
+        "只有表现得足够好,别人才会接纳我"
+      ],
+      "growth_experiences": [
+        "小学时经常被爸爸逼着参加演讲和各种表演,虽然能逼着自己去做,但那都不是她自愿的,每次都需要拼尽全力。",
+        "从小学开始就喜欢唱歌、追星,一直有喜爱的偶像团队,听歌唱歌时觉得自己像是'另一个世界'里更美好的自己。",
+        "经历过一些难堪的往事和创伤性事件,至今会反复浮现;一直对自己的身材不满意,多次尝试减肥。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "单位聚餐,同事们轮流聊天说笑,有人点名让她也说两句",
+          "conditional_assumptions": "如果我在人前表现得不自然,大家就会看不起我",
+          "compensatory_strategies": "提前找借口早退,能不参加的聚会都推掉,实在推不掉就坐在角落低头玩手机",
+          "automatic_thoughts": "他们肯定都在看我出丑,觉得我又胖又无趣。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "晚上一个人在家,脑子里又冒出多年前一次在台上表演出错、被人笑的场景",
+          "conditional_assumptions": "如果我出过丑,那些难堪就代表了我这个人",
+          "compensatory_strategies": "反复回想那些画面,越想越自责,靠刷视频、听歌把念头压下去",
+          "automatic_thoughts": "我这辈子净是这种丢人的事,好的时候根本想不起来。",
+          "cognitive_pattern": "Mental Filter"
+        },
+        {
+          "event": "工作上有个学生家长对她的安排提了意见,她处理得手忙脚乱",
+          "conditional_assumptions": "如果我连这种局面都应付不了,就证明我不行",
+          "compensatory_strategies": "回家后什么都不想做,躺着发呆,向丈夫倾诉并要他反复安慰自己",
+          "automatic_thoughts": "我就是个失败的人,什么事都处理不好。",
+          "cognitive_pattern": "Labeling"
+        }
+      ],
+      "core_demands": "希望咨询师帮她缓解低落、疲惫的状态;松动'我很失败''别人都在看我出丑'的想法,减少对过去难堪画面的反刍;降低人际交往中的压力和对丈夫的过度依赖,提高自我接纳,也看看那些让她放不下的往事;同时继续配合药物治疗。",
+      "first_talk": "我也说不清哪里不对……就是一跟人打交道就特别累,总觉得自己很失败,吃了半年药,还是想来好好聊聊。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Mind Reading",
+        "Mental Filter",
+        "Labeling"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 51,
+        "source_title": "完形之两极对话——内心深处的渴望",
+        "source_category": [
+          "自我成长"
+        ],
+        "source_techniques": [
+          "完形治疗"
+        ],
+        "inferred_fields": [
+          "name",
+          "occupation",
+          "education",
+          "language_features",
+          "cognitive_chains"
+        ],
+        "note": "原文为第25次完形双椅会谈,画像回溯到半年前初次来访时的状态,咨询期间才开始的直播经历未纳入;职业依据原文'学生'推断为教师。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_39",
+      "name": "韩雨晴",
+      "age": "18周岁",
+      "age_numeric": 18,
+      "gender": "女",
+      "occupation": "高三理科学生",
+      "education": "高中在读",
+      "family_status": "独生女,父母都是知识分子,家庭收入较高,生活环境优越;父母对学习要求十分严格,考试偶有失误就要受到惩罚,对她考上大学寄予很大希望。最近一个月她常莫名对父母发脾气,与父母关系紧张。",
+      "children": [],
+      "medical_history": "身体健康,无重大躯体疾病史,医院检查无器质性病变;父母无人格障碍及神经症性障碍,家族无精神疾病史;无咨询或心理治疗史,无不良嗜好。近一个多月入睡困难、睡眠质量下降、食欲下降、记忆力下降、注意力不集中。SAS标准分59(轻度焦虑);SDS标准分40(未达抑郁水平);SCL-90焦虑因子3.2、抑郁因子2.2,其余在正常范围。",
+      "language_features": "讲话清晰流利,整体比较自如、懂礼貌,但一谈到考试就愁眉苦脸、语速变快;常把'必须''不能失误''对不起爸妈'挂在嘴边;坐着时会不自觉地抖腿、搓手,和她在自习课上坐立不安的样子一样。",
+      "main_problem": "进入高三后学习特别紧张、压力很大,在一次模拟考试前她过度紧张焦虑,没发挥好,各科成绩都很差。她觉得这样的成绩很难考上理想的大学,考不上就特别对不起父母,老师和同学也会从此看不起她。近一个多月入睡困难、食欲下降、记忆力和注意力下降,上课走神、回答问题不积极、自习坐立不安,一想到考试就焦虑害怕,还常莫名对父母发脾气。眼看高考临近,她心里很着急,希望改变这种状态。",
+      "topic": "考试焦虑",
+      "core_beliefs": [
+        "我的考试成绩必须每次都很优秀,不能有任何失误",
+        "考不上大学,我就对不起父母",
+        "成绩不好,别人就会看不起我"
+      ],
+      "growth_experiences": [
+        "独生女,父母都是知识分子,家境优越,从小经历的挫折很少。",
+        "父母对学习要求十分严格,考试偶尔失误就要受到惩罚;她也一直严格要求自己,从小学到高中成绩名列前茅,老师和家长都对她寄予很高期望。",
+        "从小听话懂事,性格内向、好胜心强、追求完美,习惯用好成绩换取父母和老师的认可。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "高三一次模拟考试前过度紧张,结果各科成绩都很差,和平时的名次差了一大截",
+          "conditional_assumptions": "一次考不好,说明我高考也考不上理想的大学",
+          "compensatory_strategies": "熬夜加题量,把每次小测都当成高考,考前更加紧张",
+          "automatic_thoughts": "照这样下去,我肯定考不上好大学了。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "模考成绩发下来,前后桌同学都在对答案、比分数",
+          "conditional_assumptions": "成绩一下滑,老师和同学就不会再看得起我",
+          "compensatory_strategies": "低头装作做题,回避和同学讨论成绩,下课也不离开座位",
+          "automatic_thoughts": "他们肯定都在想:她也不过如此。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "晚上做数学卷子时一道题卡了很久,想到离高考只剩几个月",
+          "conditional_assumptions": "我必须每次都考得优秀,不能有任何失误,否则就对不起父母",
+          "compensatory_strategies": "逼自己做到半夜,妈妈进来问一句就不耐烦地顶回去",
+          "automatic_thoughts": "我不能再出一点错了,不然真的对不起爸妈。",
+          "cognitive_pattern": "Should Statements"
+        }
+      ],
+      "core_demands": "希望咨询师帮她缓解一想到考试就焦虑害怕的状态,改善入睡困难、食欲下降和注意力不集中;看清'必须每次都优秀''考不上就对不起父母''别人会看不起我'这些想法,学会理性看待一次考试失利;学一些放松方法,以较平稳的心态迎接高考,也缓和和父母之间的紧张关系。",
+      "first_talk": "上次模考我考砸了,各科都很差……高考就快到了,我现在一想到考试就心慌,晚上也睡不着。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Fortune Telling",
+        "Mind Reading",
+        "Should Statements"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 38,
+        "source_title": "考试焦虑的心理咨询",
+        "source_category": [
+          "自我成长"
+        ],
+        "source_techniques": [
+          "合理情绪疗法"
+        ],
+        "inferred_fields": [
+          "language_features"
+        ],
+        "note": "原文咨询目标写'SDS从59分降到53分以下',与测验结果(SAS 59、SDS 40)不符,疑为笔误,画像按测验结果书写。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_38",
+      "name": "马浩然",
+      "age": "19周岁",
+      "age_numeric": 19,
+      "gender": "男",
+      "occupation": "某重点大学一年级学生",
+      "education": "本科在读",
+      "family_status": "父母均为农民,在家干农活供他上大学;原文未提及兄弟姐妹。入学后在学校住宿,尚未建立起良好的社会支持系统。",
+      "children": [],
+      "medical_history": "大学入学体检正常,既往无躯体疾病及精神疾病史,家族无精神疾病史。近一个月出现头痛、胸闷、心慌、失眠,紧张、注意力不集中,学习效率很差。SCL-90总分167,躯体化2.1,人际关系1.8,焦虑2.4,抑郁1.9,精神病性1.5,恐怖1.7;SAS标准分56(轻度焦虑)。",
+      "language_features": "衣着干净整洁,说话紧张,有时停下来找词;能主动讲自己的身体不适,讲到成绩排名时声音变小;提到父母在家干农活会红了眼眶;常说'人家都……''我什么特长都没有'。",
+      "main_problem": "他从小学到高中成绩一直名列前茅,考进重点大学后决心好好学习、将来找个好工作,但一个月前的期中考试排在专业后三分之一;看到周围同学不仅成绩好、还多才多艺,在学生会和社团都找到了自己的位置,自己却没什么特长,一直引以为豪的成绩也没了优势。他觉得自己没用、处处不如人,想到父母在家干农活供他读书又很内疚;不愿主动和同学交往,寂寞孤独,开始头痛、胸闷、心慌、失眠,越担心学习越焦虑,学习效率很差,但又不甘心就这么算了。",
+      "topic": "新生适应",
+      "core_beliefs": [
+        "我必须样样排在前面,否则就是失败",
+        "我得让所有人都认可我",
+        "考不好就对不起在家辛苦干活的父母"
+      ],
+      "growth_experiences": [
+        "父母都是农民,靠种地供他读书,他从小就知道要靠读书走出去。",
+        "个性好强、自尊心强,从小学到高中成绩一直名列前茅,童年几乎没受过挫折,高考顺利考上重点大学。",
+        "进入大学后第一次发现身边同学既会学习又多才多艺,而自己除了成绩没有别的特长。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "期中考试成绩公布,他排在专业后三分之一",
+          "conditional_assumptions": "如果我不能排在前面,就说明我根本不行",
+          "compensatory_strategies": "熬夜刷题、延长学习时间,越学越紧张,上课却集中不了注意力",
+          "automatic_thoughts": "我真没用,上了大学就成了垫底的。",
+          "cognitive_pattern": "Labeling"
+        },
+        {
+          "event": "看到室友在学生会竞选中当选、同班同学在社团晚会上表演才艺",
+          "conditional_assumptions": "别人都多才多艺,我只会读书,我就是处处不如人",
+          "compensatory_strategies": "不参加社团活动,也不主动和同学交往,一个人去图书馆",
+          "automatic_thoughts": "人家什么都会,我什么特长都没有,根本没法跟他们比。",
+          "cognitive_pattern": "Comparing and Despairing"
+        },
+        {
+          "event": "宿舍几个同学正聊得热闹,他推门进去时大家停了一下",
+          "conditional_assumptions": "如果别人不认可我,就说明我在这里不受欢迎",
+          "compensatory_strategies": "尽量晚回宿舍,能不说话就不说话",
+          "automatic_thoughts": "他们肯定觉得我又土又没意思。",
+          "cognitive_pattern": "Mind Reading"
+        }
+      ],
+      "core_demands": "希望咨询师帮他缓解近一个月的焦虑、失眠以及头痛、胸闷、心慌,让上课能重新集中注意力;正视期中成绩和与同学的差距,改变'必须样样排在前面''要所有人都认可我'的想法,全面认识和接纳自己;找到和同学建立关系的办法,重新树立自信,适应大学生活。",
+      "first_talk": "我高中一直是年级前几名的,结果这次期中考到了专业后三分之一……我觉得我上了大学就什么都不是了。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Labeling",
+        "Comparing and Despairing",
+        "Mind Reading"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 37,
+        "source_title": "新生入学适应不良",
+        "source_category": [
+          "自我成长"
+        ],
+        "source_techniques": [
+          "合理情绪疗法"
+        ],
+        "inferred_fields": [],
+        "note": ""
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_35",
+      "name": "邢磊",
+      "age": "29周岁",
+      "age_numeric": 29,
+      "gender": "男",
+      "occupation": "某大学后勤技师",
+      "education": "大专",
+      "family_status": "家中最小,有一个姐姐;父亲是司机,身材高大、大男子主义、管教严厉,母亲是小学教师,比较宠他;家庭经济条件一般。自己一个人住在普通社区。与前女友相恋三个多月、双方家人已商议婚事,后因婚房问题争吵,他一气之下回老家与家人介绍的姑娘领了结婚证(人口学资料登记为未婚),前女友得知后与他断了关系。",
+      "children": [],
+      "medical_history": "身体健康,无躯体疾病史,家族无精神病史。近一个多月睡眠差、入睡困难,注意力不集中、工作容易分心,但考勤良好。SAS标准分55,SDS标准分57;SCL-90总分156,人际关系敏感2.0,抑郁2.0,焦虑2.1。意识清楚,无幻觉妄想,自知力完整。",
+      "language_features": "个子高,说话声音却不大,性格内向、有点自卑,熟了以后话会多起来;面色忧郁,常叹气,反复说'是我太唐突了''我对不起她';讲到和前女友的往事细节很多,像放电影一样;讲到赌气领证那段会低头、搓手、长时间沉默。",
+      "main_problem": "一个多月前,他和相恋三个多月、已谈婚论嫁的女友因女方家要求买一套离她单位近的房子而起争执,父亲说家里买不起新房,要么住郊区那套、要么租房,要么就娶家里介绍的姑娘。他多次和女友商量未果,一次吵架中女友说了'不买房就分手'的气话,家人又一再催婚,他一赌气回老家和家人介绍的姑娘领了证。女友外出学习回来得知后如晴天霹雳,找他要回了两人以前的小物件。他后来才知道那只是气话。如今他满脑子都是她的影子,过去的画面反复浮现,觉得自己太唐突、对不起她、没保护好她,每天活在焦虑和自责里,情绪低落、烦躁、入睡困难、工作分心。",
+      "topic": "情感挫折",
+      "core_beliefs": [
+        "分手是我一手造成的,是我对不起她",
+        "男人就应该保护好自己的女人",
+        "我长相普通、条件一般,配不上更好的人"
+      ],
+      "growth_experiences": [
+        "在家排行最小,母亲宠爱他,父亲身材高大、大男子主义、管教严厉,他从不敢顶嘴,很多话不愿跟父亲说,习惯忍着。",
+        "父母对子女管教较严,他脾气温和、不轻易发火;多年外出打工,吃苦耐劳、任劳任怨,却不擅长处理自己的感情。",
+        "性格内向、有些自卑,恋爱中女友学历和工作都比他好,他一直觉得自己长相普通、条件上矮一截。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "夜里躺在床上,开车去接女友下班、两人一起出去玩的画面一幕幕浮现",
+          "conditional_assumptions": "她是我最喜欢、付出最多的人,失去她我就再也不会有这样的感情了",
+          "compensatory_strategies": "反复翻看两人以前的照片和聊天记录,越看越睡不着",
+          "automatic_thoughts": "那时候多好啊,全被我自己毁了。",
+          "cognitive_pattern": "Mental Filter"
+        },
+        {
+          "event": "得知女友当初说'不买房就分手'只是一时的气话",
+          "conditional_assumptions": "如果我当时够冷静、够有担当,就不会发生这一切",
+          "compensatory_strategies": "一遍遍在脑子里复盘每次争吵,责怪自己,在同事面前绝口不提这件事",
+          "automatic_thoughts": "都是我一手造成的,是我没保护好她。",
+          "cognitive_pattern": "Personalization"
+        },
+        {
+          "event": "前女友外出学习回来,听说他领了证,找他要回了两人以前的小物件",
+          "conditional_assumptions": "我心里这么内疚难受,说明我做的事不可原谅",
+          "compensatory_strategies": "不敢联系她,也不敢面对老家那边的婚事,只是闷着头自责",
+          "automatic_thoughts": "我心里这么难受,说明我真的是个罪人。",
+          "cognitive_pattern": "Emotional Reasoning"
+        }
+      ],
+      "core_demands": "希望咨询师帮他缓解分手和赌气领证之后一个多月的焦虑、自责与失眠;重新看待'分手全是我造成的、我对不起她'的想法,分清自己的责任和当时多方面的因素;学会接纳自己,敢于面对已经做出的选择及其后果,想清楚接下来如何面对现在的婚姻和生活。",
+      "first_talk": "我……我做了一件特别糊涂的事。一赌气跟别人领了证,现在天天脑子里都是她,我觉得特别对不起她。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Mental Filter",
+        "Personalization",
+        "Emotional Reasoning"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 34,
+        "source_title": "一例因分手而痛苦的咨询案例",
+        "source_category": [
+          "婚姻情感"
+        ],
+        "source_techniques": [
+          "合理情绪疗法"
+        ],
+        "inferred_fields": [],
+        "note": "原文称'刑某',按常见姓氏写作邢;原文人口学资料写'未婚',而个人陈述中已与家人介绍的姑娘领证,family_status按陈述写明并注明登记为未婚。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_11",
+      "name": "沈佳",
+      "age": "27周岁",
+      "age_numeric": 27,
+      "gender": "女",
+      "occupation": "待业（离职在家一段时间，正在找工作，同时通过网课备考）",
+      "education": "本科",
+      "family_status": "未婚。离职这段时间基本一个人待在家里，很少出门和人打交道，自觉'跟社会有点小脱节'；因为现实的经济需要，必须尽快找到一份工作，同时不想放弃正在备考的考试。",
+      "children": [],
+      "medical_history": "家族史及躯体情况原文未提及。近几天因找工作急躁、心烦，看网课静不下心，并为此感到害怕。未做量表评估。原文未提及自伤自杀或其他精神症状。",
+      "language_features": "写信求助式的表达，句子长，问题一个接一个连着抛出来；夹杂网络用语和语气词，如'/泪奔''呐''啦'；习惯先给自己打气'我也不笨啊'，紧接着又说'弄得我很害怕'；对老师很客气，结尾总要'请教一下老师的意见'。",
+      "main_problem": "之前有段时间没上班，在家听网课学得很懂、很通透，学习顺畅，很有上进心和自信；最近因为现实需要开始找工作，找得不顺，很急也很烦。这几天突然发现抽空看网课怎么也静不下心，她很害怕自己是不是变笨了，又担心找到工作后边上班边学也会是这种效率，连每天两门、各20分钟的网课计划都难以完成。",
+      "topic": "求职与备考焦虑",
+      "core_beliefs": [
+        "我必须一直保持专注高效，状态一掉就说明我能力出了问题",
+        "离开职场太久，我已经跟社会脱节，追不上别人了",
+        "事情要提前想清楚、确保不出岔子，我才能安心"
+      ],
+      "growth_experiences": [
+        "之前有一段时间没上班，一个人在家听网课，学得顺畅、很有冲劲和自信，她因此把'能静下心学'当成自己状态好的标志。",
+        "一直对自己有要求，希望靠考试提升自己、过上更好的生活，这个考试是她生涯规划里很重要的一环。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "找工作间隙打开网课视频，听了几分钟发现走神，怎么也静不下来",
+          "conditional_assumptions": "如果我听不进去课，就说明我脑子出了问题、变笨了",
+          "compensatory_strategies": "逼自己反复倒回去重听，越听越乱，干脆关掉去刷招聘网站",
+          "automatic_thoughts": "心这么乱、这么慌，肯定是我哪里不对劲了。",
+          "cognitive_pattern": "Emotional Reasoning"
+        },
+        {
+          "event": "想到以后找到工作要边上班边学习",
+          "conditional_assumptions": "现在不上班都静不下心，上班后更累，肯定更学不进去",
+          "compensatory_strategies": "上网到处搜'怎么静下心学习'，写信向老师一连问好几个'会不会'",
+          "automatic_thoughts": "上班以后我肯定也是这种效率，这考试就悬了。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "这几天投了不少简历，找工作并没有预想的顺利",
+          "conditional_assumptions": "一直待在家没上班，就说明我已经被社会落下了",
+          "compensatory_strategies": "急着四处投简历，心里越来越烦躁",
+          "automatic_thoughts": "我跟社会都脱节了，现在干什么都不顺。",
+          "cognitive_pattern": "Overgeneralization"
+        }
+      ],
+      "core_demands": "希望咨询师帮她缓解找工作带来的急躁和焦虑；弄明白现在静不下心是不是能力出了问题；学几个能让自己静下心来的调节方法；理清找工作和备考的关系，安排好上班后的学习节奏。",
+      "first_talk": "老师，我就是想问一下学习上静心的问题……之前听网课都好好的，这几天突然就静不下来了，弄得我好害怕。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Emotional Reasoning",
+        "Fortune Telling",
+        "Overgeneralization"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 10,
+        "source_title": "工作OR学习，焦虑让我一个都无法继续",
+        "source_category": [
+          "个人成长"
+        ],
+        "source_techniques": [
+          "N/A"
+        ],
+        "inferred_fields": [
+          "name",
+          "age",
+          "age_numeric",
+          "gender",
+          "education",
+          "family_status",
+          "core_beliefs"
+        ],
+        "note": "原文为书信咨询，信息很少，性别、年龄、学历及所备考试类型均未给出，按文意补全；原文未用特定疗法，咨询师仅给出放松调节建议。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_23",
+      "name": "王思雨",
+      "age": "22周岁",
+      "age_numeric": 22,
+      "gender": "女",
+      "occupation": "某大学历史系大三学生（住校）",
+      "education": "本科在读",
+      "family_status": "未婚，独生女，家在外地；父亲经商，母亲是公务员，家庭关系和睦；祖父母、外祖父母均健在但不同住。住校，节假日回家，与室友相处融洽。一个月前被交往两年多的男友（外校毕业、已到外地工作）提出分手。",
+      "children": [],
+      "medical_history": "既往体健，无重大器质性疾病、外伤手术及传染病史，无精神疾病及家族遗传病史。SDS标准分58分，轻度抑郁；SAS标准分52分，轻度焦虑。近一个月入睡困难、常做噩梦、易醒，晨起头晕脑胀、易疲劳、注意力不集中；无自伤自杀念头，无服药住院史。",
+      "language_features": "脸色苍白、显得疲惫，进门后低着头不主动说话，被问起才开口；叙述条理清楚、回答切题，语调适中；说到前男友换了手机号、和别的女孩交往时会突然落泪，说'凭什么'时声音发紧；对咨询抱有很高期待。",
+      "main_problem": "大一时在联谊会上认识外校大四男生，这是她的初恋，投入了全部感情。男友毕业去外地工作后逐渐冷淡，上个月以'没有共同语言'为由突然提出分手，随后换了手机号失联，她从对方室友处得知他已和单位的女孩交往。一个月来她又伤心又气愤，既觉得不公平、心生怨恨，又觉得自己比不上别人，郁闷焦虑、睡不好，不想去上课，学习效率下降。",
+      "topic": "失恋",
+      "core_beliefs": [
+        "我全心全意对一个人，他就应该同样爱我",
+        "被人抛弃，说明我不够好",
+        "被甩是一件很丢面子的事"
+      ],
+      "growth_experiences": [
+        "家中独女，从小成绩好、长相清秀，一直是家里的掌上明珠，从小学到大学几乎没遇到过挫折。",
+        "性格内向敏感，这段恋爱是第一次，听演唱会、看电影、交换生日和情人节礼物，她把对方当成未来的全部规划。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "男友在电话里说'我们现在没有共同语言了'，随后换了手机号再也联系不上",
+          "conditional_assumptions": "我对他那么好、那么爱他，他就必须同样对我",
+          "compensatory_strategies": "反复翻看两人的聊天记录和礼物，四处托人打听他的消息",
+          "automatic_thoughts": "他凭什么不爱我了？他应该对我负责，这太不公平了。",
+          "cognitive_pattern": "Should Statements"
+        },
+        {
+          "event": "从他室友那里得知，他已经和同单位的一个女孩在一起了",
+          "conditional_assumptions": "如果他选择了别人，那一定是我哪里不够好",
+          "compensatory_strategies": "偷偷搜那个女孩的照片，对着镜子挑自己的毛病，不愿见人",
+          "automatic_thoughts": "一定是我不够好，他才会离开我。",
+          "cognitive_pattern": "Personalization"
+        },
+        {
+          "event": "宿舍里同学聊起各自的男朋友，周末都有人约会",
+          "conditional_assumptions": "别人都被好好爱着，只有我被抛弃，说明我比不上别人",
+          "compensatory_strategies": "找借口不参加宿舍聚会，早上赖床不去上课",
+          "automatic_thoughts": "人家都过得那么好，我却被甩了，我真是比谁都差。",
+          "cognitive_pattern": "Comparing and Despairing"
+        }
+      ],
+      "core_demands": "希望咨询师帮她摆脱失恋后的痛苦、郁闷和焦虑，改善入睡困难、噩梦和疲惫；看清'我爱他他就必须爱我''被分手就是我不够好'这些想法，减轻自卑感，找回以前的自信；恢复正常上课和学习状态。",
+      "first_talk": "（沉默了一会儿）……我就是不明白，我那么爱他，他怎么说不要就不要了，连电话号码都换了。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Should Statements",
+        "Personalization",
+        "Comparing and Despairing"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 22,
+        "source_title": "一例由失恋引发焦虑的咨询案例报告",
+        "source_category": [
+          "焦虑性神经症"
+        ],
+        "source_techniques": [
+          "合理情绪疗法"
+        ],
+        "inferred_fields": [
+          "name",
+          "language_features"
+        ],
+        "note": "原文案例类别标为'焦虑性神经症'，但报告本身诊断为一般心理问题；原疗法为合理情绪疗法，不合理信念已转化为条件假设/自动思维。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_36",
+      "name": "周静怡",
+      "age": "28周岁",
+      "age_numeric": 28,
+      "gender": "女",
+      "occupation": "当地某国企会计兼出纳(兼做后勤工作)",
+      "education": "高中毕业,后进修取得大专学历,本科即将毕业",
+      "family_status": "农村家庭的独生女,未婚;母亲非常强势、要面子,当年托关系让她进国企,坚决反对她辞职做音乐。这几年有人给她介绍过两次男朋友,都没有成。单位离县城较远。",
+      "children": [],
+      "medical_history": "家族史原文未提及。四五年来持续烦躁、压抑,性格由活泼外向变得郁闷、不爱说话,自己怀疑得了抑郁症;饮食睡眠基本正常,无明显躯体不适,无言语迟钝、动作减缓;人际交往有轻微影响,社会功能基本正常。未做量表评估。",
+      "language_features": "电话里声音偏闷、语气疲惫,但吐字清楚、音色好听;常说'烦死了''没意思';一提到唱歌和音乐老师,语调明显上扬,随即又叹气'说了也没用';讲到母亲时带着怨气却不敢说重话;描述工作时会细数自己一个人干了几个人的活。",
+      "main_problem": "她高中毕业后被母亲托关系安排进当地一家国企,近百人的单位只有她一个人做会计出纳,还要兼做后勤,相当于一人干三四个人的活,大多时候忙得心情很差;她喜欢唱歌,业余跟音乐老师学了两年,老师很欣赏她,她想辞职从事音乐相关工作,母亲坚决反对,认为唱歌是青春饭、不稳定,国企收入稳定又让父母在乡亲面前有面子。再加上工作待遇和人际关系不顺、两次相亲没成,这种矛盾、烦躁、压抑的状态已经持续四五年,她怀疑自己得了抑郁症,于是打电话来咨询。",
+      "topic": "长期情绪低落",
+      "core_beliefs": [
+        "做不了自己喜欢的事,我这辈子就是在白白耗着",
+        "我必须把每件事都做得完美,出一点错都不行",
+        "在妈妈面前,我的想法永远不算数"
+      ],
+      "growth_experiences": [
+        "生在农村、是家里的独生女,母亲非常强势、好面子,家里的大事都由母亲说了算。",
+        "高中毕业后母亲托关系让她进了国企,父母因此在乡亲面前很有面子,她却从一开始就不喜欢这份工作。",
+        "业余跟音乐老师学了两年唱歌,老师很欣赏她,那是她最开心的时光;母亲坚决反对她转行后,她好几年都没再唱过歌。与此同时她一直坚持进修,已拿到大专学历,本科也快毕业。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "月底结账时,她一个人同时处理全单位的账目、出纳和后勤报销,忙到很晚",
+          "conditional_assumptions": "如果一直做这份不喜欢的工作,我的人生就毫无价值",
+          "compensatory_strategies": "硬撑着把每一项都做完做好,下班后什么都不想做,也不再碰唱歌",
+          "automatic_thoughts": "我这辈子就困死在这个单位了。",
+          "cognitive_pattern": "All-or-Nothing Thinking"
+        },
+        {
+          "event": "连续几年每天都觉得烦躁压抑,在网上看到介绍抑郁症的文章",
+          "conditional_assumptions": "我这么久都开心不起来,一定是心理出了大毛病",
+          "compensatory_strategies": "到处搜抑郁症的症状一条条对照,越对照越紧张",
+          "automatic_thoughts": "我这么难受,肯定是得了抑郁症。",
+          "cognitive_pattern": "Emotional Reasoning"
+        },
+        {
+          "event": "她再次跟母亲提起想辞职做音乐,母亲说'唱歌是吃青春饭,国企多稳定,你让我们在村里怎么见人'",
+          "conditional_assumptions": "我应该听妈妈的话,不能让父母在乡亲面前丢面子",
+          "compensatory_strategies": "把想法憋回去,不再提辞职,也不跟家里多说话",
+          "automatic_thoughts": "我就应该认命,根本没资格选自己想走的路。",
+          "cognitive_pattern": "Should Statements"
+        }
+      ],
+      "core_demands": "希望咨询师帮她弄清楚这四五年的烦躁压抑到底是怎么回事,缓解长期的郁闷情绪;理清工作和唱歌爱好之间的冲突,看看除了'辞职'和'认命'之外还有没有别的办法;重新看待自己的完美主义和对母亲的顺从,也处理好工作待遇、人际关系和恋爱上的困扰,让自己重新快乐起来。",
+      "first_talk": "我这四五年一直都特别烦、特别压抑,原来我挺开朗的,现在话都不想说……我是不是得抑郁症了?",
+      "difficulty": "medium",
+      "distortion_types": [
+        "All-or-Nothing Thinking",
+        "Emotional Reasoning",
+        "Should Statements"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 35,
+        "source_title": "一例关于恶劣心境者的心理调适",
+        "source_category": [
+          "恶劣心境"
+        ],
+        "source_techniques": [
+          "认知行为疗法"
+        ],
+        "inferred_fields": [
+          "language_features"
+        ],
+        "note": "原文为电话咨询,无来访者称呼和量表分数;来访者自疑抑郁症,原文评估为恶劣心境,画像只写其初诊时的自疑状态,不写评估结论。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_54",
+      "name": "刘雨涵",
+      "age": "13周岁",
+      "age_numeric": 13,
+      "gender": "女",
+      "occupation": "小学生",
+      "education": "小学六年级在读",
+      "family_status": "家里四口人,有一个五岁的弟弟。从小由妈妈带大,和父母关系总体不错,父母教育方式劳逸结合。弟弟总黏着她,家里人遇到弟弟的事都让她来做,她觉得家里关注弟弟多、不在意她有没有时间;近来和爸爸也时有矛盾,很希望妈妈能多陪陪她。",
+      "children": [],
+      "medical_history": "身体健康,家族史未提及。未做量表评估。属于升学压力和家庭关系引起的轻度焦虑,学习、交友功能良好,无自伤自杀念头。",
+      "language_features": "说话清楚、有礼貌,带着小大人的口气;平时不太说自己的想法,提到弟弟时会翻白眼、语气烦躁;说到要和同学分开时声音变低、有点舍不得;对沙盘很感兴趣,一说到要做沙盘就很主动。",
+      "main_problem": "她马上就要小学毕业升初中(原文称'中考'),面对即将升入的学校和那么多同学有些担心,希望考个好成绩、分进重点班,压力有点大;五岁的弟弟总黏着她,家里人一有弟弟的事就让她做,她觉得很烦,觉得家里人只关注弟弟;同时也很舍不得老师和同学。她之前体验过沙盘很喜欢,父母也支持,想来释放情绪。",
+      "topic": "升学压力",
+      "core_beliefs": [
+        "我必须考进重点班才不算落后",
+        "家里人更在乎弟弟,不在乎我",
+        "毕业了就会失去现在的朋友"
+      ],
+      "growth_experiences": [
+        "从小由妈妈带大,和妈妈很亲,和爸爸的关系不错但偶尔会闹别扭。",
+        "五岁的弟弟出生后,家里很多事都要她让着、帮着弟弟,时间一长心里很烦。",
+        "成绩中上等,老师很喜欢她,和同学相处得很好,对即将到来的毕业很不舍。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "毕业考试前一周,老师说升入初中后会按成绩分班",
+          "conditional_assumptions": "如果这次考不好,我就进不了重点班,以后就会落在后面",
+          "compensatory_strategies": "每天晚上多做一套卷子,做不完就着急,睡前还在想题",
+          "automatic_thoughts": "我肯定考不进重点班,到了新学校什么都比不过别人。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "她正在写作业,妈妈喊她去给弟弟拿玩具、陪弟弟玩一会儿",
+          "conditional_assumptions": "家里人让我照顾弟弟,说明他们只在乎弟弟",
+          "compensatory_strategies": "不情愿地去做,做完回房间关上门,也不跟爸妈说自己的感受",
+          "automatic_thoughts": "他们一点都不管我有没有时间,反正在他们眼里弟弟最重要。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "同学们开始在留言册上写毕业赠言,说以后要去不同的中学",
+          "conditional_assumptions": "一旦分开,大家就会把我忘了",
+          "compensatory_strategies": "反复翻看留言册,上课时也忍不住想,心里闷闷的",
+          "automatic_thoughts": "以后再也不会有这么好的同学和老师了,到了哪里都不会这样了。",
+          "cognitive_pattern": "Overgeneralization"
+        }
+      ],
+      "core_demands": "希望咨询老师帮她释放升学前的压力和烦躁情绪;减轻对分班考试的担心;说出自己对弟弟、对家里的委屈,让爸爸妈妈多关注她、妈妈多陪伴她;好好面对和老师同学的分别。",
+      "first_talk": "老师,我就是最近挺烦的,快考试了,弟弟还老黏着我……",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Fortune Telling",
+        "Mind Reading",
+        "Overgeneralization"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 53,
+        "source_title": "释放情绪缓解压力",
+        "source_category": [
+          "青少年心理健康"
+        ],
+        "source_techniques": [
+          "沙盘疗法"
+        ],
+        "inferred_fields": [
+          "name",
+          "growth_experiences",
+          "language_features"
+        ],
+        "note": "儿童来访者,原疗法为沙盘疗法;原文写'中考'但来访者为小学六年级,实为小升初,画像按小升初处理。 合并时因与#24重名改名为刘雨涵。"
+      }
+    },
+    {
+      "profile_id": "cpsycounr_mild_55_27",
+      "name": "王丽",
+      "age": "17周岁",
+      "age_numeric": 17,
+      "gender": "女",
+      "occupation": "高三学生（上学期）",
+      "education": "高中在读",
+      "family_status": "家住成都郊县，与父母同住；父母很疼爱她，对她寄予厚望，也比较爱面子，亲戚家孩子学习都很好。初中时常和父母因想法不同激烈争吵，高二起懒得吵、几乎不跟父母说话，与父亲彼此疏远。此次是父亲打电话预约、父母陪同前来。",
+      "children": [],
+      "medical_history": "数月前在成都一家公立医院精神科就诊（约十分钟）被诊断为重度抑郁症并开了西药，父母担心副作用未让她服用，近半年一直在吃中药调理。从初二开始，一旦做不好事情就用刀割左手臂，留有淡淡疤痕。睡眠差、常做噩梦，情绪低落、浑身无力，经期腹痛；成绩下降、不想上学。曾流露轻生念头，需重点评估自伤自杀风险。未做量表评估，家族史不详。",
+      "language_features": "表情满不在乎，挑离咨询师最远的位置坐，眼睛一直不看人；声音很小，但讲症状时流畅得像背好的台词，几乎不用情绪词；被问到真实想法时会沉默或叹气，说'说了也白说'；被触动后会突然崩溃大哭。",
+      "main_problem": "高三上学期，她睡不好、常做噩梦、情绪低落、没力气，和班上同学关系不好，成绩下滑，越来越不想上学。她觉得班上几个爱议论人的同学在说她坏话，想转学、不想写作业，内心其实已不想参加高考，想去打工或上职校，但认定爱面子的父母绝对不会同意，也早已不和父母说话。自初二起有割手自伤的习惯，近来流露出轻生念头。",
+      "topic": "抑郁情绪",
+      "core_beliefs": [
+        "我不考大学，就是整个家的耻辱",
+        "我说什么爸妈都不会听，说了也白说",
+        "别人都在背后说我坏话"
+      ],
+      "growth_experiences": [
+        "小时候性格开朗、朋友多，和爸爸很亲，常拉着他的手玩；长大后父女之间越来越生疏，谁也不看谁。",
+        "初中时常因想法不同和父母激烈争吵，从初二开始一做不好事情就割手；高二学习压力大，与同学渐渐疏远，表姐对她说'你高考考不好就是整个家庭的耻辱'。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "高二时听到传话，说班上几个爱评论人的同学在议论她",
+          "conditional_assumptions": "如果有人在议论，那一定是在说我的坏话",
+          "compensatory_strategies": "不再和同学来往，下课趴在桌上，想转学、不想去学校",
+          "automatic_thoughts": "她们都看我不顺眼，在背后说我坏话。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "想跟父母说自己不想参加高考、想去打工或上职校，话到嘴边又咽了回去",
+          "conditional_assumptions": "只要我说不想读书，爸妈一定会坚决反对，说也没用",
+          "compensatory_strategies": "不说话、不理父母，用生病、症状加重来逃避上学，做不好事情就割手",
+          "automatic_thoughts": "绝对不会同意的，我说了也白说，只能一直这样下去。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "家庭聚会上，表姐当着她的面说'你高考考不好，就是整个家庭的耻辱'",
+          "conditional_assumptions": "如果我考不上大学，爸妈在亲戚朋友面前丢的脸都是我造成的",
+          "compensatory_strategies": "硬撑着去上学却完全学不进去，晚上睡不着时想用伤害自己来解脱",
+          "automatic_thoughts": "爸妈那么爱面子，我要是不上大学，全家都会因为我抬不起头。",
+          "cognitive_pattern": "Personalization"
+        }
+      ],
+      "core_demands": "（起初是父母要求来访）希望咨询师帮她找到办法把'不想参加高考、想去打工或上职校'的真实想法告诉父母，并被父母理解；缓解低落、失眠和噩梦；不再用割手和轻生念头来应对压力；修复和父亲之间的疏离。",
+      "first_talk": "我睡眠不好，经常做噩梦，情绪很低落，身上没力气，每个月经期肚子还疼，跟同学关系也不好，成绩下降了。",
+      "difficulty": "hard",
+      "distortion_types": [
+        "Mind Reading",
+        "Fortune Telling",
+        "Personalization"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 26,
+        "source_title": "重度抑郁症的高中女生",
+        "source_category": [
+          "抑郁症"
+        ],
+        "source_techniques": [
+          "家庭治疗"
+        ],
+        "inferred_fields": [
+          "name",
+          "language_features"
+        ],
+        "note": "原文由父亲预约、父母陪同，但实际接受咨询的是女儿，故以女儿为画像主体；原疗法为家庭治疗，咨询师关于'症状是对父母的抗议/继发获益'的推测未写入画像。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "modality": "cbt",
+  "files": {
+    "closing_hint.txt": "7db4787dbe80786701f9627690c47dfce23c6d9f9dcdb4b366b94213c70a4d03",
+    "conceptualization_gate_system.txt": "00f75015184e0833bbea2fa253e87b5338b5437d506ef6c71fd4a8aa06d6e86f",
+    "end_judge_system.txt": "459cae20cf9543d0772c99ce855f7e7c412f12c76019946efd883ca5f5e0e033",
+    "history_compact_system.txt": "c112a5d7ef4968ce340e6f8284a8ea467a24c2ebb9c45d33c8c5e79843cd15da",
+    "intervention_gate_system.txt": "af9feeaafb345d523eff42ec6a20eab3e86b53898038fdfbea27a83e632998c9",
+    "output_format_none.txt": "b5435c4b90e3ecb48a23d8e06ac315acdb290ed1f6b77db25b99e6e5ffebd990",
+    "profile_compact_narrative_system.txt": "8dcaa2b25fe4320ededfe694533e8ef04ac0e7600a53dd0597c48a7162a75298",
+    "profile_compact_system.txt": "12e422a3b84ed233633f6f2bb5062698296b8c143d9be5f6ebd77745443f7804",
+    "profile_system.jinja2": "8fce21378c9ca3ab466c9c086950b8fe49f3339d72d3d8a24abe91bf5c3350e9",
+    "profile_user.jinja2": "f61db3ca3a499e46ae85792f4a20ba0bf7556e997f1beee74b66ccd5ad1a3a62",
+    "skills_stage1.json": "11971fd3a2027f3758b6503355feb7461e88c97039c8a379887f301ae0f99a0f",
+    "skills_stage2.json": "e19994f72c32224f8c2faaa90c72bd68b0b44abfeb91186370ea9bd0992deefb",
+    "skills_stage3.json": "3ecee4d551f8f3132c1d15f9b106fc0ddd977ade26ed0e3fa315117bda574ff4",
+    "summary_system.jinja2": "0406cbc0baa5316c150ddb8250d7891774e1a3f920eff379546a11a468f200dc",
+    "summary_user.jinja2": "270dbd6a569534aa32c09eb278275aad422ca41dbb0a4feb9dc6da636d947437",
+    "system_ours.jinja2": "328479fcac4e17f0bafaab9d860bf00b826d644512bb6112904495e52f513072",
+    "termination_gate_system.txt": "800df63cab4f249fc18e79f7ebc51368cd9a88f9798c2adf6a3f5e7fa6d2e476"
+  },
+  "sources": {
+    "system_ours.jinja2": {
+      "from": "upstream:counselor_harness_rl/prompts/counsel/cbt/system_ours.jinja2",
+      "sha256": "328479fcac4e17f0bafaab9d860bf00b826d644512bb6112904495e52f513072"
+    },
+    "summary_system.jinja2": {
+      "from": "upstream:counselor_harness_rl/prompts/summary/cbt/system_ours.jinja2",
+      "sha256": "0406cbc0baa5316c150ddb8250d7891774e1a3f920eff379546a11a468f200dc"
+    },
+    "summary_user.jinja2": {
+      "from": "upstream:counselor_harness_rl/prompts/summary/cbt/user.jinja2",
+      "sha256": "270dbd6a569534aa32c09eb278275aad422ca41dbb0a4feb9dc6da636d947437"
+    },
+    "profile_system.jinja2": {
+      "from": "upstream:counselor_harness_rl/prompts/profile/cbt/system.jinja2",
+      "sha256": "8fce21378c9ca3ab466c9c086950b8fe49f3339d72d3d8a24abe91bf5c3350e9"
+    },
+    "profile_user.jinja2": {
+      "from": "upstream:counselor_harness_rl/prompts/profile/cbt/user.jinja2",
+      "sha256": "f61db3ca3a499e46ae85792f4a20ba0bf7556e997f1beee74b66ccd5ad1a3a62"
+    }
+  },
+  "skills_source": {
+    "from": "upstream:PsychEval/data/cbt",
+    "per_stage": 30
+  },
+  "builder": "scripts/build_counsel_assets.py"
+}

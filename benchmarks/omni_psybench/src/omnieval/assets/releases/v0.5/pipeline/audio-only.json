@@ -1,0 +1,7 @@
+{
+  "id": "v0.5/pipeline/audio-only",
+  "status": "candidate",
+  "standard": "omnipsyeval/0.5.0",
+  "harness": "pipeline",
+  "modality": "audio-only"
+}

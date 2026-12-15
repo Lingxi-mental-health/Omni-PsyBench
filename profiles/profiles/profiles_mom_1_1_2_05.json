@@ -1,0 +1,72 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "mom_1_1_2_05",
+      "name": "华文婧",
+      "age": "35周岁",
+      "age_numeric": 35,
+      "gender": "女",
+      "occupation": "互联网公司后端程序员",
+      "education": "硕士",
+      "family_status": "已婚,丈夫是同行程序员,两人在杭州背着较高的房贷。大女儿7岁读二年级,小儿子3岁上托班,公婆从北方老家过来同住帮忙带娃。双职工收入可观但月供和教育支出大,经济中上偏紧;婆媳育儿观念差异明显,丈夫习惯'和稀泥'。",
+      "children": [
+        {
+          "gender": "女",
+          "age": "7岁"
+        },
+        {
+          "gender": "男",
+          "age": "3岁"
+        }
+      ],
+      "medical_history": "家族史无特殊;本人颈椎病、干眼症;近三个月入睡困难,靠褪黑素。SAS得分59,轻度焦虑偏重;SDS得分52,轻度抑郁边缘。",
+      "language_features": "用词理性,爱打比方,'我的情绪就像内存泄漏,平时没事,一到晚上就崩';语气克制但描述冲突时握拳;自嘲'代码可以debug,家里这套系统我debug不了';回避直接评价婆婆,用'长辈'指代。",
+      "main_problem": "近三个月版本连着上线,她白天憋着一肚子火应付需求变更,晚上回家看到婆婆给儿子喂饭、追着穿衣就烦乱,忍不住阴阳怪气,再因为丈夫不表态而爆发。",
+      "topic": "焦虑相关症状",
+      "core_beliefs": [
+        "35岁的女程序员没有犯错的余地",
+        "孩子的习惯被惯坏了,以后要花十倍代价纠正",
+        "我在这个家里的意见永远排在最后"
+      ],
+      "growth_experiences": [
+        "小城教师家庭出身,母亲以严格著称,她从小'被纠正',也内化了'看见问题就必须立刻纠正'。",
+        "研究生毕业进大厂,亲历两轮裁员,组里35岁以上的女性只剩她一个,'年龄'成了悬着的剑。",
+        "生二胎后请公婆来帮忙,育儿方式冲突不断,一次她纠正喂饭问题,婆婆当场落泪,丈夫怪她'不懂感恩',她从此把不满憋成暗火。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "深夜排查线上故障到一点,早上七点儿子哭闹着不肯自己穿鞋,婆婆边帮穿边说'孩子还小'",
+          "conditional_assumptions": "问题不立刻纠正,以后要花十倍代价",
+          "compensatory_strategies": "当场黑脸夺过鞋要儿子自己穿,儿子哭得更凶,婆婆抹泪,她摔门上班",
+          "automatic_thoughts": "再这样惯下去,这孩子就废了,没人管我只能当恶人。",
+          "cognitive_pattern": "Catastrophizing"
+        },
+        {
+          "event": "绩效沟通时主管提到'你最近响应变慢了',让她注意状态",
+          "conditional_assumptions": "35岁的女程序员没有犯错的余地",
+          "compensatory_strategies": "把手机消息提醒全开,半夜也秒回工作群,烦躁值越来越高",
+          "automatic_thoughts": "这是在给裁我做铺垫,下一个名单肯定有我。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "她跟丈夫提'让爸妈回老家,我们请育儿嫂',丈夫说'再说吧,别折腾'",
+          "conditional_assumptions": "我在这个家里的意见永远排在最后",
+          "compensatory_strategies": "不再提,转而在琐事上挑丈夫毛病,两人冷战一周",
+          "automatic_thoughts": "他永远站在他妈那边,我说什么都没用。",
+          "cognitive_pattern": "Overgeneralization"
+        }
+      ],
+      "core_demands": "希望处理'白天憋、晚上炸'的情绪模式,找到日间及时释放的办法;想区分育儿分歧里'原则问题'和'可以放过的问题',减少全线开战;希望学习推动丈夫共同面对婆媳议题的沟通策略,而不是独自较劲;也想缓解裁员焦虑带来的过度警觉和睡眠问题。",
+      "first_talk": "我感觉自己像一直在超频运行,风扇狂转那种,回到家谁碰一下就死机蓝屏,冲人发火。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Catastrophizing",
+        "Fortune Telling",
+        "Overgeneralization"
+      ]
+    }
+  ]
+}

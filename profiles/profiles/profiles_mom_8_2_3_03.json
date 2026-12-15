@@ -1,0 +1,68 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "mom_8_2_3_03",
+      "name": "关秀兰",
+      "age": "41周岁",
+      "age_numeric": 41,
+      "gender": "女",
+      "occupation": "辽宁鞍山家政钟点工",
+      "education": "初中",
+      "family_status": "离异五年，独自抚养15岁的儿子，前夫抚养费时给时不给。娘俩住在她父母留下的老楼一居室，儿子睡里屋她睡客厅折叠床。靠做钟点工和周末帮饭店择菜维生，经济拮据，最怕孩子学校收费通知。",
+      "children": [
+        {
+          "gender": "男",
+          "age": "15岁"
+        }
+      ],
+      "medical_history": "父亲生前有酒精依赖；本人有慢性胃炎、腰肌劳损。SAS得分63，中度焦虑；SDS得分68，中度抑郁情绪。",
+      "language_features": "东北口音重，嗓门不小但内容自贬，'俺们这种人'是口头禅。说到儿子成绩会往前倾身子，说到自己就摆手'我不算事儿'。手上老茧明显，坐着时习惯搓膝盖，眼圈常年发暗。",
+      "main_problem": "近一年多情绪越来越沉，干活提不起劲、夜里三四点就醒，总觉得'活着就是熬'；社区医生早就建议她看心理科，她一打听咨询一次三四百，等于她擦三天玻璃的工钱，硬拖了一年，先后靠止痛片、跳广场舞、找姐妹打麻将扛着，这次是社区公益低价咨询名额轮到她才肯来。",
+      "topic": "求助渠道与认知障碍",
+      "core_beliefs": [
+        "俺们穷人的命就是熬，谈心那是有钱人的讲究",
+        "钱必须一分不差地留给儿子念书",
+        "我要是垮了，这个家就彻底完了"
+      ],
+      "growth_experiences": [
+        "在鞍山工人家庭长大，父亲酗酒打骂母亲，母亲一辈子忍气吞声，她学会的第一件事就是'忍'。",
+        "早年在纺织厂上班后来下岗，摆过地摊、看过锅炉，日子再难也没跟人张过口，觉得求人丢份儿。",
+        "离婚时前夫说'你挣那点钱养不活孩子'，她憋着一口气打三份工，把儿子成绩供到年级前列，自己却越来越撑不动。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "社区医生建议她看心理科，她回家查到咨询一次380元",
+          "conditional_assumptions": "如果这钱花在我身上，儿子的补课费就得砍掉",
+          "compensatory_strategies": "把号码抄在挂历背面'以后再说'，多接了一户擦玻璃的活",
+          "automatic_thoughts": "三百八，够孩子两星期伙食了，我遭这罪算啥。",
+          "cognitive_pattern": "Magnification/Minimization"
+        },
+        {
+          "event": "夜里醒来盯着天花板，想到儿子马上中考、自己腰越来越差",
+          "conditional_assumptions": "只要我还能动，就不许自己歇着",
+          "compensatory_strategies": "天不亮就起来给儿子熬粥、多做一单保洁",
+          "automatic_thoughts": "我这身子要是撂倒了，孩子连高中都上不起。",
+          "cognitive_pattern": "Catastrophizing"
+        },
+        {
+          "event": "麻将桌上姐妹说她'你就是想不开，穷讲究啥心理'",
+          "conditional_assumptions": "大家都这么过来的，我难受就是我事儿多",
+          "compensatory_strategies": "跟着笑'可不是咋的'，回家蒙被子掉眼泪",
+          "automatic_thoughts": "俺就是个干活的命，还整出心理病了，让人笑话。",
+          "cognitive_pattern": "Labeling"
+        }
+      ],
+      "core_demands": "希望先把长期低落和早醒缓一缓，让白天有力气干活；想在咨询里学会不把每一分花在自己身上的钱都当罪过，能接受公益或低价的持续帮助；也希望聊聊怎么跟青春期儿子相处，不把苦水和牺牲感压到孩子身上。",
+      "first_talk": "大夫，跟你说实话，要不是社区这回不要啥钱，俺这辈子都舍不得为自个儿花这份钱。",
+      "difficulty": "hard",
+      "distortion_types": [
+        "Magnification/Minimization",
+        "Catastrophizing",
+        "Labeling"
+      ]
+    }
+  ]
+}

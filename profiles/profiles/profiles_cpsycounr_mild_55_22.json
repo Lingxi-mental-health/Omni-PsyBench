@@ -1,0 +1,79 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_22",
+      "name": "李晓静",
+      "age": "15周岁",
+      "age_numeric": 15,
+      "gender": "女",
+      "occupation": "初三学生",
+      "education": "初中在读",
+      "family_status": "家住河南省许昌市许昌县，父母均为进城务工人员，父亲卖菜，母亲在饭店打工，均为初中文化；家境贫困，有一个弟弟。父亲对她学习要求严格，盼她考上名牌大学让家里在村里出人头地、给弟弟做榜样；母亲生活上照顾周到，但父母和她很少交流思想。",
+      "children": [],
+      "medical_history": "身体健康，发育良好，无重大躯体疾病史，无家族精神病史及遗传病史。未做量表评估。近四周睡眠质量下降，夜里常醒、多梦，胃口差、没食欲，常感疲惫；无幻觉妄想，无自伤自杀念头。",
+      "language_features": "内向拘谨，声音不大但表达流畅；回答问题前会先想一下，习惯说'我觉得我应该……'；说到父母卖菜、打工的辛苦会红眼眶，赶紧低头擦掉；很少主动展开话题。",
+      "main_problem": "2015年1月第一次全市联考没考好，她担心第二次联考再考不好就上不了重点高中，更考不上理想的大学，辜负父母的期望。近四周情绪低落、焦虑，上课精力不集中、学习效率下降，晚上睡不好、吃不下饭。",
+      "topic": "考试焦虑",
+      "core_beliefs": [
+        "我是全家的希望，考不好就是辜负了爸妈",
+        "一次没考好，说明我不行了",
+        "我必须严格要求自己，不能出一点差错"
+      ],
+      "growth_experiences": [
+        "父母靠卖菜、在饭店打工供她和弟弟读书，父亲常说'家里穷，在村里没地位，就靠你考出去'。",
+        "从小性格内向、胆小听话，小学成绩非常优秀，一直是好学生；做事严谨、追求完美，除了学习没什么爱好，也没有知心朋友。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "拿到第一次联考成绩单，数学比平时低了一大截",
+          "conditional_assumptions": "一次考试失利，就说明我的真实水平已经下滑了",
+          "compensatory_strategies": "把所有课余时间都用来补数学，不敢休息，连吃饭都在背公式",
+          "automatic_thoughts": "这次没考好，下次联考、中考肯定也都考不好。",
+          "cognitive_pattern": "Overgeneralization"
+        },
+        {
+          "event": "周末去菜摊帮忙，看到父亲凌晨进货、手冻得裂口子",
+          "conditional_assumptions": "如果我考不好，父母吃的苦就都白费了，那全是我的错",
+          "compensatory_strategies": "不敢跟父母提成绩，回家就关门学习，把焦虑憋在心里",
+          "automatic_thoughts": "爸妈这么辛苦，我要是考砸了，就太对不起他们了。",
+          "cognitive_pattern": "Personalization"
+        },
+        {
+          "event": "第二次联考前一晚躺在床上，翻来覆去睡不着",
+          "conditional_assumptions": "如果这次考不好，我的前途就毁了",
+          "compensatory_strategies": "半夜起来再看错题本，第二天头昏脑涨",
+          "automatic_thoughts": "这次要是再考不好，我就全完了，重点高中肯定没戏。",
+          "cognitive_pattern": "Catastrophizing"
+        }
+      ],
+      "core_demands": "希望咨询师帮她减轻对第二次联考的焦虑，睡得着、吃得下；重新看待'一次没考好就全完了、对不起父母'的想法；恢复上课的专注力，平稳度过中考前的阶段。",
+      "first_talk": "老师……我就是特别怕下次联考再考砸，我爸妈那么辛苦供我读书，我要是考不上重点高中就太对不起他们了。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Overgeneralization",
+        "Personalization",
+        "Catastrophizing"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 21,
+        "source_title": "女初中生焦虑问题的案例 总结",
+        "source_category": [
+          "一般心理问题"
+        ],
+        "source_techniques": [
+          "合理情绪疗法"
+        ],
+        "inferred_fields": [
+          "name",
+          "language_features",
+          "growth_experiences"
+        ],
+        "note": "原文与下标20几乎是同一模板（效果评估段甚至仍写'程某'），仅地址、父母职业、病程（四周）不同；画像据此作了差异化处理。"
+      }
+    }
+  ]
+}

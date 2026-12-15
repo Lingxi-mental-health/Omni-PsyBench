@@ -1,0 +1,119 @@
+openai-realtime:
+  modality: realtime
+  counselor:
+    provider: realtime
+    ws_url: wss://api.openai.com/v1/realtime
+    model: gpt-realtime
+    api_key_env: OPENAI_API_KEY
+    voice: alloy
+    output_rate: 24000
+    require_output_audio: true
+    turn_timeout: 300.0
+  course:
+    # OPE-VB-38: gpt-realtime window 32,000 (OpenAI model page, read 2026-11-26). The reserve keeps
+    # the prompt under the 16,384-token instructions limit; the server truncates old turns itself.
+    # Audio token use per session not measured yet.
+    context_tokens: 32000
+    session_reserve_tokens: 8000
+qwen3-omni:
+  modality: realtime
+  counselor:
+    provider: qwen_omni
+    model: qwen3-omni
+    api_key_env: OMNI_API_KEY
+    output_rate: 24000
+    require_output_audio: true
+    turn_timeout: 300
+  endpoint: omni_ws_url
+  speech:
+    sample_rate: 16000
+  course:
+    # OPE-VB-38: native 65,536 (server15 deployment). measured envelope: 45 history pairs with
+    # an 18,057-char system prompt measured 38,961 prompt tokens, so the dialogue is about 27k.
+    context_tokens: 65536
+    session_reserve_tokens: 27000
+minicpmo:
+  modality: realtime
+  counselor:
+    provider: qwen_omni
+    model: minicpmo
+    api_key_env: OMNI_API_KEY
+    output_rate: 24000
+    require_output_audio: true
+    turn_timeout: 300
+  endpoint: minicpm_ws_url
+  speech:
+    sample_rate: 16000
+  course:
+    # OPE-VB-38: native 40,960 (server15 deployment). Same envelope: 25,328 prompt tokens at 45
+    # pairs, so the dialogue is about 13.5k.
+    context_tokens: 40960
+    session_reserve_tokens: 13500
+grok-voice:
+  modality: realtime
+  counselor:
+    provider: qwen_omni
+    model: grok-voice
+    api_key_env: OMNI_API_KEY
+    output_rate: 24000
+    require_output_audio: true
+    turn_timeout: 300
+    accepts_text_input: false
+  endpoint: omni_ws_url
+  speech:
+    sample_rate: 16000
+  course:
+    # OPE-VB-38: xAI does not publish the voice model's window (checked 2026-11-26). Off until it is
+    # measured; this model then fails validation under the 0.75 protocol instead of running uncapped.
+    context_tokens: null
+gemini-live:
+  modality: realtime
+  counselor:
+    provider: qwen_omni
+    model: gemini-live
+    api_key_env: OMNI_API_KEY
+    output_rate: 24000
+    require_output_audio: true
+    turn_timeout: 300
+    accepts_text_input: false
+    opener_audio_retries: 4
+  endpoint: omni_ws_url
+  speech:
+    sample_rate: 16000
+  course:
+    # OPE-VB-38: gemini-live-2.5-flash-native-audio is 32K by default, 128K after a quota upgrade
+    # (Vertex AI model page, 2026-11-26); audio counts 25 tokens/s, so a 45-turn session alone can
+    # pass 24k. Set once the project's window is confirmed.
+    context_tokens: null
+moss-live:
+  modality: realtime
+  counselor:
+    provider: moss_live
+    model: moss-live-1.0
+    api_key_env: MOSS_API_KEY
+    turn_timeout: 300
+    reconnect_interval: 240
+    timeout_retries: 2
+    end_signal: assisted
+  speech:
+    sample_rate: 16000
+  course:
+    prompt_char_budget: 14000
+    context_compact_ratio: null   # OPE-VB-38: MOSS keeps its documented 14,000-char service limit
+openai-text:
+  modality: text
+  counselor:
+    provider: openai_text
+    model: openai/gpt-4.1
+    temperature: 0.6
+    rps: 12
+    think_format: none
+    response_extraction: none
+    history_raw: false
+    end_signal: text
+    directions_to_counselor: verbatim
+  speech:
+    provider: noop
+  course:
+    context_tokens: 1047576        # OPE-VB-38: GPT-4.1 window
+    session_reserve_tokens: 30000

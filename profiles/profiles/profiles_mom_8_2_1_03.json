@@ -1,0 +1,72 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "mom_8_2_1_03",
+      "name": "王秀兰",
+      "age": "42周岁",
+      "age_numeric": 42,
+      "gender": "女",
+      "occupation": "河北某县城超市理货员",
+      "education": "初中",
+      "family_status": "丈夫常年在天津工地打工，一两个月回家一次。大儿子15岁读初三成绩下滑，小女儿9岁读三年级，平时她一人带两个孩子，住在县城自建房，和公公一个院。家庭经济拮据，靠她的工资和丈夫寄回的钱过活。",
+      "children": [
+        {
+          "gender": "男",
+          "age": "15岁"
+        },
+        {
+          "gender": "女",
+          "age": "9岁"
+        }
+      ],
+      "medical_history": "父亲因脑梗去世；本人有慢性胃炎，长期胃口差。SAS得分63，中度焦虑；SDS得分66，中度抑郁。",
+      "language_features": "说话声音低、语速慢，方言重，常长时间沉默后叹气。谈到儿子成绩会用手背抹眼角。对'心理''抑郁'这些词很陌生，会问'这算病吗'。全程攥着衣角。",
+      "main_problem": "近半年整宿睡不着、吃不下饭、干活没力气，总觉得胸口压着东西。她先后去县医院看了消化科和心内科，做了胃镜和心电图都说没大事，前后折腾了四个多月，直到心内科大夫说'你这可能是心情的病，市里医院能看'，她才知道还有'心理科'这回事。",
+      "topic": "求助渠道与认知障碍",
+      "core_beliefs": [
+        "心里难受不是病，是命苦",
+        "当妈的垮了，这个家就散了",
+        "花钱看'心情'对不起在外面卖力气的丈夫"
+      ],
+      "growth_experiences": [
+        "在农村长大，母亲操劳一生从不喊苦，她从小被教育'女人就是熬'。",
+        "婚后丈夫外出打工，她独自撑起老人孩子十几年，从没为自己看过一次病，都是小病拖大病扛。",
+        "去年娘家弟弟出车祸她垫了钱，家里更紧，儿子又逢中考，压力接连压过来。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "胃镜、心电图都正常，大夫说'没大事'，她反而更慌了",
+          "conditional_assumptions": "查不出来的病才是要命的病",
+          "compensatory_strategies": "又挂了一次消化科，换个大夫再查一遍",
+          "automatic_thoughts": "肯定是得了查不出来的绝症。",
+          "cognitive_pattern": "Catastrophizing"
+        },
+        {
+          "event": "大夫说'这是心情的病'，让她去市里看心理科",
+          "conditional_assumptions": "心情算什么病，是我自己没本事想开",
+          "compensatory_strategies": "回家谁也没告诉，拖了一个月才在女儿班主任帮忙下预约",
+          "automatic_thoughts": "让人知道我看这个，会说我疯了。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "儿子月考又退步，冲她喊'你烦不烦'",
+          "conditional_assumptions": "孩子学不好都是因为我没把家撑好",
+          "compensatory_strategies": "更早起做饭、揽下所有家务，夜里偷偷哭",
+          "automatic_thoughts": "都怪我这个当妈的不中用。",
+          "cognitive_pattern": "Personalization"
+        }
+      ],
+      "core_demands": "希望先弄明白自己这些身体难受'到底是不是病、能不能治好'；学会不把儿子的成绩都揽到自己身上；改善睡眠和胃口；也想让咨询师告诉她，像她这样的情况以后该去哪儿看、要不要吃药、县里有没有更方便的地方，别再像前几个月那样白花冤枉钱。",
+      "first_talk": "大夫……我这毛病看了四个月了，胃也查了心也查了，人家说让我上这儿来，我这到底是啥病啊?",
+      "difficulty": "hard",
+      "distortion_types": [
+        "Catastrophizing",
+        "Mind Reading",
+        "Personalization"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "panel",
+  "version": "0.1.0",
+  "agent": "omnieval-lead",
+  "output": "panel",
+  "prompt_set": "panel-instructions-v1",
+  "source_directory": "harness_panel",
+  "modalities": [
+    "text",
+    "audio-text"
+  ],
+  "engine": {
+    "path": "harness_panel/opencode",
+    "revision": "5fb0d1cdb363ecafd55402c451c6634ed15b74b1"
+  },
+  "critic_audio_direct": false
+}

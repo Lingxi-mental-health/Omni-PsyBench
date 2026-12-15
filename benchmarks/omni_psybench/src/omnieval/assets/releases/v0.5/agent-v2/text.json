@@ -1,0 +1,7 @@
+{
+  "id": "v0.5/agent-v2/text",
+  "status": "candidate",
+  "standard": "omnipsyeval/0.5.0",
+  "harness": "agent-v2",
+  "modality": "text"
+}

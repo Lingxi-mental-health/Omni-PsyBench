@@ -1,0 +1,40 @@
+{
+  // harness_panel 评测配置:omnieval-lead(primary,主评分+派生评审团) + omnieval-critic(subagent,对抗复核)。
+  // 模型由 --model openrouter/<id> 逐候选切换。
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "omnieval-lead": {
+      "description": "主评估者:读 rubric+逐字稿打草稿分,用 task 派生 N 票 critic 评审团,多数决修正,直出 scores.json。",
+      "mode": "primary",
+      "temperature": 0.2,
+      "steps": 200,
+      "prompt": "{file:./agent/omnieval-lead.md}",
+      "permission": {
+        "*": "deny",
+        "read":  { "*": "allow", "outputs/**": "deny", "harness_panel/outputs/**": "deny" },
+        "glob":  { "*": "allow", "outputs/**": "deny", "harness_panel/outputs/**": "deny" },
+        "grep":  { "*": "allow", "outputs/**": "deny", "harness_panel/outputs/**": "deny" },
+        "list":  { "*": "allow", "outputs/**": "deny", "harness_panel/outputs/**": "deny" },
+        "todowrite": "allow",
+        "todoread": "allow",
+        "write": "allow",
+        "edit": "allow",
+        "task": { "*": "deny", "omnieval-critic": "allow" }
+      }
+    },
+    "omnieval-critic": {
+      "description": "复核专家(subagent):独立对抗复核主评估者草稿分,逐条目投票 uphold/adjust/insufficient。",
+      "mode": "subagent",
+      "temperature": 0.3,
+      "steps": 120,
+      "prompt": "{file:./agent/omnieval-critic.md}",
+      "permission": {
+        "*": "deny",
+        "read":  { "*": "allow", "outputs/**": "deny", "harness_panel/outputs/**": "deny" },
+        "glob":  { "*": "allow", "outputs/**": "deny", "harness_panel/outputs/**": "deny" },
+        "grep":  { "*": "allow", "outputs/**": "deny", "harness_panel/outputs/**": "deny" },
+        "list":  { "*": "allow", "outputs/**": "deny", "harness_panel/outputs/**": "deny" }
+      }
+    }
+  }
+}

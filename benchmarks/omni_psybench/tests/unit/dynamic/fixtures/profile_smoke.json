@@ -1,0 +1,77 @@
+{
+  "theoretical": "cbt",
+  "client_id": 999,
+  "client_info": {
+    "static_traits": {
+      "age": "20周岁",
+      "name": "小测",
+      "gender": "女",
+      "occupation": "学生",
+      "educational_background": "本科",
+      "marital_status": "未婚",
+      "family_status": "普通家庭，独生女。",
+      "social_status": "社会功能基本正常。",
+      "medical_history": "无重大躯体疾病史。",
+      "language_features": "表达清晰，谈到考试时略显紧张。"
+    },
+    "main_problem": "近来因考试压力经常感到焦虑、失眠。",
+    "topic": "学业压力",
+    "core_beliefs": [
+      "只有考第一才算成功",
+      "考不好就一无是处"
+    ],
+    "growth_experiences": [
+      "从小成绩优异，习惯被表扬。"
+    ],
+    "special_situations": [
+      {
+        "event": "一次月考失利后连续失眠",
+        "conditional_assumptions": "考不好就说明我不行",
+        "compensatory_strategies": "熬夜刷题",
+        "automatic_thoughts": "我完了。",
+        "cognitive_pattern": "All-or-Nothing Thinking"
+      }
+    ],
+    "core_demands": "希望缓解焦虑、改善睡眠。"
+  },
+  "global_plan": [
+    "第一阶段：建立关系与评估，明确焦虑来源。",
+    "第二阶段：识别并挑战自动化思维。",
+    "第三阶段：巩固成果与复发预防。"
+  ],
+  "sessions": [
+    {
+      "session_number": 1,
+      "session_goals": {"goal": "建立咨访关系，评估焦虑与睡眠问题"},
+      "suggest_skills": ["共情", "开放式提问", "知情同意"],
+      "session_dialogue": [
+        {"role": "Counselor", "text": "你好，我是这里的咨询师，我们今天的谈话会为你保密。可以先说说最近的困扰吗？"},
+        {"role": "Client", "text": "最近考试压力很大，晚上总是睡不着。"}
+      ],
+      "session_summary": "初次会谈，建立关系，来访者主诉考试焦虑与失眠。",
+      "client_info_last": "略紧张，愿意配合。"
+    },
+    {
+      "session_number": 2,
+      "session_goals": {"goal": "识别自动化思维并进行认知重构"},
+      "suggest_skills": ["苏格拉底式提问", "认知重构"],
+      "session_dialogue": [
+        {"role": "Counselor", "text": "上次我们谈到考试焦虑，这周有什么新的想法吗？"},
+        {"role": "Client", "text": "我一想到考不好就觉得自己一无是处。"}
+      ],
+      "session_summary": "识别核心信念，开始认知重构。",
+      "client_info_last": "开始反思自动化思维。"
+    },
+    {
+      "session_number": 3,
+      "session_goals": {"goal": "巩固成果，制定复发预防计划"},
+      "suggest_skills": ["总结", "复发预防"],
+      "session_dialogue": [
+        {"role": "Counselor", "text": "回顾这几次咨询，你觉得自己有哪些变化？"},
+        {"role": "Client", "text": "我现在能更平静地看待考试了，睡眠也好了一些。"}
+      ],
+      "session_summary": "巩固成果，来访者焦虑缓解、睡眠改善。",
+      "client_info_last": "焦虑明显缓解。"
+    }
+  ]
+}

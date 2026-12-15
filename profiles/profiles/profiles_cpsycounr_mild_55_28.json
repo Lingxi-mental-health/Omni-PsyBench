@@ -1,0 +1,80 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_28",
+      "name": "王静",
+      "age": "45周岁",
+      "age_numeric": 45,
+      "gender": "女",
+      "occupation": "宁波某综合性医院护士(新病区骨干,负责带教新护士和科室业务学习)",
+      "education": "大学本科",
+      "family_status": "父母在千里之外的老家,没读多少书,但对她要求严格,盼她出人头地;她大学毕业后独自来宁波工作,目前与一位室友合住,原文未提及婚恋情况。室友很关心她,陪她一起来咨询。",
+      "children": [],
+      "medical_history": "家族史原文未提及,无躯体疾病记载。近一个月入睡困难、多梦,心烦焦躁、易发脾气,注意力不集中,工作效率有所下降,但日常工作尚能应付;自己尝试过调整心态、改善睡眠,无明显效果。未做量表评估。",
+      "language_features": "衣着整洁得体,说话声音响亮、叙述条理清楚,但语气紧张担忧,面带愁容、显得疲惫,常皱着眉头;习惯用'必须''不能出差错'这类词;说到晨会被点名批评时懊悔地连连叹气,提到护士长会不自觉抱怨'太不近人情'。",
+      "main_problem": "一个月前她因工作忙、核对不仔细,把口服药错发给另一位病人,被病人投诉;第二天新病区护士长在晨会上严厉点名批评她,并上报护理部。此后她既懊悔自责,又担心领导留下坏印象、断送晋升机会,总怕什么时候再出差错被报上去;原本温和的她变得烦躁易怒,常为工作冲病人和同事大声说话,夜里难以入睡、多梦,白天注意力不集中。",
+      "topic": "职场焦虑",
+      "core_beliefs": [
+        "我必须把工作做到最好,不能出任何差错",
+        "一旦犯错,领导对我的认可和我的前途就全没了",
+        "我得出人头地,才对得起辛苦养育我的父母"
+      ],
+      "growth_experiences": [
+        "父母没读多少书,对她要求很严,希望她出人头地、给家里争气;她从小学到大学一路顺利,也一心想干出一番成就,对得起父母。",
+        "大学毕业后独自到千里之外的宁波做护理,工作认真勤奋、对病人负责,多次得到病人和护士长表扬,被安排上责任班、带教新护士、负责科室业务学习,还外出进修。",
+        "近期作为骨干被抽调到新开设的病区,新护士长管理严格、对下属挑剔,她暗暗告诫自己绝不能出差错,以免影响在领导心目中的形象和晋升机会。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "错发口服药被病人投诉后,第二天护士长在晨会上当众点名严厉批评她,并把差错上报护理部",
+          "conditional_assumptions": "如果我出了差错被上报,领导就会认定我不行,晋升的机会就彻底没了",
+          "compensatory_strategies": "每次发药反复核对好几遍,下班后还在脑子里一遍遍过当天的操作,尽量避免和护士长单独接触",
+          "automatic_thoughts": "这下全完了,我这些年攒下的好印象一下子就毁了,前途也没了。",
+          "cognitive_pattern": "Catastrophizing"
+        },
+        {
+          "event": "夜里躺在床上回想错发药的经过,意识到只是那天太忙,一时没核对仔细",
+          "conditional_assumptions": "我必须做到最好,工作中不能出任何差错,出了错就是不可原谅的",
+          "compensatory_strategies": "更加严苛地要求自己,加量检查、反复自查,一有疏忽就自责到睡不着",
+          "automatic_thoughts": "我怎么能犯这种错,我就应该一点差错都没有。",
+          "cognitive_pattern": "Should Statements"
+        },
+        {
+          "event": "新病区护士长查房时翻看她的护理记录,看了很久却什么也没说",
+          "conditional_assumptions": "护士长不表扬我,就说明她不认可我、在专门盯着我的错",
+          "compensatory_strategies": "在护士长面前格外紧绷,回到护士站却忍不住冲病人和同事发火",
+          "automatic_thoughts": "她肯定已经认定我靠不住了,就等着我再出错好报上去。",
+          "cognitive_pattern": "Mind Reading"
+        }
+      ],
+      "core_demands": "希望咨询师帮她缓解错发药事件之后持续的焦虑、烦躁和失眠多梦;看清'必须做到最好、不能出任何差错'的要求如何让她在出错后陷入自责;减少对护士长态度的揣测,学会放松和自我减压,合理安排工作和生活,找回以前那个温和、积极的自己,不再把火气撒在病人和同事身上。",
+      "first_talk": "我工作一向都很认真负责的,可就那一次发错了药……从那以后我整个人都不对了,晚上睡不着,白天看谁都烦。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Catastrophizing",
+        "Should Statements",
+        "Mind Reading"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 27,
+        "source_title": "消除焦虑情绪，生活精神百倍",
+        "source_category": [
+          "情绪管理"
+        ],
+        "source_techniques": [
+          "NLP疗法"
+        ],
+        "inferred_fields": [
+          "education",
+          "family_status",
+          "children"
+        ],
+        "note": "原文技术标为NLP疗法,实际描述为合理情绪疗法加放松训练;原文写45岁且与室友合住,婚育情况未提及,family_status据此谨慎补全。"
+      }
+    }
+  ]
+}

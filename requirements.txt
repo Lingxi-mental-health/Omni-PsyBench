@@ -1,0 +1,22 @@
+# Core dependencies shared by the published components.
+# Each module also has its own extras; see its README.
+
+# Shared
+pydantic>=2.10,<3
+pydantic-settings>=2.7,<3
+pyyaml>=6.0.2,<7
+jinja2>=3.1.6,<4
+python-dotenv>=1.0
+openai>=1.60,<3
+httpx>=0.28,<1
+tenacity>=8.0
+aiolimiter>=1.1
+jsonschema==4.26.0
+
+# Benchmark tooling
+imageio-ffmpeg>=0.5
+
+# Development
+pytest>=8.3,<9
+pytest-cov>=6,<7
+ruff>=0.11,<0.12

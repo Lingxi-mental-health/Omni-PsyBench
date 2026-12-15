@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lyncia-omnipsychoeval"
+version = "0.1.3"
+description = "Dynamic, multi-provider, multimodal counseling benchmark layered on the OmniPsyEval scorer."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+    "openai>=1.0",
+    "tenacity>=8.0",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+# Live text/omni counselor + visitor + OpenRouter rate limiting.
+live = [
+    "aiolimiter>=1.1",
+    "httpx>=0.27",
+    "websockets>=12",
+]
+# Course protocol (OPE-VB): render the frozen counselor/summary/profile templates.
+course = [
+    "jinja2>=3.1",
+]
+# Load a local .env for convenience during live runs (values never printed/logged).
+dotenv = [
+    "python-dotenv>=1.0",
+]
+# Audio (multimodal) eval: static ffmpeg fallback so prepare_audio/split_audio
+# still transcode (16kHz/32kbps mono mp3) on hosts without a system ffmpeg.
+audio = [
+    "imageio-ffmpeg>=0.5",
+]
+dev = [
+    "build>=1.2",
+    "pytest>=7.0",
+]
+
+[project.scripts]
+omnieval = "omnieval.cli.evaluate:main"
+omnieval-dynamic = "omnieval.dynamic.cli:main"
+omnieval-agent = "omnieval.harnesses.agent.run:main"
+omnieval-judge = "omnieval.harnesses.judge.run:main"
+omnieval-panel = "omnieval.harnesses.panel.run:main"
+omnieval-verify = "omnieval.harnesses.verifier.run:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["omnieval*", "tiered_bench*"]
+exclude = ["*.tests*"]
+
+[tool.setuptools.package-data]
+omnieval = ["assets/**/*", "AGENTS.md", "CLAUDE.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/unit", "tests/compatibility", "tests/packaging", "tests/integration/panel"]
+addopts = "-q"

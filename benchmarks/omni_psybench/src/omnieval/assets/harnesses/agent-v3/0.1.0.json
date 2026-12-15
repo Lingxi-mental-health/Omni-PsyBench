@@ -1,0 +1,16 @@
+{
+  "id": "agent-v3",
+  "version": "0.1.0",
+  "agent": "omnieval-agent-v3",
+  "output": "direct-json",
+  "prompt_set": "agent-v3-instructions-v1",
+  "source_directory": "harness",
+  "modalities": [
+    "text",
+    "audio-text"
+  ],
+  "engine": {
+    "path": "harness/opencode",
+    "revision": "84427f95a410360af27c09a75c0b4fa8ac94e309"
+  }
+}

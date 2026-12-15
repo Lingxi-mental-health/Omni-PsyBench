@@ -1,0 +1,21 @@
+text_judge:
+  release: v1.0/pipeline/text
+  model_env: DEEPSEEK_4_PRO_MODEL_NAME
+  api_base_url: https://qianfan.baidubce.com/v2
+  passes:
+  - pass1
+  - pass2
+  - pass3
+  rps: 8
+  config: configs/evaluation/text.yaml
+audio_judge:
+  release: v1.0/pipeline/audio-text
+  config: configs/evaluation/audio_text.yaml
+  model: google/gemini-3.1-pro-preview
+  api_base_url: https://openrouter.ai/api/v1
+  rps: 3
+  timeout: 600
+  passes:
+  - pass1
+  - pass2
+  - pass3

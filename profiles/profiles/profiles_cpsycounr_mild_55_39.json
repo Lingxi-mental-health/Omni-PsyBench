@@ -1,0 +1,78 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_39",
+      "name": "韩雨晴",
+      "age": "18周岁",
+      "age_numeric": 18,
+      "gender": "女",
+      "occupation": "高三理科学生",
+      "education": "高中在读",
+      "family_status": "独生女,父母都是知识分子,家庭收入较高,生活环境优越;父母对学习要求十分严格,考试偶有失误就要受到惩罚,对她考上大学寄予很大希望。最近一个月她常莫名对父母发脾气,与父母关系紧张。",
+      "children": [],
+      "medical_history": "身体健康,无重大躯体疾病史,医院检查无器质性病变;父母无人格障碍及神经症性障碍,家族无精神疾病史;无咨询或心理治疗史,无不良嗜好。近一个多月入睡困难、睡眠质量下降、食欲下降、记忆力下降、注意力不集中。SAS标准分59(轻度焦虑);SDS标准分40(未达抑郁水平);SCL-90焦虑因子3.2、抑郁因子2.2,其余在正常范围。",
+      "language_features": "讲话清晰流利,整体比较自如、懂礼貌,但一谈到考试就愁眉苦脸、语速变快;常把'必须''不能失误''对不起爸妈'挂在嘴边;坐着时会不自觉地抖腿、搓手,和她在自习课上坐立不安的样子一样。",
+      "main_problem": "进入高三后学习特别紧张、压力很大,在一次模拟考试前她过度紧张焦虑,没发挥好,各科成绩都很差。她觉得这样的成绩很难考上理想的大学,考不上就特别对不起父母,老师和同学也会从此看不起她。近一个多月入睡困难、食欲下降、记忆力和注意力下降,上课走神、回答问题不积极、自习坐立不安,一想到考试就焦虑害怕,还常莫名对父母发脾气。眼看高考临近,她心里很着急,希望改变这种状态。",
+      "topic": "考试焦虑",
+      "core_beliefs": [
+        "我的考试成绩必须每次都很优秀,不能有任何失误",
+        "考不上大学,我就对不起父母",
+        "成绩不好,别人就会看不起我"
+      ],
+      "growth_experiences": [
+        "独生女,父母都是知识分子,家境优越,从小经历的挫折很少。",
+        "父母对学习要求十分严格,考试偶尔失误就要受到惩罚;她也一直严格要求自己,从小学到高中成绩名列前茅,老师和家长都对她寄予很高期望。",
+        "从小听话懂事,性格内向、好胜心强、追求完美,习惯用好成绩换取父母和老师的认可。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "高三一次模拟考试前过度紧张,结果各科成绩都很差,和平时的名次差了一大截",
+          "conditional_assumptions": "一次考不好,说明我高考也考不上理想的大学",
+          "compensatory_strategies": "熬夜加题量,把每次小测都当成高考,考前更加紧张",
+          "automatic_thoughts": "照这样下去,我肯定考不上好大学了。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "模考成绩发下来,前后桌同学都在对答案、比分数",
+          "conditional_assumptions": "成绩一下滑,老师和同学就不会再看得起我",
+          "compensatory_strategies": "低头装作做题,回避和同学讨论成绩,下课也不离开座位",
+          "automatic_thoughts": "他们肯定都在想:她也不过如此。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "晚上做数学卷子时一道题卡了很久,想到离高考只剩几个月",
+          "conditional_assumptions": "我必须每次都考得优秀,不能有任何失误,否则就对不起父母",
+          "compensatory_strategies": "逼自己做到半夜,妈妈进来问一句就不耐烦地顶回去",
+          "automatic_thoughts": "我不能再出一点错了,不然真的对不起爸妈。",
+          "cognitive_pattern": "Should Statements"
+        }
+      ],
+      "core_demands": "希望咨询师帮她缓解一想到考试就焦虑害怕的状态,改善入睡困难、食欲下降和注意力不集中;看清'必须每次都优秀''考不上就对不起父母''别人会看不起我'这些想法,学会理性看待一次考试失利;学一些放松方法,以较平稳的心态迎接高考,也缓和和父母之间的紧张关系。",
+      "first_talk": "上次模考我考砸了,各科都很差……高考就快到了,我现在一想到考试就心慌,晚上也睡不着。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Fortune Telling",
+        "Mind Reading",
+        "Should Statements"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 38,
+        "source_title": "考试焦虑的心理咨询",
+        "source_category": [
+          "自我成长"
+        ],
+        "source_techniques": [
+          "合理情绪疗法"
+        ],
+        "inferred_fields": [
+          "language_features"
+        ],
+        "note": "原文咨询目标写'SDS从59分降到53分以下',与测验结果(SAS 59、SDS 40)不符,疑为笔误,画像按测验结果书写。"
+      }
+    }
+  ]
+}
