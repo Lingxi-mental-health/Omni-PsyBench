@@ -1,6 +1,26 @@
-# Omni-PsyBench
+<div align="center">
 
-[English](README.md) · [简体中文](README_zh.md)
+<h1>
+  🧠 Omni-PsyBench
+</h1>
+
+<p><strong>Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling</strong></p>
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.11+-0084FF?style=flat-square&logo=python&logoColor=white" />
+  <img alt="OpenAI-Compatible" src="https://img.shields.io/badge/OpenAI-Compatible-412991?style=flat-square&logo=openai&logoColor=white" />
+  <a href="https://github.com/Lingxi-mental-health/Omni-PsyBench"><img alt="GitHub repository" src="https://img.shields.io/badge/GitHub-Omni--PsyBench-181717?style=flat-square&amp;logo=github" /></a>
+  <a href="https://huggingface.co/datasets/Lyncia/omni-psybench-dataset"><img alt="Hugging Face dataset" src="https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?style=flat-square&amp;logo=huggingface" /></a>
+  <a href="https://arxiv.org/abs/2612.28948v1"><img alt="arXiv 2612.28948v1" src="https://img.shields.io/badge/arXiv-2612.28948v1-B31B1B?style=flat-square&amp;logo=arxiv" /></a>
+</p>
+
+<p>
+  <a href="README.md">English</a> | <a href="README_zh.md">简体中文</a>
+</p>
+
+</div>
+
+---
 
 Omni-PsyBench 用 30 个模拟来访者画像评测多次会谈中的咨询表现。仓库另含独立的 PsychEval 评分工具。
 
@@ -51,3 +71,21 @@ bash scripts/run_psycheval.sh "/absolute/path/to/runner-output"
 ---
 
 [Omni-PsyBench](benchmarks/omni_psybench/README.md) · [Profiles](profiles/README.md) · [PsychEval](benchmarks/psycheval/README.md)
+
+## 📚 引用
+
+[Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling](https://arxiv.org/abs/2612.28948v1)
+
+```bibtex
+@misc{xu2026omnipsybench,
+  title         = {{Omni-PsyBench}: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling},
+  author        = {Shihao Xu and Mingcong Zuo and Xinying Zhang and Zhenlin Zhang and
+                   Jiani Cheng and Wenbo Wang and Weiling Chen and Yuqi Zhang and
+                   Yuting Yan and Jingwen Jin and Haiyang Geng and Dongjie Tao and Minghao Wang},
+  year          = {2026},
+  eprint        = {2612.28948v1},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2612.28948v1}
+}
+```
