@@ -1,0 +1,61 @@
+# --- Model weights and checkpoints ---
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+# anchored to the repo root so source packages named data/ or models/ are kept
+/checkpoints/
+/weights/
+/models/
+/outputs/
+**/checkpoints/iter_*/
+
+# --- Data ---
+/data/
+/datasets/
+*.jsonl
+*.parquet
+*.arrow
+!profiles/**/*.json
+
+# --- Secrets and local config ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+.venv-*/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# --- Run artifacts ---
+runs/
+exp/runs/
+*.log
+report.html
+trace/
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+*.swp

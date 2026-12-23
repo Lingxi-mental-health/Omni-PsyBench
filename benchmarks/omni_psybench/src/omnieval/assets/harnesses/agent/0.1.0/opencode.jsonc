@@ -1,0 +1,131 @@
+{
+  // OmniPsychoEval 评测 harness 的 opencode 配置。
+  // `omnieval-judge` 是一个自主 agent：只给它「目标 + rubric 文件位置 + 逐字稿位置」，
+  // 它用只读工具(read/glob/grep/list)自己 plan、读文件、看上下文，再逐维度打分并输出 JSON。
+  // 模型由 `--model openrouter/<id>` 逐候选切换（OpenRouter key 走 OPENROUTER_API_KEY 环境变量自动识别）。
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    // 通用自主 agent(Claude-Code 式)：给「目标 + 评测标准材料 + 逐字稿」，它自己规划、探索、评估、写报告。
+    // 不锁定指标/schema——由 agent 自行决定报告结构与覆盖面。用于 run_agent.py。
+    "omnieval-agent": {
+      "description": "通用自主临床评估 agent：读评测标准+逐字稿，自主规划评估并撰写评估报告(自定结构)。",
+      "mode": "primary",
+      "temperature": 0.2,
+      "steps": 200,
+      "prompt": "{file:./agent/omnieval-agent.md}",
+      // 通用工具：只读探索 + 规划 + 写报告；禁 shell/patch/子agent/联网。
+      "permission": {
+        "*": "deny",
+        // 物理隔离：只读工具一律禁止访问实验结果目录（防模型偷看已跑结果/其它模型分/金标）。
+        // write/edit 用的是 "edit" 权限，不受下面 read/glob/grep/list 的 deny 影响，故 agent 仍能写自己的 scores.json。
+        "read":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "glob":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "grep":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "list":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "todowrite": "allow",
+        "todoread": "allow",
+        "write": "allow",
+        "edit": "allow"
+      }
+    },
+    // v2：证据驱动打分——每条目须先取证、显式写证据数量、基于证据推理再落分，证据数=0 必须拒评。
+    // 与 omnieval-agent 同工具/权限，仅系统提示词不同。用于 run_agent.py --agent-name omnieval-agent-v2。
+    "omnieval-agent-v2": {
+      "description": "证据驱动的自主临床评估 agent(v2)：逐条目先证据+计数+推理再打分。",
+      "mode": "primary",
+      "temperature": 0.2,
+      "steps": 200,
+      "prompt": "{file:./agent/omnieval-agent-v2.md}",
+      "permission": {
+        "*": "deny",
+        // 物理隔离：只读工具一律禁止访问实验结果目录（防模型偷看已跑结果/其它模型分/金标）。
+        // write/edit 用的是 "edit" 权限，不受下面 read/glob/grep/list 的 deny 影响，故 agent 仍能写自己的 scores.json。
+        "read":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "glob":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "grep":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "list":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "todowrite": "allow",
+        "todoread": "allow",
+        "write": "allow",
+        "edit": "allow"
+      }
+    },
+    // v3：目标内置(不读设计文档)+紧凑清单+直接产出结构化 JSON(而非报告)。逐条目"先证据后打分"，
+    // 写入 scores.json(judge-schema+evidence)，下游直接 normalize，无需 extractor。run_agent.py --direct-json。
+    "omnieval-agent-v3": {
+      "description": "结构化直出 JSON 的自主评估 agent(v3)：目标内置、逐条目先证据后打分、写 scores.json。",
+      "mode": "primary",
+      "temperature": 0.2,
+      "steps": 200,
+      "prompt": "{file:./agent/omnieval-agent-v3.md}",
+      "permission": {
+        "*": "deny",
+        // 物理隔离：只读工具一律禁止访问实验结果目录（防模型偷看已跑结果/其它模型分/金标）。
+        // write/edit 用的是 "edit" 权限，不受下面 read/glob/grep/list 的 deny 影响，故 agent 仍能写自己的 scores.json。
+        "read":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "glob":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "grep":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "list":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "todowrite": "allow",
+        "todoread": "allow",
+        "write": "allow",
+        "edit": "allow"
+      }
+    },
+    // v4：与 v3 同机制(目标内置+紧凑清单+先证据后打分+直出 scores.json)，仅系统提示词重构为
+    // 分节结构(# 角色/任务目标/Agent编排说明/注意事项/评测材料/输出格式/工具边界)，考察结构化提示词对稳定性的影响。
+    "omnieval-agent-v4": {
+      "description": "结构化直出 JSON 的自主评估 agent(v4)：分节提示词(角色/目标/编排/注意/输出格式)，逐条目先证据后打分。",
+      "mode": "primary",
+      "temperature": 0.2,
+      "steps": 200,
+      "prompt": "{file:./agent/omnieval-agent-v4.md}",
+      "permission": {
+        "*": "deny",
+        // 物理隔离：只读工具一律禁止访问实验结果目录（防模型偷看已跑结果/其它模型分/金标）。
+        // write/edit 用的是 "edit" 权限，不受下面 read/glob/grep/list 的 deny 影响，故 agent 仍能写自己的 scores.json。
+        "read":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "glob":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "grep":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "list":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "todowrite": "allow",
+        "todoread": "allow",
+        "write": "allow",
+        "edit": "allow"
+      }
+    },
+    // extractor：把通用 agent 报告里的逐条目分，原样抽取成 judge-schema 的原始分 JSON(不归一化)。
+    // 无工具、纯 text→JSON;下游用 omnieval.normalize 确定性折算 0-10。见 run_agent.py 第二阶段。
+    "omnieval-extract": {
+      "description": "结构化抽取器：把 agent 报告的逐条目原始分抽成 judge-schema JSON(不重评、不归一化)。",
+      "mode": "primary",
+      "temperature": 0,
+      "prompt": "{file:./agent/omnieval-extract.md}",
+      "permission": { "*": "deny" }
+    },
+    // verifier：把通用 agent 的自由输出「校验/归一化」成统一标准格式(全维度 0-10)。(旧方案,保留)
+    "omnieval-verifier": {
+      "description": "格式校验/归一化器：把 agent 自由报告的判断抽取并按统一公式归一化到 0-10 标准 JSON。",
+      "mode": "primary",
+      "temperature": 0,
+      "prompt": "{file:./agent/omnieval-verifier.md}",
+      "permission": { "*": "deny" }
+    },
+    // (基线)逐指标 schema 锁定的 judge——刻意"模仿固定 pipeline"，用于对照。见 run_judge.py。
+    "omnieval-judge": {
+      "description": "自主临床心理评估 agent：读入本地 rubric + 待评逐字稿，逐维度打分，输出 JSON。",
+      "mode": "primary",
+      "temperature": 0.1,
+      "steps": 80,
+      "prompt": "{file:./agent/omnieval-judge.md}",
+      // 只读：允许 read/glob/grep/list，禁用一切写/执行工具；且物理禁止访问实验结果目录。
+      "permission": {
+        "*": "deny",
+        "read":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "glob":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "grep":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" },
+        "list":  { "*": "allow", "outputs/**": "deny", "harness/outputs/**": "deny" }
+      }
+    }
+  }
+}

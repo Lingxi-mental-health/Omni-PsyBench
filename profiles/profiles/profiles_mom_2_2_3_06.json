@@ -1,0 +1,72 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "mom_2_2_3_06",
+      "name": "郑蕾",
+      "age": "33周岁",
+      "age_numeric": 33,
+      "gender": "女",
+      "occupation": "电子厂品质主管",
+      "education": "大专",
+      "family_status": "再婚重组家庭,与前夫的女儿10岁读小学四年级随她生活,与现任丈夫的儿子5个月;丈夫在同城做设备销售,常出差。一家四口住在佛山按揭的三居室,经济普通,女儿最近变得沉默,她心里发慌。",
+      "children": [
+        {
+          "gender": "女",
+          "age": "10岁"
+        },
+        {
+          "gender": "男",
+          "age": "5个月"
+        }
+      ],
+      "medical_history": "家族无精神疾病史;剖宫产,刀口恢复好,哺乳期,产后腰肌劳损。SAS得分58,轻度焦虑;SDS得分61,轻度偏重抑郁,以易激惹、对大女儿愧疚反刍为主。",
+      "language_features": "干练直接,带着车间管理者的利落;说到大女儿时语速明显放慢、反复措辞;会突然红眼眶又硬生生忍回去,说'没事,继续';不愿多谈前一段婚姻。",
+      "main_problem": "产后五个月来她情绪忽高忽低,对大女儿的作业问题一点就炸,吼完看见女儿不吭声就整夜懊悔,近两个月女儿越来越沉默,她认定'孩子是被我毁的'。",
+      "topic": "孕产期抑郁成因",
+      "core_beliefs": [
+        "女儿经历了父母离婚,我必须补偿她,不能再让她受一点伤",
+        "女儿的任何变化,根源都在我身上",
+        "重组家庭的妈妈要是情绪不稳,这个家马上就散"
+      ],
+      "growth_experiences": [
+        "老家在湖南农村,中专毕业南下进厂,从流水线做到品质主管,信'问题都能追到根因'。",
+        "第一段婚姻因前夫赌博结束,离婚时她答应女儿'妈妈以后只对你好'。",
+        "再婚生子后精力被婴儿占满,她发现自己对女儿的耐心断崖式下跌,恐慌感越来越强。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "辅导女儿作业时儿子哭了,她冲女儿吼'这么简单都不会',女儿低头不说话",
+          "conditional_assumptions": "女儿变沉默,一定是因为我吼了她、我又生了弟弟",
+          "compensatory_strategies": "第二天买礼物补偿,偷看女儿日记想确认她恨不恨自己",
+          "automatic_thoughts": "她变成这样,全是我造成的。",
+          "cognitive_pattern": "Personalization"
+        },
+        {
+          "event": "夜里喂完奶心口烦得发慌,白天在车间对下属报表也压不住火",
+          "conditional_assumptions": "我心里这么烦,说明这个家已经出大问题了",
+          "compensatory_strategies": "给自己列'情绪不许爆'的规矩,爆了就罚自己不睡午觉干家务",
+          "automatic_thoughts": "烦成这样,肯定是日子真的过不下去了。",
+          "cognitive_pattern": "Emotional Reasoning"
+        },
+        {
+          "event": "丈夫出差回来说'家里挺好的呀',她想到自己白天刚发过一次火",
+          "conditional_assumptions": "只要我有一次没稳住情绪,'好妈妈、好妻子'就整个不成立",
+          "compensatory_strategies": "在丈夫面前只报平安,独自消化所有烦躁,越憋越炸",
+          "automatic_thoughts": "他要是知道我吼了女儿,就不会说这个家好了——我要么全做好,要么就是失败。",
+          "cognitive_pattern": "All-or-Nothing Thinking"
+        }
+      ],
+      "core_demands": "希望咨询师帮她把产后激素波动、睡眠不足和'我毁了女儿'的想法拆开来看,减少灾难化的自责。想学习对大女儿发火前的刹车技术和事后修复关系的沟通方式。也希望讨论怎么向丈夫求助,而不是独自扛整个重组家庭。",
+      "first_talk": "我不怕吃苦,厂里再难的问题我都能追到根因,可我女儿现在不跟我说话了,这个问题我追不动。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Personalization",
+        "Emotional Reasoning",
+        "All-or-Nothing Thinking"
+      ]
+    }
+  ]
+}

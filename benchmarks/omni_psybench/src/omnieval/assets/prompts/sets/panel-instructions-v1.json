@@ -1,0 +1,12 @@
+{
+  "id": "panel-instructions-v1",
+  "version": "0.1.0",
+  "assets": {
+    "harness_panel/agent/omnieval-critic.md": "b483520c3abe04766c240d196639d07bca077103919142a61c08b77d1f590a24",
+    "harness_panel/agent/omnieval-lead.md": "88cdcb598713ca3fa23a42c98f30832c792e6c990a2868800363401c59420882",
+    "harness_panel/agent/schema/scores.schema.json": "162369d86190565a3dff845bca774960eea01a3444625ef5006e438063d00054",
+    "harness_panel/agent/schema/verdict.schema.json": "9973330852efe4ee3b5660ef04fb703db99c9e2610864bf95d0f7e737c26b870",
+    "harness_panel/bin/oc": "f7b0a8e4c6b3af3531f5181e032eed35c621dbf3b5ffa2608c7c5c6906bc659f",
+    "harness_panel/opencode.jsonc": "2423fc092aaeaabff7e4e52ab9c3d422f4fe725c551d0226ccc1cc7b8f528119"
+  }
+}

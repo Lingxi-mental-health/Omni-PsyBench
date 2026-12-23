@@ -1,0 +1,68 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "mom_6_2_3_01",
+      "name": "秦玉洁",
+      "age": "29周岁",
+      "age_numeric": 29,
+      "gender": "女",
+      "occupation": "公办中学英语教师",
+      "education": "本科",
+      "family_status": "丈夫是律所律师,忙但顾家。儿子1岁,婆婆同住帮忙带娃,婆媳关系尚可。一家人住武汉自购的三居室,房贷压力中等,经济普通偏好。",
+      "children": [
+        {
+          "gender": "男",
+          "age": "1岁"
+        }
+      ],
+      "medical_history": "家族无重大疾病史;产后患'妈妈手'(腱鞘炎)和腰肌劳损,写板书、抱娃都会疼,理疗中。SAS得分50,临界焦虑;SDS得分52,轻度抑郁倾向。",
+      "language_features": "发音清晰、爱举例子,像在课堂上讲解;说到手腕疼会下意识转动手腕给咨询师看;情绪表达直接,但提到'怕落下病根'时会连着问好几个'会不会';总体配合度高。",
+      "main_problem": "近三个月来,产后落下的腱鞘炎和腰肌劳损让她写板书、批作业、抱儿子都疼,贴满膏药站上讲台,她开始担心'这么年轻就一身伤,以后几十年怎么办',晚上疼得翻身都要想一想,情绪越来越烦躁。",
+      "topic": "生理变化相关困扰",
+      "core_beliefs": [
+        "身体是本钱,本钱伤了以后什么都做不好",
+        "我这么年轻就落下病根,肯定是我月子没坐好",
+        "疼也得扛着,请假就是给同事添麻烦"
+      ],
+      "growth_experiences": [
+        "从小身体好,几乎没进过医院,'健康'一直是她理所当然的背景板,产后第一次体会到'身体不听使唤'。",
+        "月子里赶上学校评优材料要交,她抱着娃单手改材料,婆婆说'月子里碰凉水伤手',她当时没在意,现在手一疼就想起这句话。",
+        "办公室一位快退休的老教师常年腰痛直不起身,她最近总忍不住把对方看成'三十年后的自己'。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "批改作业半小时后手腕疼得握不住笔",
+          "conditional_assumptions": "年纪轻轻就落下病,以后只会越来越糟",
+          "compensatory_strategies": "上网反复搜'腱鞘炎会不会残疾',越搜越怕,收藏了几十条偏方",
+          "automatic_thoughts": "我这双手是不是就这么废了。",
+          "cognitive_pattern": "Catastrophizing"
+        },
+        {
+          "event": "看到办公室老教师腰痛直不起身",
+          "conditional_assumptions": "她的今天就是我的明天",
+          "compensatory_strategies": "给自己买了护腰、护腕、按摩仪堆在办公室,却舍不得请一天假去做系统理疗",
+          "automatic_thoughts": "我三十年后肯定比她还严重。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "手腕疼想请假理疗,一想到要调课就作罢",
+          "conditional_assumptions": "因为自己的事麻烦同事是不应该的",
+          "compensatory_strategies": "疼就贴膏药硬扛,把理疗一拖再拖,病程越拖越长",
+          "automatic_thoughts": "别人都能扛,就我事多。",
+          "cognitive_pattern": "Should Statements"
+        }
+      ],
+      "core_demands": "希望缓解对'年纪轻轻落下病根'的过度担忧,不再靠反复搜索吓自己。想和咨询师一起把'现在疼=以后残'的推理拆开,学会跟慢性疼痛共处而不是对抗。行为上想把系统理疗真正提上日程,练习开口请假和求助,并调整抱娃、写板书的姿势习惯。",
+      "first_talk": "会不会很夸张——我一个教英语的,现在最怕的单词是chronic,医生说我这个可能是慢性的。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Catastrophizing",
+        "Fortune Telling",
+        "Should Statements"
+      ]
+    }
+  ]
+}

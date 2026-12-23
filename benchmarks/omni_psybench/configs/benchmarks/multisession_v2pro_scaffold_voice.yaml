@@ -1,0 +1,33 @@
+schema: 2
+scope: formal
+protocol: configs/protocols/cbt_scaffold_v2pro.yaml
+models: configs/models/counselors.yaml
+services: configs/services/server15_api.yaml
+judges: configs/evaluation/judges_v1.yaml
+default_target: qwen3-omni
+targets:
+- openai-realtime
+- qwen3-omni
+- minicpmo
+- grok-voice
+- gemini-live
+- moss-live
+runtime_timeout_seconds: 86400
+seeds:
+- 0
+- 1
+runs_dir: exp/runs/2026-11-12_v2pro-voice-benchmark-r2
+generation: fullcourse
+profiles_root: exp/runs/2026-11-12_v2pro-voice-benchmark-r2/inputs/profiles_v1
+profile_select:
+- mom/mom_2_3_4_04
+- mom/cpsycounr_mild_55_40
+- mom/mom_5_1_2_06
+- mom/cpsycounr_mild_55_50
+- mom/cpsycounr_mild_55_43
+profile_sources:
+- path: exp/runs/2026-11-12_v2pro-voice-benchmark-r2/inputs/profiles_v1/profiles_mixed30.json
+  sha256: 2cefb1a1bb725d3d84f934e31fce673b8100163f5ae79b2f74ac0a485291d41d
+limits:
+  turn_budget: 45
+  max_sessions: 12

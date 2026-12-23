@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "sections": {
+    "standards": {
+      "omnipsyeval/0.5.0": "assets/standards/omnipsyeval/0.5.0.json",
+      "omnipsyeval/1.0.0": "assets/standards/omnipsyeval/1.0.0.json"
+    },
+    "prompt_sets": {
+      "rubrics-v0.5": "assets/prompts/sets/rubrics-v0.5.json",
+      "rubrics-v1.0": "assets/prompts/sets/rubrics-v1.0.json",
+      "pipeline-instructions-v1": "assets/prompts/sets/pipeline-instructions-v1.json",
+      "judge-instructions-v1": "assets/prompts/sets/judge-instructions-v1.json",
+      "agent-v1-instructions-v1": "assets/prompts/sets/agent-v1-instructions-v1.json",
+      "agent-v2-instructions-v1": "assets/prompts/sets/agent-v2-instructions-v1.json",
+      "agent-v3-instructions-v1": "assets/prompts/sets/agent-v3-instructions-v1.json",
+      "agent-v4-instructions-v1": "assets/prompts/sets/agent-v4-instructions-v1.json",
+      "panel-instructions-v1": "assets/prompts/sets/panel-instructions-v1.json",
+      "verifier-instructions-v1": "assets/prompts/sets/verifier-instructions-v1.json"
+    },
+    "harnesses": {
+      "pipeline": "assets/harnesses/pipeline/0.1.0.json",
+      "judge": "assets/harnesses/judge/0.1.0.json",
+      "agent-v1": "assets/harnesses/agent-v1/0.1.0.json",
+      "agent-v2": "assets/harnesses/agent-v2/0.1.0.json",
+      "agent-v3": "assets/harnesses/agent-v3/0.1.0.json",
+      "agent-v4": "assets/harnesses/agent-v4/0.1.0.json",
+      "panel": "assets/harnesses/panel/0.1.0.json",
+      "verifier": "assets/harnesses/verifier/0.1.0.json"
+    },
+    "modalities": {
+      "text": "assets/modalities/text/0.1.0.json",
+      "audio-only": "assets/modalities/audio-only/0.1.0.json",
+      "audio-text": "assets/modalities/audio-text/0.1.0.json"
+    },
+    "releases": {
+      "v0.5/pipeline/text": "assets/releases/v0.5/pipeline/text.json",
+      "v0.5/pipeline/audio-only": "assets/releases/v0.5/pipeline/audio-only.json",
+      "v0.5/pipeline/audio-text": "assets/releases/v0.5/pipeline/audio-text.json",
+      "v0.5/judge/text": "assets/releases/v0.5/judge/text.json",
+      "v0.5/agent-v1/text": "assets/releases/v0.5/agent-v1/text.json",
+      "v0.5/agent-v1/audio-text": "assets/releases/v0.5/agent-v1/audio-text.json",
+      "v0.5/agent-v2/text": "assets/releases/v0.5/agent-v2/text.json",
+      "v0.5/agent-v2/audio-text": "assets/releases/v0.5/agent-v2/audio-text.json",
+      "v0.5/agent-v3/text": "assets/releases/v0.5/agent-v3/text.json",
+      "v0.5/agent-v3/audio-text": "assets/releases/v0.5/agent-v3/audio-text.json",
+      "v0.5/agent-v4/text": "assets/releases/v0.5/agent-v4/text.json",
+      "v0.5/agent-v4/audio-text": "assets/releases/v0.5/agent-v4/audio-text.json",
+      "v0.5/panel/text": "assets/releases/v0.5/panel/text.json",
+      "v0.5/panel/audio-text": "assets/releases/v0.5/panel/audio-text.json",
+      "v0.5/verifier/text": "assets/releases/v0.5/verifier/text.json",
+      "v1.0/pipeline/text": "assets/releases/v1.0/pipeline/text.json",
+      "v1.0/pipeline/audio-text": "assets/releases/v1.0/pipeline/audio-text.json"
+    }
+  }
+}

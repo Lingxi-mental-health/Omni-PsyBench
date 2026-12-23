@@ -1,0 +1,82 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_44",
+      "name": "王慧",
+      "age": "31周岁",
+      "age_numeric": 31,
+      "gender": "女",
+      "occupation": "某公司客户接待专员",
+      "education": "大专",
+      "family_status": "已婚,与丈夫同住。工作压力大,但丈夫很少和她沟通、提供情感支持,老板也没有给予关注。婚姻中曾受过情感上的伤害(具体经过未细谈)。子女情况原文未提及。",
+      "children": [],
+      "medical_history": "近期体检正常,无器质性疾病;家族史未提及。电话测评提示中度焦虑、轻度抑郁情绪(原文未给出具体分值)。症状持续不到两周,每天无精打采、注意力难以集中;无幻觉妄想等精神病性症状,无自伤自杀念头。",
+      "language_features": "语气低落、声音轻,说话前习惯先道歉'不好意思麻烦您了';回忆被客户骂的场景时情绪失控,忍不住哽咽;习惯用'是不是我哪里没做好'开头,很少表达自己的需要;说话时眼神躲闪,常低头摆弄衣角。",
+      "main_problem": "不到两周前她在接待一位客户时被对方指着说是'笨蛋',此后她觉得自己特别没有价值,无法投入工作,对工作失去热情,每天无精打采、闷闷不乐,总在心里责怪自己不好;她知道这样下去不行,主动想改变自己的想法。",
+      "topic": "自我价值感低",
+      "core_beliefs": [
+        "我必须在人生每个环节都做出成绩,才算有价值",
+        "别人不满意,一定是我做得不够好",
+        "我不讨好别人,就不会有人喜欢我"
+      ],
+      "growth_experiences": [
+        "从小性格内向,喜欢待在家里,不太和外人打交道。",
+        "敏感、追求完美又争强好胜,同时习惯讨好别人、压抑自己的想法。",
+        "婚姻情感中曾经受过伤,此后更容易自责,心里总是在纠结'是不是我不够好'。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "接待客户时因为一个流程没解释清楚,客户当着其他人的面骂她'笨蛋'",
+          "conditional_assumptions": "如果有人说我笨,那就说明我确实很差劲",
+          "compensatory_strategies": "当时连连道歉,之后接待客户时反复确认每一个细节,话说得很小心",
+          "automatic_thoughts": "我真是个笨蛋,连这点事都做不好。",
+          "cognitive_pattern": "Labeling"
+        },
+        {
+          "event": "这一周里接待了好几位客户,有人表示满意,还有人当面道谢",
+          "conditional_assumptions": "只要出过一次错,之前做好的都不算数",
+          "compensatory_strategies": "满脑子都是被骂那一幕,下班后反复回想,别人的感谢一句也记不住",
+          "automatic_thoughts": "大家说谢谢只是客气,那句'笨蛋'才是真的。",
+          "cognitive_pattern": "Mental Filter"
+        },
+        {
+          "event": "月度总结时,看到自己的业绩在组里只是中等",
+          "conditional_assumptions": "我应该在每件事上都做得出色,做不到就是失败",
+          "compensatory_strategies": "加班重做客户资料,周末也不敢休息,却越做越没精神",
+          "automatic_thoughts": "我应该是最好的才对,这样的成绩说明我哪方面都不行。",
+          "cognitive_pattern": "Should Statements"
+        }
+      ],
+      "core_demands": "希望咨询师帮她摆脱被客户骂后的自责和无价值感,缓解焦虑、低落情绪;调整'每个环节都必须有成就''别人不满都是我的错'的信念;学会在人际中表达自己而不是一味讨好,增强自信,重新集中精力工作。",
+      "first_talk": "不好意思……我就是前些天被一个客户骂了句'笨蛋',到现在都过不去,天天提不起精神。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Labeling",
+        "Mental Filter",
+        "Should Statements"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 43,
+        "source_title": "被别人指责的心理痛苦",
+        "source_category": [
+          "一般心理问题"
+        ],
+        "source_techniques": [
+          "合理情绪疗法"
+        ],
+        "inferred_fields": [
+          "name",
+          "occupation",
+          "education",
+          "children",
+          "language_features"
+        ],
+        "note": "原文为人本+合理情绪等综合疗法,信息简略,职业、学历为补全,子女情况原文未提故未列。"
+      }
+    }
+  ]
+}

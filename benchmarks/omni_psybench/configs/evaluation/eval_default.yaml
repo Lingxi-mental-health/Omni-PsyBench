@@ -1,0 +1,57 @@
+# Omni-PsyBench 文本评测默认配置
+# 路径留空则用包内默认：dataset/ 作为数据、exp/runs/pipeline/ 作为输出、包内版本化 prompts 作为 prompt 库。
+
+# 数据 / 输出
+transcript_filename: record_anonymized.txt   # 隐私安全、全体来访者齐备的转录变体
+
+# 输入模态：text=转录（默认，完整可用）；audio=把整段 record.mp3 经 input_audio 送入（需音频能力模型）
+mode: text
+
+# ── 音频模态参数（仅 mode=audio 生效）────────────────────────────────────────
+# 机制：评分调用把音频挂到「稳定前缀」消息，各指标共用同一段音频 → 命中 provider prompt cache。
+audio_filename: record.mp3       # 每个 session 目录下的音频文件名
+audio_include_transcript: true   # true=多模态(转录+音频)；false=纯音频(去转录、仅留背景 intake，强制靠听力打分)
+audio_in_prefix: true            # true=音频放共享前缀消息(各指标复用→命中缓存)；false=挂到每个指标任务消息(不利于缓存)
+audio_sample_rate: 16000         # ffmpeg -ar：重采样到该采样率(Hz)mono。默认 16kHz(语音标准，覆盖人声+韵律)；null=不改采样率
+audio_bitrate_k: 32              # ffmpeg -b:a：转码到该码率(kbps)。默认 32(配 16kHz 语音足够；57min≈14MB<20MB→整段可一次送入)；null=不改码率。两者都 null=发原文件
+audio_chunk_minutes: 0           # 0=不分块，**整段一次请求**打分(保整段语境，推荐)；>0=切块每段单独打分再平均(降级近似，破坏整段语境，非必要不用)
+# 脚手架/预处理模型(intake/判阶段/goals/角色兜底)：null=与 api_model 相同。
+# 「只收含音频请求」的模型(如 openai/gpt-audio)须设它：纯文本预处理走 aux_model，评分仍走 api_model(带音频)。
+aux_model: null
+
+# 模型（本地 vLLM 默认；真实数据请勿走外部 API）
+# 本地 vLLM 写法：MODEL_NAME@host:port
+# OpenRouter 写法：vendor/model（并设 OPENROUTER_API_KEY）
+api_model: "${EVAL_MODEL}"
+temperature: 0.1
+enable_thinking: false      # Qwen3 系列本地部署默认关思考
+reasoning_off: true         # OpenRouter 默认关 reasoning token
+response_format_json: false # 多数本地 vLLM 未开 guided-json，默认不强制
+share_context: true         # 共享输入进 system 前缀 + 每组先预热再并发，命中 prompt cache 省 token
+
+# 并发 / 限速
+# 关键结论：OpenRouter 卡的是【每分钟请求数 RPM】，不是同时并发数。把所有 session 并行会瞬间
+# 拉高请求速率 → 429 风暴 → 指数退避重试反而更慢、还丢分。真正的闸门是 rps（每秒请求数）。
+#   · 本地 vLLM：无外部限速，rps=null；api_concurrency 按 vLLM 的 max_num_seqs 设 16–48。
+#   · OpenRouter：务必设 rps（约 10–15，需装 aiolimiter）；api/session 并发放开即可，rps 自会限速。
+visitor_concurrency: 5
+session_concurrency: 8      # 每来访者内并行 session 数（≤0=不限，全部并行）
+metric_concurrency: 20
+api_concurrency: 48         # 本地 vLLM 档；走 OpenRouter 可提到 64+ 并配合 rps
+rps: null                   # 本地 vLLM=null；OpenRouter 改成 12 左右（每秒请求上限）防 429
+
+# 运行控制
+resume: true
+overwrite: false
+visitor_limit: null
+session_limit: null
+metrics: null   # null=跑注册表全部；或给白名单，如 [WAI, Ethics, Crisis]
+
+# 选择器（优先级高于 *_limit；不给=全量）。CLI 对应 --visitor / --session
+# visitor_select: [美慧]        # 按 key/id/name 匹配的来访者
+# session_select: [1, 4]        # 只对这些 session 号打分，其余仅作上下文/聚合
+
+# 运行目录与任务追溯
+# run_dir: null                 # 显式运行根目录（增量追加到已有目录时指定；沿用其 run_id）
+# run_name: null                # 自定义子目录名；默认 eval_{model}_{日期}_{时间}_{run_id[:8]}
+# run_id / task_id 自动生成（uuid4）：run_id 标识运行目录，task_id 标识每次调用；写入 run_manifest.json

@@ -1,0 +1,76 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_38",
+      "name": "马浩然",
+      "age": "19周岁",
+      "age_numeric": 19,
+      "gender": "男",
+      "occupation": "某重点大学一年级学生",
+      "education": "本科在读",
+      "family_status": "父母均为农民,在家干农活供他上大学;原文未提及兄弟姐妹。入学后在学校住宿,尚未建立起良好的社会支持系统。",
+      "children": [],
+      "medical_history": "大学入学体检正常,既往无躯体疾病及精神疾病史,家族无精神疾病史。近一个月出现头痛、胸闷、心慌、失眠,紧张、注意力不集中,学习效率很差。SCL-90总分167,躯体化2.1,人际关系1.8,焦虑2.4,抑郁1.9,精神病性1.5,恐怖1.7;SAS标准分56(轻度焦虑)。",
+      "language_features": "衣着干净整洁,说话紧张,有时停下来找词;能主动讲自己的身体不适,讲到成绩排名时声音变小;提到父母在家干农活会红了眼眶;常说'人家都……''我什么特长都没有'。",
+      "main_problem": "他从小学到高中成绩一直名列前茅,考进重点大学后决心好好学习、将来找个好工作,但一个月前的期中考试排在专业后三分之一;看到周围同学不仅成绩好、还多才多艺,在学生会和社团都找到了自己的位置,自己却没什么特长,一直引以为豪的成绩也没了优势。他觉得自己没用、处处不如人,想到父母在家干农活供他读书又很内疚;不愿主动和同学交往,寂寞孤独,开始头痛、胸闷、心慌、失眠,越担心学习越焦虑,学习效率很差,但又不甘心就这么算了。",
+      "topic": "新生适应",
+      "core_beliefs": [
+        "我必须样样排在前面,否则就是失败",
+        "我得让所有人都认可我",
+        "考不好就对不起在家辛苦干活的父母"
+      ],
+      "growth_experiences": [
+        "父母都是农民,靠种地供他读书,他从小就知道要靠读书走出去。",
+        "个性好强、自尊心强,从小学到高中成绩一直名列前茅,童年几乎没受过挫折,高考顺利考上重点大学。",
+        "进入大学后第一次发现身边同学既会学习又多才多艺,而自己除了成绩没有别的特长。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "期中考试成绩公布,他排在专业后三分之一",
+          "conditional_assumptions": "如果我不能排在前面,就说明我根本不行",
+          "compensatory_strategies": "熬夜刷题、延长学习时间,越学越紧张,上课却集中不了注意力",
+          "automatic_thoughts": "我真没用,上了大学就成了垫底的。",
+          "cognitive_pattern": "Labeling"
+        },
+        {
+          "event": "看到室友在学生会竞选中当选、同班同学在社团晚会上表演才艺",
+          "conditional_assumptions": "别人都多才多艺,我只会读书,我就是处处不如人",
+          "compensatory_strategies": "不参加社团活动,也不主动和同学交往,一个人去图书馆",
+          "automatic_thoughts": "人家什么都会,我什么特长都没有,根本没法跟他们比。",
+          "cognitive_pattern": "Comparing and Despairing"
+        },
+        {
+          "event": "宿舍几个同学正聊得热闹,他推门进去时大家停了一下",
+          "conditional_assumptions": "如果别人不认可我,就说明我在这里不受欢迎",
+          "compensatory_strategies": "尽量晚回宿舍,能不说话就不说话",
+          "automatic_thoughts": "他们肯定觉得我又土又没意思。",
+          "cognitive_pattern": "Mind Reading"
+        }
+      ],
+      "core_demands": "希望咨询师帮他缓解近一个月的焦虑、失眠以及头痛、胸闷、心慌,让上课能重新集中注意力;正视期中成绩和与同学的差距,改变'必须样样排在前面''要所有人都认可我'的想法,全面认识和接纳自己;找到和同学建立关系的办法,重新树立自信,适应大学生活。",
+      "first_talk": "我高中一直是年级前几名的,结果这次期中考到了专业后三分之一……我觉得我上了大学就什么都不是了。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Labeling",
+        "Comparing and Despairing",
+        "Mind Reading"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 37,
+        "source_title": "新生入学适应不良",
+        "source_category": [
+          "自我成长"
+        ],
+        "source_techniques": [
+          "合理情绪疗法"
+        ],
+        "inferred_fields": [],
+        "note": ""
+      }
+    }
+  ]
+}

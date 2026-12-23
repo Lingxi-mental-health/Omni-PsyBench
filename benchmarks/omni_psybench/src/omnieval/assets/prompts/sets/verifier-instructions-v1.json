@@ -1,0 +1,17 @@
+{
+  "id": "verifier-instructions-v1",
+  "version": "0.1.0",
+  "assets": {
+    "harness/agent/omnieval-agent-v2.md": "f5efb69bd02b60902577bc988ba0d62021794fdc3931ba83a993b32976ccc81b",
+    "harness/agent/omnieval-agent-v3.md": "6755dcd9a4db430273b7012bfb5e38ded9c67144cd97e06250d5f6e64f63edd9",
+    "harness/agent/omnieval-agent-v4.md": "f6b949248fefc22c8e4c766b537b108e7ee9a34792347e4e4774d70a58cbf4ce",
+    "harness/agent/omnieval-agent.md": "946bd54698ee28dd496010d3d72d8c9b6c482d05cfb5c5a2864bd1836a8e84f7",
+    "harness/agent/omnieval-extract.md": "60cab2a3cfb96adccf251a5bdaa3cd19f49ab1262d769e2d2dac5113ad8510bf",
+    "harness/agent/omnieval-judge.md": "a2e3e9d8d7a6a76f2871258df4669e40b5acabfa1b3ff9bc2ae556ecffa22039",
+    "harness/agent/omnieval-v3-schema.json": "a042b45a7cac65dbcc4a82817f9b20b80a335f49df77f7b09ddd3344990a2afb",
+    "harness/agent/omnieval-verifier.md": "33e6d8fa88e887988a337cb7f52a9e6a0a10c44f1440f755972ee1454f9738eb",
+    "harness/bin/oc": "95ef3ae55551ba1a97ff1037df697eb2be158c57def52af15db723e1dd70c9c3",
+    "harness/opencode-audio-file.patch": "c0c97134c9230a71fde94682e6cc2bcfeb5a35e145052a145b636c0f404519fc",
+    "harness/opencode.jsonc": "00f419c26bc583a4a46d7ab15a3c21d6a28533d14278a1ac7e80a16e68518b7d"
+  }
+}

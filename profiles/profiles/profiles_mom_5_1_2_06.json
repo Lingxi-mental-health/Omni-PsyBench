@@ -1,0 +1,68 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "mom_5_1_2_06",
+      "name": "陈佩珊",
+      "age": "29周岁",
+      "age_numeric": 29,
+      "gender": "女",
+      "occupation": "自由撰稿人（离职前为杂志编辑）",
+      "education": "本科",
+      "family_status": "去年离异，独自抚养10个月大的女儿，前夫按月付抚养费但常拖延。租住成都近郊一居室，母亲从绵阳老家过来同住帮忙带娃。收入靠约稿，月入三千到八千不等，极不稳定，经济拮据。",
+      "children": [
+        {
+          "gender": "女",
+          "age": "10个月"
+        }
+      ],
+      "medical_history": "家族无特殊病史；本人产后腱鞘炎。SAS得分57，轻度焦虑偏高；SDS得分58，轻度抑郁。",
+      "language_features": "书面语和口语混杂，善于精确描述情绪（'那种感觉像稿费到账提示音永远不会响'）；说到前夫拖欠抚养费时语调变冷、言简意赅；哄不住孩子的挫败提得多，谈自己身体状况则一带而过。",
+      "main_problem": "近两个月来，因带娃只能碎片化接稿，收入比孕前做编辑时少了一半多，两家长期合作的公众号又缩减了约稿，她反复担忧'自由职业+单亲'撑不起女儿的将来，写稿时频频卡壳。",
+      "topic": "家庭经济负担",
+      "core_beliefs": [
+        "收入不稳定的妈妈给不了孩子安稳的家",
+        "我当初选择离婚和自由职业，就没资格喊难",
+        "只要我停止接稿，就会被这个行业忘掉"
+      ],
+      "growth_experiences": [
+        "父亲常年酗酒，母亲靠缝纫养家，她靠写作特长获得自信，大学开始给杂志投稿养活自己。",
+        "婚内发现前夫赌博欠债，果断离婚，当时挺着孕肚搬家，亲戚都说她'太冲动'，她一直想证明自己选对了。",
+        "产后重拾撰稿，发现行情下滑、千字稿费不升反降，而女儿的开销逐月上涨。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "合作两年的公众号编辑说'下季度选题缩减，先暂停合作'",
+          "conditional_assumptions": "只要我停止接稿，就会被这个行业忘掉",
+          "compensatory_strategies": "熬夜海投选题给十几个新号，压低报价接单",
+          "automatic_thoughts": "我的名字很快就没人记得了。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "前夫的抚养费又晚了半个月，女儿恰好要打自费疫苗",
+          "conditional_assumptions": "收入不稳定的妈妈给不了孩子安稳的家",
+          "compensatory_strategies": "自己垫钱不催前夫，转头把午饭换成馒头咸菜",
+          "automatic_thoughts": "女儿跟着我注定要吃苦。",
+          "cognitive_pattern": "Labeling"
+        },
+        {
+          "event": "母亲念叨'当初听我的找个班上就好了'",
+          "conditional_assumptions": "我当初选择离婚和自由职业，就没资格喊难",
+          "compensatory_strategies": "把委屈写进备忘录从不发出去，对母亲报喜不报忧",
+          "automatic_thoughts": "现在的困境全是我自己一步步选出来的。",
+          "cognitive_pattern": "Personalization"
+        }
+      ],
+      "core_demands": "希望缓解对收入断流的持续恐慌，恢复写作时的专注力。想学会区分'现实的财务风险'和'灾难化的想象'，制定一份带缓冲的收入规划（比如稳定专栏+弹性约稿）。也希望处理'不敢向前夫催讨抚养费'背后的自责感，练习为自己和女儿正当争取。",
+      "first_talk": "我以前靠文字吃饭挺骄傲的，现在打开文档，满脑子都是这篇稿子值多少钱。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Fortune Telling",
+        "Labeling",
+        "Personalization"
+      ]
+    }
+  ]
+}

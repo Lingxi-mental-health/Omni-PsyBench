@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+# opencode 运行包装器：把 opencode 的所有落盘目录重定向到 harness/.oc（sandbox 友好、可整体删除），
+# 注入 OpenRouter key（从项目 .env，绝不提交），并从 submodule 源码启动 opencode。
+#
+#   用法：harness/bin/oc run "..." --model openrouter/anthropic/claude-sonnet-5 --agent omnieval-judge --format json
+set -euo pipefail
+
+HARNESS_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+PROJECT_DIR="$(cd "$HARNESS_DIR/.." && pwd)"
+
+# bun 运行时
+export PATH="$HOME/.bun/bin:$PATH"
+if ! command -v bun >/dev/null 2>&1; then
+  echo "[oc] 未找到 bun。请先安装：curl -fsSL https://bun.sh/install | bash" >&2
+  exit 127
+fi
+
+# 把 opencode 的 XDG 目录全部锁进 harness/.oc（gitignored）
+export XDG_CONFIG_HOME="$HARNESS_DIR/.oc/config"
+export XDG_DATA_HOME="$HARNESS_DIR/.oc/data"
+export XDG_CACHE_HOME="$HARNESS_DIR/.oc/cache"
+export XDG_STATE_HOME="$HARNESS_DIR/.oc/state"
+mkdir -p "$XDG_CONFIG_HOME" "$XDG_DATA_HOME" "$XDG_CACHE_HOME" "$XDG_STATE_HOME"
+
+# 用本 harness 的 opencode 配置（judge agent 定义）
+export OPENCODE_CONFIG="$HARNESS_DIR/opencode.jsonc"
+
+# 注入 OpenRouter key（opencode 自动识别 OPENROUTER_API_KEY 环境变量）
+if [ -f "$PROJECT_DIR/.env" ]; then
+  set -a
+  # shellcheck disable=SC1090
+  . "$PROJECT_DIR/.env"
+  set +a
+fi
+if [ -z "${OPENROUTER_API_KEY:-}" ]; then
+  echo "[oc] 警告：OPENROUTER_API_KEY 为空（$PROJECT_DIR/.env 未找到或未设置）" >&2
+fi
+
+OC_SRC="$HARNESS_DIR/opencode/packages/opencode"
+exec bun run --cwd "$OC_SRC" --conditions=browser src/index.ts "$@"

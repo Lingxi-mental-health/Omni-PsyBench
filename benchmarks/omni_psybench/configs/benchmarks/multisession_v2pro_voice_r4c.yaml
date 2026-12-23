@@ -1,0 +1,26 @@
+# r4c (2026-11-18): same protocol and profile as r4b, self-hosted models only, after the Qwen3-Omni
+# text stage was switched from greedy (top_k 1, fixed seed) to sampling. Compare Qwen only with r4b.
+schema: 2
+scope: formal
+protocol: configs/protocols/cbt_multisession_v2pro.yaml
+models: configs/models/counselors.yaml
+services: configs/services/server15_api_r4.yaml
+judges: configs/evaluation/judges_v1.yaml
+default_target: qwen3-omni
+targets:
+- qwen3-omni
+- minicpmo
+runtime_timeout_seconds: 86400
+seeds:
+- 0
+runs_dir: exp/runs/2026-11-18_audio-eval-r4c
+generation: fullcourse
+profiles_root: exp/runs/2026-11-18_audio-eval-r4c/inputs/profiles_v1
+profile_select:
+- mom/mom_2_3_4_04
+profile_sources:
+- path: exp/runs/2026-11-18_audio-eval-r4c/inputs/profiles_v1/profiles_mixed30.json
+  sha256: 2cefb1a1bb725d3d84f934e31fce673b8100163f5ae79b2f74ac0a485291d41d
+limits:
+  turn_budget: 45
+  max_sessions: 12

@@ -1,0 +1,81 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_32",
+      "name": "马欣然",
+      "age": "14周岁",
+      "age_numeric": 14,
+      "gender": "女",
+      "occupation": "初二学生",
+      "education": "初中在读",
+      "family_status": "与父母和小她两岁的弟弟同住;从小父母总拿她和弟弟比较;最疼她的奶奶在她8岁时去世。父母学习上要求多,很少和她沟通、给予情感支持。两周前她因期中考试成绩下滑被父亲大骂了一顿。",
+      "children": [],
+      "medical_history": "学校体检正常,无器质性病变,无幻觉妄想。近两周焦虑、情绪低落、注意力难以集中,不爱说话,有时把自己关在房间里不出来,讨厌自己、觉得自己没用,逼自己不想却控制不住地胡思乱想。原文提及做过心理测量,但未给出具体分数。原文未提及自伤自杀念头。",
+      "language_features": "说话紧张拘束,声音小,回答简短,但思路清楚;说到被父亲骂的事时身体发抖、情绪激动,忍不住掉眼泪;常说'我没用''反正';提到弟弟时会停顿,不太愿意多说。",
+      "main_problem": "两周前她被父亲大骂了一顿,之后就觉得自己无法适应这个世界,无助又痛苦,讨厌自己没用,觉得学习没意思,注意力难以集中;害怕和人交往,逼自己不要去想却越来越胡思乱想,控制不住情绪,在家不爱说话、常把自己关在房间里。她实在太难受,主动要求父母带她来咨询。",
+      "topic": "亲子关系",
+      "core_beliefs": [
+        "我是个没用的人",
+        "我在每个方面都应该有所成就,否则就是失败",
+        "在爸妈眼里,弟弟比我好"
+      ],
+      "growth_experiences": [
+        "有一个小她两岁的弟弟,从小父母总拿她和弟弟比较,她常觉得自己是被比下去的那个。",
+        "8岁时最疼爱她的奶奶去世,她经常为此难过,之后更少与人交往,一直独来独往。",
+        "性格内向、敏感、多疑,遇到事情习惯一个人闷着,一旦碰上挫折就不知道该怎么办。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "期中考试成绩下滑,父亲看到成绩单后当着家人的面把她大骂了一顿",
+          "conditional_assumptions": "如果我做不好、让爸爸失望,就说明我一无是处",
+          "compensatory_strategies": "躲进房间不出来,逼自己不去想这件事",
+          "automatic_thoughts": "我真没用,什么都做不好。",
+          "cognitive_pattern": "Labeling"
+        },
+        {
+          "event": "饭桌上妈妈夸弟弟最近懂事、学习也有进步",
+          "conditional_assumptions": "只要弟弟比我强,爸妈就不会在乎我",
+          "compensatory_strategies": "低头飞快吃完饭回房,不再和家里人说学校的事",
+          "automatic_thoughts": "弟弟什么都比我好,这个家有没有我都一样。",
+          "cognitive_pattern": "Comparing and Despairing"
+        },
+        {
+          "event": "这两周上课总走神,一道数学题看了半天也看不进去",
+          "conditional_assumptions": "我必须在每个方面都做得好,有一点做不好就是彻底失败",
+          "compensatory_strategies": "逼自己加时间学习,越学越烦,最后干脆什么都不想做",
+          "automatic_thoughts": "连课都听不进去了,我这个人彻底完了。",
+          "cognitive_pattern": "All-or-Nothing Thinking"
+        }
+      ],
+      "core_demands": "希望咨询师帮她缓解被父亲大骂后的无助、痛苦和控制不住的胡思乱想,让注意力能回到学习上;看清'我没用''必须事事都有成就'这些想法,慢慢客观地认识和接纳自己;敢于和同学、老师、父母沟通,不再一个人关在房间里。",
+      "first_talk": "那天我爸把我骂了一顿……我就觉得,我好像什么都做不好,在哪儿都待不下去。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Labeling",
+        "Comparing and Despairing",
+        "All-or-Nothing Thinking"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 31,
+        "source_title": "青少年心理咨询案例：感觉自己无法适应这个世界",
+        "source_category": [
+          "一般心理问题"
+        ],
+        "source_techniques": [
+          "催眠疗法"
+        ],
+        "inferred_fields": [
+          "occupation",
+          "education",
+          "family_status",
+          "growth_experiences"
+        ],
+        "note": "原文技术为催眠疗法(辅以合理情绪疗法);年级及父亲骂她的原因原文未写明,补全为期中成绩下滑;原文提及做过测量但无分数,未编造。"
+      }
+    }
+  ]
+}

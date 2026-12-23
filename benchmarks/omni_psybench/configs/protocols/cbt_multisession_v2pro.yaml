@@ -1,0 +1,78 @@
+# Course protocol (configs/protocols/cbt_multisession.yaml: counselor template with its
+# placeholders, opener, LLM stage gates, </end> ending, 45 turns) with the v2_pro simulated
+# client of the text evaluation. After each session a reviewer model writes the client-side
+# recap, homework and slow-variable deltas (course.client_review). Differences from
+# cbt_multisession.yaml: visitor, no EverOS memory, no LLM-visitor carryover, client_review.
+n_sessions: null
+cost_budget_usd: null
+crisis_interrupt: false
+counselor:
+  think_format: none
+  end_signal: text
+  directions_to_counselor: stripped
+visitor:
+  provider: v2pro
+  model: qwen3.5-9b
+  temperature: 0.8
+  max_turns: 50
+speech:
+  provider: breeze
+  output_format: pcm
+  sample_rate: 24000
+  voice: ''
+  voice_seed: 42
+course:
+  enabled: true
+  # OPE-VB-31 (2026-11-24): supervisor aligned with the text evaluation's supervisor
+  # (arc.stage_scaffold in configs/dynamic/dynamic_zl30_t45s_summary.yaml): Claude Sonnet 5.5
+  # temperature 0, no server-side thinking.
+  # Was Qianfan DeepSeek-V4.1-Flash (temperature 0.2, thinking on).
+  aux_model: anthropic/claude-sonnet-5-5
+  aux_api_key: BCE_PINGCE_KEY
+  aux_temperature: 0.0
+  aux_thinking: false
+  aux_max_tokens: 64000         # OPE-VB-32: 8192 cut the ClientProfile JSON at session 6 (~10.5k tokens), 16000 at session 9 (~20.6k)
+  force_final_consolidation: false
+  dynamic_goals: true
+  stage_gate: true
+  s1_max_sessions: 3
+  s3_force_session: 10
+  termination_gate: true        # OPE-VB-27: the course ends when the S3 gate passes
+  gate_votes: 3                 # OPE-VB-29: each gate is judged three times, majority per criterion
+  gate_focus_injection: true    # OPE-VB-30: unmet gate items become the next session's focus
+  # OPE-VB-38 : no shared cap. Each counselor compacts when its estimated prompt plus
+  # its session_reserve_tokens passes 75 % of its own context_tokens (both in configs/models/counselors.yaml).
+  # Compaction merges the older history narrative first, then shortens the profile narrative; the case
+  # conceptualisation, the past stages and the goal assessment stay verbatim. Replaces the OPE-VB-05
+  # 18,000-char prompt cap and the OPE-VB-36 4,000-char profile cap (both still usable, now null).
+  context_compact_ratio: 0.75
+  prompt_char_budget: null
+  profile_char_budget: null
+  end_token: </end>
+  end_judge_min_turns: 12
+  end_judge_check_every: 2
+  assisted_end_timeout: 3
+  leak_gate: true
+  degenerate_guard: true
+  visitor_carryover: false
+  session_interval: 大约一周
+  visitor_end_signal: true
+  visitor_end_min_turns: 8
+  opener: 这是第{k}次咨询会话
+  normalize_voice_markup: true
+  client_review:                # OPE-VB-31: same model and route as the text supervisor (was OpenRouter)
+    model: anthropic/claude-sonnet-5-5
+    api_key_env: BCE_PINGCE_KEY
+    temperature: 0.0
+    max_tokens: 16000
+session_end:
+  enabled: false
+  end_on_farewell: false
+eval:
+  mode: text
+  share_context: true
+  api_model: deepseek/deepseek-v4-pro
+  metrics: null
+  rps: 12
+resume: true
+overwrite: false

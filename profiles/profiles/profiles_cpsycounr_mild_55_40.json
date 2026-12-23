@@ -1,0 +1,81 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_40",
+      "name": "李静文",
+      "age": "40周岁",
+      "age_numeric": 40,
+      "gender": "女",
+      "occupation": "某公司文职人员",
+      "education": "本科",
+      "family_status": "离异,无子女,独自居住。社交主要靠几位朋友的聚会,目前只有一位学历、价值观、兴趣都相近的知己是她愿意用心维护的。谈到父母时有所回避,原生家庭情况不详。",
+      "children": [],
+      "medical_history": "家族史不详(回避谈及父母);本人身体状况良好,无重大躯体疾病。未做量表评估。焦虑情绪由人际交往中的尴尬引发,工作和生活受影响轻微,无自伤自杀念头,无精神病性症状。",
+      "language_features": "声音洪亮、中气足,语速偏快、音调偏高,吐字清楚,说话逻辑条理,目标感很强;喜欢用'说白了''本质上'这类概括性词语,谈到哲学、佛学、心理学时明显兴奋;讲到聚会冷场的场面会皱眉、加快语速,略带自嘲地称自己是'尬聊终结者'。",
+      "main_problem": "她觉得自己在朋友聚会里总是把话题聊死,对大家聊的家长里短、追剧购物不感兴趣时坐在现场很难受,一开口气氛就变冷;她希望身边的朋友都能像唯一的知己那样心灵相通,又不愿意为了迎合别人去学自己不感兴趣的东西,内心很纠结,为此焦虑。",
+      "topic": "人际交往",
+      "core_beliefs": [
+        "真正的朋友就应该是心灵相通的知己",
+        "我必须让每个场合的谈话都愉快自然,冷场就是我的失败",
+        "我条件不差,却找不到懂我的人"
+      ],
+      "growth_experiences": [
+        "本科毕业后一直做文职,自认学识和思考深度在同龄人里算出众,习惯用价值观和学历衡量朋友是否'合得来'。",
+        "离婚后独居,朋友聚会成了主要的社交来源,对朋友投入很多,也格外在意自己在朋友中的位置。",
+        "朋友们遇到困扰时常来找她聊哲学、佛学和心理话题、请她出主意,这让她很有成就感,也更难接受在其他话题上插不上话的自己。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "周末朋友聚会,几个人热烈讨论孩子补课和打折购物,她插了一句关于'消费主义'的看法后,桌上安静了几秒,话题转开了",
+          "conditional_assumptions": "如果我说的话让场面安静下来,那就说明是我把气氛搞砸了",
+          "compensatory_strategies": "之后的聚会尽量少开口,或提前想好几个'安全话题'备用,结束后反复回想自己哪句话说错",
+          "automatic_thoughts": "又是我把天聊死了,大家肯定都觉得跟我聊天很累。",
+          "cognitive_pattern": "Personalization"
+        },
+        {
+          "event": "朋友在群里约下次聚会,她想到又要面对一堆自己不感兴趣的话题",
+          "conditional_assumptions": "如果我是个合格的朋友,就应该能愉快地参与朋友想聊的任何话题",
+          "compensatory_strategies": "勉强自己去刷朋友们常聊的综艺和购物攻略,但看不下去,又为此责怪自己",
+          "automatic_thoughts": "我应该什么都能聊得来,连这都做不到,我这个朋友当得太失败了。",
+          "cognitive_pattern": "Should Statements"
+        },
+        {
+          "event": "一位相识多年的朋友对她推荐的哲学书说'太深了,看不进去'",
+          "conditional_assumptions": "朋友要么是能心灵相通的知己,要么就只是泛泛之交,没必要深交",
+          "compensatory_strategies": "把大部分精力只放在唯一的知己身上,对其他朋友保持礼貌距离,同时又为'知己太少'焦虑",
+          "automatic_thoughts": "看来她也不是能懂我的人,我身边能真正聊到一起的就那一个。",
+          "cognitive_pattern": "All-or-Nothing Thinking"
+        }
+      ],
+      "core_demands": "希望咨询师帮她缓解聚会冷场带来的焦虑;看清'每个话题都要聊得愉快''朋友都应成为知己'这类过高要求;学会接纳自己和朋友的不完美,在不勉强自己的前提下找到更自然的相处方式。",
+      "first_talk": "我跟你说,我在朋友圈子里基本就是个'尬聊终结者',一开口话题就死,这事儿我想好好解决一下。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Personalization",
+        "Should Statements",
+        "All-or-Nothing Thinking"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 39,
+        "source_title": "一个让人际沟通困扰的女人",
+        "source_category": [
+          "人际沟通"
+        ],
+        "source_techniques": [
+          "合理情绪疗法"
+        ],
+        "inferred_fields": [
+          "occupation",
+          "family_status",
+          "growth_experiences",
+          "language_features"
+        ],
+        "note": "原疗法为合理情绪疗法,原文对父母和成长史几乎无信息(来访者回避),成长经历主要依据现状合理推断。"
+      }
+    }
+  ]
+}

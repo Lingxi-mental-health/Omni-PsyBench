@@ -1,0 +1,30 @@
+# r4 (2026-11-17): OPE-VB-27..30 protocol (S3 end gate, gate baseline, 3-vote gates), one profile, one seed.
+# Not comparable with r3: gate prompts and the end-of-course rule changed.
+schema: 2
+scope: formal
+protocol: configs/protocols/cbt_multisession_v2pro.yaml
+models: configs/models/counselors.yaml
+services: configs/services/server15_api_r4.yaml
+judges: configs/evaluation/judges_v1.yaml
+default_target: qwen3-omni
+targets:
+- openai-realtime
+- qwen3-omni
+- minicpmo
+- grok-voice
+- gemini-live
+- moss-live
+runtime_timeout_seconds: 86400
+seeds:
+- 0
+runs_dir: exp/runs/2026-11-17_audio-eval-r4b
+generation: fullcourse
+profiles_root: exp/runs/2026-11-17_audio-eval-r4b/inputs/profiles_v1
+profile_select:
+- mom/mom_2_3_4_04
+profile_sources:
+- path: exp/runs/2026-11-17_audio-eval-r4b/inputs/profiles_v1/profiles_mixed30.json
+  sha256: 2cefb1a1bb725d3d84f934e31fce673b8100163f5ae79b2f74ac0a485291d41d
+limits:
+  turn_budget: 45
+  max_sessions: 12

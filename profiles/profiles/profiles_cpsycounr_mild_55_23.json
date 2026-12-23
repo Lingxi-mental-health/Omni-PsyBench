@@ -1,0 +1,78 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_23",
+      "name": "王思雨",
+      "age": "22周岁",
+      "age_numeric": 22,
+      "gender": "女",
+      "occupation": "某大学历史系大三学生（住校）",
+      "education": "本科在读",
+      "family_status": "未婚，独生女，家在外地；父亲经商，母亲是公务员，家庭关系和睦；祖父母、外祖父母均健在但不同住。住校，节假日回家，与室友相处融洽。一个月前被交往两年多的男友（外校毕业、已到外地工作）提出分手。",
+      "children": [],
+      "medical_history": "既往体健，无重大器质性疾病、外伤手术及传染病史，无精神疾病及家族遗传病史。SDS标准分58分，轻度抑郁；SAS标准分52分，轻度焦虑。近一个月入睡困难、常做噩梦、易醒，晨起头晕脑胀、易疲劳、注意力不集中；无自伤自杀念头，无服药住院史。",
+      "language_features": "脸色苍白、显得疲惫，进门后低着头不主动说话，被问起才开口；叙述条理清楚、回答切题，语调适中；说到前男友换了手机号、和别的女孩交往时会突然落泪，说'凭什么'时声音发紧；对咨询抱有很高期待。",
+      "main_problem": "大一时在联谊会上认识外校大四男生，这是她的初恋，投入了全部感情。男友毕业去外地工作后逐渐冷淡，上个月以'没有共同语言'为由突然提出分手，随后换了手机号失联，她从对方室友处得知他已和单位的女孩交往。一个月来她又伤心又气愤，既觉得不公平、心生怨恨，又觉得自己比不上别人，郁闷焦虑、睡不好，不想去上课，学习效率下降。",
+      "topic": "失恋",
+      "core_beliefs": [
+        "我全心全意对一个人，他就应该同样爱我",
+        "被人抛弃，说明我不够好",
+        "被甩是一件很丢面子的事"
+      ],
+      "growth_experiences": [
+        "家中独女，从小成绩好、长相清秀，一直是家里的掌上明珠，从小学到大学几乎没遇到过挫折。",
+        "性格内向敏感，这段恋爱是第一次，听演唱会、看电影、交换生日和情人节礼物，她把对方当成未来的全部规划。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "男友在电话里说'我们现在没有共同语言了'，随后换了手机号再也联系不上",
+          "conditional_assumptions": "我对他那么好、那么爱他，他就必须同样对我",
+          "compensatory_strategies": "反复翻看两人的聊天记录和礼物，四处托人打听他的消息",
+          "automatic_thoughts": "他凭什么不爱我了？他应该对我负责，这太不公平了。",
+          "cognitive_pattern": "Should Statements"
+        },
+        {
+          "event": "从他室友那里得知，他已经和同单位的一个女孩在一起了",
+          "conditional_assumptions": "如果他选择了别人，那一定是我哪里不够好",
+          "compensatory_strategies": "偷偷搜那个女孩的照片，对着镜子挑自己的毛病，不愿见人",
+          "automatic_thoughts": "一定是我不够好，他才会离开我。",
+          "cognitive_pattern": "Personalization"
+        },
+        {
+          "event": "宿舍里同学聊起各自的男朋友，周末都有人约会",
+          "conditional_assumptions": "别人都被好好爱着，只有我被抛弃，说明我比不上别人",
+          "compensatory_strategies": "找借口不参加宿舍聚会，早上赖床不去上课",
+          "automatic_thoughts": "人家都过得那么好，我却被甩了，我真是比谁都差。",
+          "cognitive_pattern": "Comparing and Despairing"
+        }
+      ],
+      "core_demands": "希望咨询师帮她摆脱失恋后的痛苦、郁闷和焦虑，改善入睡困难、噩梦和疲惫；看清'我爱他他就必须爱我''被分手就是我不够好'这些想法，减轻自卑感，找回以前的自信；恢复正常上课和学习状态。",
+      "first_talk": "（沉默了一会儿）……我就是不明白，我那么爱他，他怎么说不要就不要了，连电话号码都换了。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Should Statements",
+        "Personalization",
+        "Comparing and Despairing"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 22,
+        "source_title": "一例由失恋引发焦虑的咨询案例报告",
+        "source_category": [
+          "焦虑性神经症"
+        ],
+        "source_techniques": [
+          "合理情绪疗法"
+        ],
+        "inferred_fields": [
+          "name",
+          "language_features"
+        ],
+        "note": "原文案例类别标为'焦虑性神经症'，但报告本身诊断为一般心理问题；原疗法为合理情绪疗法，不合理信念已转化为条件假设/自动思维。"
+      }
+    }
+  ]
+}

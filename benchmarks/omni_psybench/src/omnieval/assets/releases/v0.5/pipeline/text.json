@@ -1,0 +1,7 @@
+{
+  "id": "v0.5/pipeline/text",
+  "status": "candidate",
+  "standard": "omnipsyeval/0.5.0",
+  "harness": "pipeline",
+  "modality": "text"
+}

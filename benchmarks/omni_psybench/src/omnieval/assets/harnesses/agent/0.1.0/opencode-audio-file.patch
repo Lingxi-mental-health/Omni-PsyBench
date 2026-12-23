@@ -1,0 +1,53 @@
+diff --git a/packages/opencode/src/cli/cmd/run.ts b/packages/opencode/src/cli/cmd/run.ts
+index 3927f615a..89ac3b7e3 100644
+--- a/packages/opencode/src/cli/cmd/run.ts
++++ b/packages/opencode/src/cli/cmd/run.ts
+@@ -372,12 +372,21 @@ export const RunCommand = effectCmd({
+             process.exit(1)
+           }
+ 
++          const detected = FSUtil.mimeType(resolvedPath)
++          // [omnipsycheval patch] Local (non-attach) runs normally pass a file:// ref forced to
++          // text/plain, which strips binary modalities (audio/image/video) so multimodal models
++          // never actually receive them. Inline those as a data URL (like the --attach path) so
++          // e.g. `oc run --file record.mp3` truly sends audio. Text files keep the cheap file:// ref.
++          const localBinary = !args.attach && !isDirectory && /^(audio|image|video)\//.test(detected ?? "")
+           const content = await (async () => {
+-            if (!args.attach) return
++            if (!args.attach && !localBinary) return
++            if (isDirectory) return
+             const handle = await open(resolvedPath, "r")
+             try {
+               const opened = await handle.stat()
+-              if (!opened.isFile() || Number(opened.size) > ATTACH_FILE_MAX_BYTES) {
++              // 10 MiB cap only for remote attach (crosses the wire); local inlining is unbounded.
++              const cap = args.attach ? ATTACH_FILE_MAX_BYTES : Number.MAX_SAFE_INTEGER
++              if (!opened.isFile() || Number(opened.size) > cap) {
+                 UI.error(`Cannot attach local file larger than 10 MiB or a special file: ${filePath}`)
+                 process.exit(1)
+               }
+@@ -394,15 +403,16 @@ export const RunCommand = effectCmd({
+               await handle.close()
+             }
+           })()
+-          const detected = FSUtil.mimeType(resolvedPath)
+           const text = content?.toString("utf8")
+-          const mime = !args.attach
+-            ? isDirectory
+-              ? "application/x-directory"
+-              : "text/plain"
+-            : content && text !== undefined && Buffer.from(text, "utf8").equals(content)
+-              ? "text/plain"
+-              : detected
++          const mime = isDirectory
++            ? "application/x-directory"
++            : localBinary
++              ? detected
++              : !args.attach
++                ? "text/plain"
++                : content && text !== undefined && Buffer.from(text, "utf8").equals(content)
++                  ? "text/plain"
++                  : detected
+ 
+           files.push({
+             type: "file",

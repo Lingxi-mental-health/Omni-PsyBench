@@ -1,0 +1,81 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_16",
+      "name": "李鑫",
+      "age": "19周岁",
+      "age_numeric": 19,
+      "gender": "女",
+      "occupation": "大一学生",
+      "education": "大学本科在读",
+      "family_status": "单亲家庭的独生女。小学四年级时母亲在一次交通事故中身亡，此后由父亲独自抚养；父母原都是某厂职工，家里经济不算富裕，过去是小康之家。父亲在生活上照顾得无微不至，却把全部希望寄托在她的学习上，唯一的要求就是'好好学习'，对她的心事很少过问。",
+      "children": [],
+      "medical_history": "原文未提及躯体疾病及家族史，按无重大躯体疾病处理。自小学四年级丧母后长期郁郁寡欢，目前独来独往、上课常走神发呆、回避他人目光。原咨询师称'轻度自卑封闭症'（非标准诊断）。未做量表评估。未提及自伤自杀念头，无精神病性症状。",
+      "language_features": "声音很轻，回答简短，多是'嗯''还好''没什么'；很少看对方的眼睛，目光常落在桌面或窗外；被人夸漂亮时会不自在地低头、拽袖子；提到妈妈会突然沉默很久；遵守纪律、很有礼貌，但神情楚楚可怜，和她高挑秀丽的外表很不相称。",
+      "main_problem": "上了大学，她依旧上学放学独来独往，在教室里一个人坐着发呆，很少和同学交谈，遇到老师同学不打招呼、回避目光，上课常开小差、心不在焉。自从小学四年级母亲车祸去世，她就变得郁郁寡欢、不合群，成绩曾因自卑孤独一落千丈；家里只关心她的学习，她找不到可以倾诉的人，渐渐把自己封闭起来，做事缺乏自信。",
+      "topic": "自卑与社交退缩",
+      "core_beliefs": [
+        "我是没人真正关心的人",
+        "我比不上别人，说出来的话也没人想听",
+        "把自己封闭起来，就不会再受伤"
+      ],
+      "growth_experiences": [
+        "小时候父母都是厂里职工，家里虽不富裕却其乐融融，她聪明伶俐、活泼可爱，被父母视为掌上明珠。",
+        "小学四年级时母亲在交通事故中身亡，她深受打击，变得郁郁寡欢、不愿与人交往，成绩因自卑孤独一落千丈。",
+        "此后家里生活上照顾周到，却只要求她'一切为了学习'，心理上的关心很少；青春期渴望被理解却找不到倾诉对象，慢慢习惯了把自己关起来。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "下课后同学们三三两两结伴去食堂，没有人叫她",
+          "conditional_assumptions": "如果别人不主动来找我，就说明我不受欢迎、没人在乎",
+          "compensatory_strategies": "独来独往，故意最后一个离开教室，避免和别人同路",
+          "automatic_thoughts": "从来就没人真正在乎我，到哪儿都一样。",
+          "cognitive_pattern": "Overgeneralization"
+        },
+        {
+          "event": "在走廊上迎面碰到辅导员和几个同班同学",
+          "conditional_assumptions": "如果我跟他们打招呼，他们会觉得我奇怪、不想理我",
+          "compensatory_strategies": "低头装作没看见，避开对方的目光快步走过",
+          "automatic_thoughts": "他们肯定觉得我是个怪人。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "有同学夸她长得漂亮，邀请她一起参加社团的文艺表演",
+          "conditional_assumptions": "别人对我好只是客气，不代表我真的有什么价值",
+          "compensatory_strategies": "笑一笑就推掉，不敢参加任何集体活动",
+          "automatic_thoughts": "长得好看又怎么样，我其实什么都不行，人家也就随口一说。",
+          "cognitive_pattern": "Disqualifying the Positive"
+        }
+      ],
+      "core_demands": "希望咨询师帮她慢慢走出长期的孤独和自卑，敢于和同学交往、参加集体活动；处理母亲去世后一直压在心里的难过；找到与家人沟通、说出心事的方式；上课能更集中精力。",
+      "first_talk": "我也不知道该说什么……就是一直一个人，习惯了。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Overgeneralization",
+        "Mind Reading",
+        "Disqualifying the Positive"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 15,
+        "source_title": "少女在单亲家庭成长出现心理问题的咨询案例",
+        "source_category": [
+          "个人成长"
+        ],
+        "source_techniques": [
+          "N/A"
+        ],
+        "inferred_fields": [
+          "name",
+          "family_status",
+          "medical_history",
+          "language_features"
+        ],
+        "note": "原文自相矛盾：简述写母亲在其小学四年级时车祸身亡，正文却称'母亲'寄望学习、建议与母亲交流；画像保留母亲去世这一核心事件，正文中在世的家长处理为父亲；原文未用特定疗法，'轻度自卑封闭症'为非标准诊断。"
+      }
+    }
+  ]
+}

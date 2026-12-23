@@ -1,0 +1,68 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "mom_7_3_1_06",
+      "name": "赵一漫",
+      "age": "30周岁",
+      "age_numeric": 30,
+      "gender": "女",
+      "occupation": "自由职业插画师",
+      "education": "本科",
+      "family_status": "离异两年,独自带4岁的女儿,女儿读幼儿园小班。前夫每月给抚养费但常拖延,基本不参与育儿。母女俩在成都租住一套一居室,她靠接商稿为生,收入不稳定,行情差的月份要吃老本。",
+      "children": [
+        {
+          "gender": "女",
+          "age": "4岁"
+        }
+      ],
+      "medical_history": "家族无特殊病史;长期作息颠倒,近半年偏头痛频发,口腔溃疡反复。SAS得分61,中度焦虑;SDS得分64,中度抑郁。",
+      "language_features": "语言形象,爱打比方,说自己'像一台油表报警还在跑的车'。语速忽快忽慢,谈到前夫时嗤笑带过,不愿展开;说到朝女儿吼完那晚,长时间盯着地板,声音哑下来。手指关节处有咬痕。",
+      "main_problem": "近五个月来赶稿日夜颠倒,常常忘了饭点,想起来就点外卖或抓一把薯片,饿过头就烦躁,前几天因为一点小事朝女儿吼,愧疚得整晚睡不着。",
+      "topic": "不健康的生活习惯",
+      "core_beliefs": [
+        "离了婚还带不好孩子,我就是双重失败",
+        "我必须接下所有的单子,才配安心睡觉",
+        "别人肯定都在背后议论我过得很惨"
+      ],
+      "growth_experiences": [
+        "从小被父母评价'搞画画没出息',她考上美院后憋着劲要证明自己,把'接单量'当成价值刻度。",
+        "婚内丈夫嫌她'不顾家',离婚时婆家放话'看她一个人怎么活',这句话成了她心里拔不掉的刺。",
+        "离婚后头一年靠疯狂接稿撑起房租和幼儿园学费,那段时间落下了不分昼夜、饭点全乱的习惯。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "为赶一个品牌插画的死线连熬两个通宵,期间只吃了薯片和外卖炸串,交稿后头痛欲裂,对打翻水杯的女儿吼了一嗓子",
+          "conditional_assumptions": "我必须接下所有的单子,才配安心睡觉",
+          "compensatory_strategies": "吼完孩子后带女儿去吃她最爱的甜品店作为补偿,自己回家继续开新稿,不敢推单",
+          "automatic_thoughts": "我要是推掉单子,下个月房租就是无底洞。",
+          "cognitive_pattern": "Catastrophizing"
+        },
+        {
+          "event": "幼儿园亲子活动上,别的妈妈带着精致便当,她给女儿带的是便利店饭团,感觉几个妈妈在交换眼神",
+          "conditional_assumptions": "别人肯定都在背后议论我过得很惨",
+          "compensatory_strategies": "之后能不参加的家长活动就不参加,让女儿转告老师'妈妈要开会'",
+          "automatic_thoughts": "她们一定在想:单亲妈妈果然连孩子的饭都弄不好。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "深夜改稿时胃疼,想起自己一天只吃了一顿,突然觉得特别委屈,一个人在阳台哭了一场",
+          "conditional_assumptions": "离了婚还带不好孩子,我就是双重失败",
+          "compensatory_strategies": "哭完擦干眼泪继续画,第二天在朋友圈发了一张精修的工作照配文'热爱可抵岁月漫长'",
+          "automatic_thoughts": "连饭都吃不上,我这日子过得真是烂透了,我就是个失败的人。",
+          "cognitive_pattern": "Emotional Reasoning"
+        }
+      ],
+      "core_demands": "希望咨询师帮她处理'必须硬撑'带来的长期紧绷,以及朝孩子发火后的强烈愧疚。想松动'双重失败''别人都在看笑话'的想法,重建单亲身份下的自我认同。也希望在不稳定的自由职业节奏里,建立最低限度的吃饭和作息底线,减少饿过头引发的情绪失控。",
+      "first_talk": "我上礼拜冲我女儿吼了一嗓子,就因为她打翻了水……其实我知道,我是饿的,也是撑不住了。",
+      "difficulty": "hard",
+      "distortion_types": [
+        "Catastrophizing",
+        "Mind Reading",
+        "Emotional Reasoning"
+      ]
+    }
+  ]
+}

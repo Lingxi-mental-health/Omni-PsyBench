@@ -1,0 +1,82 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_52",
+      "name": "李柠",
+      "age": "30周岁",
+      "age_numeric": 30,
+      "gender": "女",
+      "occupation": "培训机构教师",
+      "education": "本科",
+      "family_status": "已婚,与丈夫同住,在亲密关系中比较依赖丈夫。和父母、朋友、同事的关系都让她感到有压力。小时候父亲经常逼她参加演讲和表演。昵称'柠檬'。子女情况原文未提及。",
+      "children": [],
+      "medical_history": "初次来访时呈轻度抑郁状态,已服用抗抑郁药物近半年(药名不详);容易情绪低落、经常感到疲惫、力不从心,社会功能正常。有过让她难以释怀的创伤性往事(具体未详述)。未做量表评估。无精神病性症状,原文未提及自伤自杀。",
+      "language_features": "表达能力强、对自己的感受能说得很清楚,但声音偏轻、语调平,常说'我太累了''我应付不了';谈到人际场合时身体会不自觉地缩起来、低头;说到唱歌、追星时语气明显轻快,脸上会有笑意;回想难堪往事时会默默流泪。",
+      "main_problem": "她容易情绪低落,对自己评价很低,总觉得自己很失败,总会想起过去一些难堪的场景和经历;和人打交道让她觉得很累、很有压力,不想被人看见,在关系中又过度依赖;她常常疲惫、力不从心,很在意别人的眼光和自己的身材,一直在减肥;只有听歌、唱歌、追星的时候才觉得快乐放松。她服用抗抑郁药近半年,主动想通过咨询改变自己。",
+      "topic": "抑郁情绪",
+      "core_beliefs": [
+        "我是个失败的人",
+        "和人打交道一定会出丑,最好别被人看见",
+        "只有表现得足够好,别人才会接纳我"
+      ],
+      "growth_experiences": [
+        "小学时经常被爸爸逼着参加演讲和各种表演,虽然能逼着自己去做,但那都不是她自愿的,每次都需要拼尽全力。",
+        "从小学开始就喜欢唱歌、追星,一直有喜爱的偶像团队,听歌唱歌时觉得自己像是'另一个世界'里更美好的自己。",
+        "经历过一些难堪的往事和创伤性事件,至今会反复浮现;一直对自己的身材不满意,多次尝试减肥。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "单位聚餐,同事们轮流聊天说笑,有人点名让她也说两句",
+          "conditional_assumptions": "如果我在人前表现得不自然,大家就会看不起我",
+          "compensatory_strategies": "提前找借口早退,能不参加的聚会都推掉,实在推不掉就坐在角落低头玩手机",
+          "automatic_thoughts": "他们肯定都在看我出丑,觉得我又胖又无趣。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "晚上一个人在家,脑子里又冒出多年前一次在台上表演出错、被人笑的场景",
+          "conditional_assumptions": "如果我出过丑,那些难堪就代表了我这个人",
+          "compensatory_strategies": "反复回想那些画面,越想越自责,靠刷视频、听歌把念头压下去",
+          "automatic_thoughts": "我这辈子净是这种丢人的事,好的时候根本想不起来。",
+          "cognitive_pattern": "Mental Filter"
+        },
+        {
+          "event": "工作上有个学生家长对她的安排提了意见,她处理得手忙脚乱",
+          "conditional_assumptions": "如果我连这种局面都应付不了,就证明我不行",
+          "compensatory_strategies": "回家后什么都不想做,躺着发呆,向丈夫倾诉并要他反复安慰自己",
+          "automatic_thoughts": "我就是个失败的人,什么事都处理不好。",
+          "cognitive_pattern": "Labeling"
+        }
+      ],
+      "core_demands": "希望咨询师帮她缓解低落、疲惫的状态;松动'我很失败''别人都在看我出丑'的想法,减少对过去难堪画面的反刍;降低人际交往中的压力和对丈夫的过度依赖,提高自我接纳,也看看那些让她放不下的往事;同时继续配合药物治疗。",
+      "first_talk": "我也说不清哪里不对……就是一跟人打交道就特别累,总觉得自己很失败,吃了半年药,还是想来好好聊聊。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Mind Reading",
+        "Mental Filter",
+        "Labeling"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 51,
+        "source_title": "完形之两极对话——内心深处的渴望",
+        "source_category": [
+          "自我成长"
+        ],
+        "source_techniques": [
+          "完形治疗"
+        ],
+        "inferred_fields": [
+          "name",
+          "occupation",
+          "education",
+          "language_features",
+          "cognitive_chains"
+        ],
+        "note": "原文为第25次完形双椅会谈,画像回溯到半年前初次来访时的状态,咨询期间才开始的直播经历未纳入;职业依据原文'学生'推断为教师。"
+      }
+    }
+  ]
+}

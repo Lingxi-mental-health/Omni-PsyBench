@@ -1,0 +1,81 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_50",
+      "name": "陈宇航",
+      "age": "8周岁",
+      "age_numeric": 8,
+      "gender": "男",
+      "occupation": "小学生",
+      "education": "小学二年级在读",
+      "family_status": "家中长子,有一个两岁的弟弟。爸爸上班,平时主要由妈妈在家照看兄弟俩。爸爸对他特别严厉,会吵、骂,偶尔也会打他;有了弟弟之后,父母的关注更多放在弟弟身上。此次由爸爸陪同来访,爸爸非常焦虑。",
+      "children": [],
+      "medical_history": "身体状况良好,家族史未提及。未做量表评估,未做神经科检查。存在眨眼睛的情况,紧张、害怕时眨得更厉害。近一个月每到周一就害怕进校园;家中存在吵骂和偶尔打孩子的教养方式。无自伤行为。",
+      "language_features": "说话声音小,句子短,常用'嗯''不知道'回答;紧张时眼睛用力地眨个不停,但脸上会挂着一点微笑,不算拘谨;家里门一响就会转头张望,怕是爸爸回来了;聊到动画片《熊出没》里的熊大时眼睛发亮,话会多起来。",
+      "main_problem": "近一个月来,每个星期一去学校时他都害怕进校门,躲在学校旁边没人的角落里哭;勉强被送进去之后,这一周也能坚持下来。每到星期一早上,他和家长都非常焦虑。他平时很怕爸爸,总担心自己哪里没做好惹爸爸生气。",
+      "topic": "学校恐惧",
+      "core_beliefs": [
+        "我做不好事情,爸爸就会生气、打我",
+        "有了弟弟以后,爸爸妈妈就不那么喜欢我了",
+        "我不够勇敢"
+      ],
+      "growth_experiences": [
+        "爸爸对他一直很严厉,会吵他、骂他,偶尔还会打他,他特别怕爸爸,常常不知道自己什么时候又让爸爸生气了。",
+        "两年前弟弟出生后,爸爸妈妈的注意力大多放在弟弟身上,他一直不太适应,心里觉得空落落的。",
+        "喜欢看《熊出没》,最喜欢勇敢、胆大的熊大。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "星期一早上走到校门口,看到同学们进去了,他停下脚步",
+          "conditional_assumptions": "如果我在学校里哪里没做好,老师就会告诉爸爸,爸爸就会骂我",
+          "compensatory_strategies": "躲到学校旁边没人的角落里哭,拉着家长不肯放手",
+          "automatic_thoughts": "进去肯定会出事,我又要挨骂了。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "晚上在家写作业时听到门响,是爸爸下班回来了",
+          "conditional_assumptions": "爸爸脸色不好,就是在生我的气",
+          "compensatory_strategies": "赶紧坐直装作认真写作业,不敢抬头,眼睛眨个不停",
+          "automatic_thoughts": "爸爸一进门就不高兴,他肯定又嫌我哪里没做好。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "周末妈妈抱着弟弟哄,没空陪他玩,让他自己去看书",
+          "conditional_assumptions": "爸爸妈妈不陪我,是因为我不乖、不讨人喜欢",
+          "compensatory_strategies": "在一旁偷偷看妈妈和弟弟,不敢说想要陪伴,有时故意磨蹭引起注意",
+          "automatic_thoughts": "都是因为我不好,他们才只喜欢弟弟。",
+          "cognitive_pattern": "Personalization"
+        }
+      ],
+      "core_demands": "希望咨询师帮他不再害怕星期一进学校,能自己开开心心去上学;让他在害怕时有办法给自己打气;同时(经由父母)让爸爸少些吵骂、多些关注,让他感到自己在家里依然被爱。",
+      "first_talk": "嗯……我就是星期一不想进学校,我也不知道为啥。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Fortune Telling",
+        "Mind Reading",
+        "Personalization"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 49,
+        "source_title": "帮助孩子走出对学校的恐惧",
+        "source_category": [
+          "亲子关系"
+        ],
+        "source_techniques": [
+          "精神分析"
+        ],
+        "inferred_fields": [
+          "name",
+          "education",
+          "medical_history",
+          "growth_experiences"
+        ],
+        "note": "儿童来访者,由父亲陪同,原疗法为精神分析取向;原文有父亲吵骂、偶尔打孩子的情况,画像如实保留,需关注家庭教养方式;眨眼症状建议必要时就医排除抽动障碍。"
+      }
+    }
+  ]
+}

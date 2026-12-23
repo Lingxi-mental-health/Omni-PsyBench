@@ -1,0 +1,83 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_11",
+      "name": "沈佳",
+      "age": "27周岁",
+      "age_numeric": 27,
+      "gender": "女",
+      "occupation": "待业（离职在家一段时间，正在找工作，同时通过网课备考）",
+      "education": "本科",
+      "family_status": "未婚。离职这段时间基本一个人待在家里，很少出门和人打交道，自觉'跟社会有点小脱节'；因为现实的经济需要，必须尽快找到一份工作，同时不想放弃正在备考的考试。",
+      "children": [],
+      "medical_history": "家族史及躯体情况原文未提及。近几天因找工作急躁、心烦，看网课静不下心，并为此感到害怕。未做量表评估。原文未提及自伤自杀或其他精神症状。",
+      "language_features": "写信求助式的表达，句子长，问题一个接一个连着抛出来；夹杂网络用语和语气词，如'/泪奔''呐''啦'；习惯先给自己打气'我也不笨啊'，紧接着又说'弄得我很害怕'；对老师很客气，结尾总要'请教一下老师的意见'。",
+      "main_problem": "之前有段时间没上班，在家听网课学得很懂、很通透，学习顺畅，很有上进心和自信；最近因为现实需要开始找工作，找得不顺，很急也很烦。这几天突然发现抽空看网课怎么也静不下心，她很害怕自己是不是变笨了，又担心找到工作后边上班边学也会是这种效率，连每天两门、各20分钟的网课计划都难以完成。",
+      "topic": "求职与备考焦虑",
+      "core_beliefs": [
+        "我必须一直保持专注高效，状态一掉就说明我能力出了问题",
+        "离开职场太久，我已经跟社会脱节，追不上别人了",
+        "事情要提前想清楚、确保不出岔子，我才能安心"
+      ],
+      "growth_experiences": [
+        "之前有一段时间没上班，一个人在家听网课，学得顺畅、很有冲劲和自信，她因此把'能静下心学'当成自己状态好的标志。",
+        "一直对自己有要求，希望靠考试提升自己、过上更好的生活，这个考试是她生涯规划里很重要的一环。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "找工作间隙打开网课视频，听了几分钟发现走神，怎么也静不下来",
+          "conditional_assumptions": "如果我听不进去课，就说明我脑子出了问题、变笨了",
+          "compensatory_strategies": "逼自己反复倒回去重听，越听越乱，干脆关掉去刷招聘网站",
+          "automatic_thoughts": "心这么乱、这么慌，肯定是我哪里不对劲了。",
+          "cognitive_pattern": "Emotional Reasoning"
+        },
+        {
+          "event": "想到以后找到工作要边上班边学习",
+          "conditional_assumptions": "现在不上班都静不下心，上班后更累，肯定更学不进去",
+          "compensatory_strategies": "上网到处搜'怎么静下心学习'，写信向老师一连问好几个'会不会'",
+          "automatic_thoughts": "上班以后我肯定也是这种效率，这考试就悬了。",
+          "cognitive_pattern": "Fortune Telling"
+        },
+        {
+          "event": "这几天投了不少简历，找工作并没有预想的顺利",
+          "conditional_assumptions": "一直待在家没上班，就说明我已经被社会落下了",
+          "compensatory_strategies": "急着四处投简历，心里越来越烦躁",
+          "automatic_thoughts": "我跟社会都脱节了，现在干什么都不顺。",
+          "cognitive_pattern": "Overgeneralization"
+        }
+      ],
+      "core_demands": "希望咨询师帮她缓解找工作带来的急躁和焦虑；弄明白现在静不下心是不是能力出了问题；学几个能让自己静下心来的调节方法；理清找工作和备考的关系，安排好上班后的学习节奏。",
+      "first_talk": "老师，我就是想问一下学习上静心的问题……之前听网课都好好的，这几天突然就静不下来了，弄得我好害怕。",
+      "difficulty": "easy",
+      "distortion_types": [
+        "Emotional Reasoning",
+        "Fortune Telling",
+        "Overgeneralization"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 10,
+        "source_title": "工作OR学习，焦虑让我一个都无法继续",
+        "source_category": [
+          "个人成长"
+        ],
+        "source_techniques": [
+          "N/A"
+        ],
+        "inferred_fields": [
+          "name",
+          "age",
+          "age_numeric",
+          "gender",
+          "education",
+          "family_status",
+          "core_beliefs"
+        ],
+        "note": "原文为书信咨询，信息很少，性别、年龄、学历及所备考试类型均未给出，按文意补全；原文未用特定疗法，咨询师仅给出放松调节建议。"
+      }
+    }
+  ]
+}

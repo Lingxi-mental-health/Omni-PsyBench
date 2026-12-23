@@ -1,0 +1,83 @@
+{
+  "problem_id": "zl30",
+  "problem_name": "mixed_mom10_cpsycounr20_20261105",
+  "source_file": "mixed_mom10_cpsycounr20_20261105.json",
+  "personas": [
+    {
+      "profile_id": "cpsycounr_mild_55_13",
+      "name": "许晓",
+      "age": "31周岁",
+      "age_numeric": 31,
+      "gender": "女",
+      "occupation": "某公司职员",
+      "education": "本科",
+      "family_status": "一年前因性格不合与结婚两年的前夫离婚，无子女；离婚后与一位追求猛烈的男友交往约半年，半个月前发现对方同时与多名女性交往，并被骗了感情和钱，提出分手后对方失联。目前单身，与父母来往，觉得对不起父母。周围朋友大多成双成对、相继有了孩子。",
+      "children": [],
+      "medical_history": "家族史原文未提及。婚姻期间曾整夜失眠、噩梦惊醒、大汗、心慌手抖、胸闷、憋气、头晕，就医未查出器质性问题。近半个月情绪低落、失眠，想到未来就心慌、出汗、憋气。SDS测评提示轻度抑郁（原文未给出具体分数）。有'不如死了算了'的消极念头，原文未提及具体自杀计划或行为。无精神病性症状。",
+      "language_features": "说话时眼圈常红，说着说着就想哭；爱用'失败透了''这辈子完蛋了''从来就是'这类绝对化字眼；提到朋友成双成对、相继生孩子时会低头搓手；手机一响会下意识一缩；讲前夫时语带嫌弃'他就只知道柴米油盐'，讲前男友时又咬牙切齿。",
+      "main_problem": "近半个月情绪低落，看到别人成双成对或结婚就心烦意乱、失眠，想到未来就心慌、出汗、憋气，上班分神。一年前她嫌前夫不懂情调、不浪漫，坚决离了婚；之后与追求猛烈的男友交往半年，渐渐动了真心，却又患得患失、怀疑对方出轨，查证发现对方有很多女友，她提分手本想吓唬对方，结果对方就此失联，感情和钱都被骗。她觉得自己失败透了、以后肯定嫁不出去，不愿出门、不参加聚会、连电话都不敢接，除了上班基本不出门，担心路上碰见熟人。",
+      "topic": "婚恋挫折与抑郁情绪",
+      "core_beliefs": [
+        "感情和婚姻失败，就等于我这个人、这一辈子都失败了",
+        "我从来就是个失败的人，不值得被好好爱",
+        "年纪大了、离过婚，就没有人会真心要我了"
+      ],
+      "growth_experiences": [
+        "几年前曾被'渣男'骗过感情，那次经历让她一直觉得自己在感情上很失败。",
+        "向往浪漫、有情调的生活，希望伴侣能陪她看话剧、听音乐会；婚后觉得前夫只懂柴米油盐、没人懂自己，婚姻期间失眠、上班出错被领导训斥，都归咎于丈夫，最终坚决离婚。",
+        "离婚后在男友的猛烈追求下半推半就开始交往，渐渐投入后变得患得患失，开始怀疑对方、四处查找证据。"
+      ],
+      "cognitive_chains": [
+        {
+          "event": "提出分手后前男友彻底失联，她意识到自己的感情和钱都被骗了",
+          "conditional_assumptions": "如果连这段感情都失败了，我的人生就没有任何指望了",
+          "compensatory_strategies": "把自己关在家里，除了上班哪儿都不去",
+          "automatic_thoughts": "我这辈子完蛋了，不如死了算了。",
+          "cognitive_pattern": "Catastrophizing"
+        },
+        {
+          "event": "朋友打电话约她参加聚会，她盯着来电显示不敢接",
+          "conditional_assumptions": "如果让别人知道我离了婚又被骗，他们一定会瞧不起我",
+          "compensatory_strategies": "不接电话、推掉聚会，走在路上总怕碰见熟人",
+          "automatic_thoughts": "他们肯定在背后笑话我，觉得我很可悲。",
+          "cognitive_pattern": "Mind Reading"
+        },
+        {
+          "event": "看到同龄朋友相继结婚生子，又想起几年前也被人骗过",
+          "conditional_assumptions": "既然我已经被骗过两次，以后遇到的男人也只会骗我",
+          "compensatory_strategies": "告诉自己再也不谈恋爱，拒绝任何人介绍对象",
+          "automatic_thoughts": "现在的男人骗子居多，我从来就很失败，以后肯定嫁不出去了。",
+          "cognitive_pattern": "Overgeneralization"
+        }
+      ],
+      "core_demands": "希望咨询师帮她从低落、失眠和心慌中缓过来，重新能正常上班、出门、接朋友电话；不再把一次婚姻和一段感情的失败等同于整个人生的失败；理清自己在婚恋中的期待，想清楚以后该怎样选择伴侣。",
+      "first_talk": "我觉得自己真的失败透了……离了婚，又被人骗了感情骗了钱，我这个样子以后还能怎么办啊。",
+      "difficulty": "medium",
+      "distortion_types": [
+        "Catastrophizing",
+        "Mind Reading",
+        "Overgeneralization"
+      ],
+      "source": {
+        "source_file": "profiles_huhe/profiles_CpsycounR/CPsyCounR_mild_55.json",
+        "source_index": 12,
+        "source_title": "婚姻失败真的等于人生失败吗，事情没你想的那么糟糕",
+        "source_category": [
+          "恋爱婚姻"
+        ],
+        "source_techniques": [
+          "1.合理情绪疗法 2.放松训练3.焦点解决短程疗法"
+        ],
+        "inferred_fields": [
+          "name",
+          "age",
+          "age_numeric",
+          "occupation",
+          "education",
+          "children"
+        ],
+        "note": "原文有'不如死了算了'的消极念头，按规则定为hard；年龄、具体职业未给出，按婚龄两年、离婚一年等信息合理推定；原疗法为合理情绪疗法+放松训练+焦点解决短程疗法。 合并时统一难度规则：仅有被动消极念头、无计划无行为定为medium（原为hard）。"
+      }
+    }
+  ]
+}
