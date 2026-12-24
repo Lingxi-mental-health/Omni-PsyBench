@@ -13,10 +13,11 @@ entered SFT.
 | CPsyCounR mild cognitive-behavioral cases | 20 | Drawn from the 55 mild cases, excluding the 20 reserved elsewhere |
 | **Total** | **30** | 10 easy / 15 medium / 5 hard |
 
-The 20 CPsyCounR-derived clients are included with the evaluation protocol only;
-check that source's own license before redistributing them. One of the 30 is a
-near-duplicate of an SFT training case (same source report, client's name and
-location changed); the paper reports the sensitivity analysis that excludes it.
+The 20 CPsyCounR-derived profiles are provided for evaluation. The
+[upstream project](https://github.com/CAS-SIAT-XinHai/CPsyCoun) requires
+a privacy agreement for access to the source reports. The code license does
+not grant rights over third-party materials. Confirm permission with the
+rights holders before any redistribution of derived profiles or dialogues.
 
 ## Files
 
@@ -55,6 +56,9 @@ python -m omnieval.dynamic --config configs/dynamic/dynamic_omni_psybench30.yaml
 
 ## Privacy
 
-The profiles are synthetic seeds, not real patient records. No real name,
-contact detail, or identifier from any clinical dataset appears in them. Do not
-add real cases to this directory.
+Treat all simulated profiles, transcripts and traces as sensitive because some
+profiles draw on clinical materials. Limit access to authorized researchers,
+use protected storage, and keep raw content out of public logs. Check retention
+and data-use terms before sending content to a model service. Do not attempt
+re-identification or add real patient records. Share aggregate results and
+remove working copies when the evaluation is complete.

@@ -24,6 +24,8 @@
 
 Omni-PsyBench evaluates counseling across sessions using 30 simulated client profiles. The repository also includes the independent PsychEval scorer.
 
+> Original code is available for non-commercial use under [CC BY-NC 4.0](LICENSE). Treat simulated profiles and conversations as sensitive. Check [source permissions and handling rules](profiles/README.md) before use or redistribution.
+
 ## Installation and offline test
 
 Use Python 3.11 or later from the repository root. The offline test uses a synthetic fixture and requires no keys.
