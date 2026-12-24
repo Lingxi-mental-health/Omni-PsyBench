@@ -24,7 +24,7 @@
 
 Omni-PsyBench 用 30 个模拟来访者画像评测多次会谈中的咨询表现。仓库另含独立的 PsychEval 评分工具。
 
-> 本仓库自有代码采用 [CC BY-NC 4.0](LICENSE)，仅限非商业用途。请将模拟画像和对话按敏感数据管理。第三方材料的再分发需另行核实授权，详见[来源及使用要求](profiles/README.md)。
+> Omni-PsyBench 自有代码和数据采用 [CC BY-NC 4.0](LICENSE) 许可。**CPsyCounR 材料及其衍生画像、对话不在此许可范围内。** 使用前须向 [CPsyCounR 课题组申请许可](https://huggingface.co/datasets/CAS-SIAT-XinHai/CPsyCounR)，获批后方可在授权范围内使用。运行完整的 30 人评测也需先获批。详见[画像标识及敏感数据管理要求](profiles/README.md)。
 
 ## 安装与离线验证
 

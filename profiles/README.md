@@ -13,11 +13,18 @@ entered SFT.
 | CPsyCounR mild cognitive-behavioral cases | 20 | Drawn from the 55 mild cases, excluding the 20 reserved elsewhere |
 | **Total** | **30** | 10 easy / 15 medium / 5 hard |
 
-The 20 CPsyCounR-derived profiles are provided for evaluation. The
-[upstream project](https://github.com/CAS-SIAT-XinHai/CPsyCoun) requires
-a privacy agreement for access to the source reports. The code license does
-not grant rights over third-party materials. Confirm permission with the
-rights holders before any redistribution of derived profiles or dialogues.
+## License and required permission
+
+Omni-PsyBench original material is licensed under [CC BY-NC 4.0](../LICENSE).
+**The 20 profiles with IDs starting with `cpsycounr_` and their derived
+dialogues are excluded.** Before using these materials, [apply to the
+CPsyCounR team](https://huggingface.co/datasets/CAS-SIAT-XinHai/CPsyCounR)
+and obtain approval covering your intended use. Follow the upstream terms.
+Access to this repository grants no permission to redistribute these materials.
+
+Without approval, skip the full 30-profile evaluation. Select only the
+`mom_` profiles, as in the single-profile example below. Treat all profiles
+as sensitive, regardless of their source.
 
 ## Files
 

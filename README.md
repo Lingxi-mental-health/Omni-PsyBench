@@ -24,7 +24,7 @@
 
 Omni-PsyBench evaluates counseling across sessions using 30 simulated client profiles. The repository also includes the independent PsychEval scorer.
 
-> Original code is available for non-commercial use under [CC BY-NC 4.0](LICENSE). Treat simulated profiles and conversations as sensitive. Check [source permissions and handling rules](profiles/README.md) before use or redistribution.
+> Omni-PsyBench original code and data are licensed under [CC BY-NC 4.0](LICENSE). **CPsyCounR material and derived profiles and dialogues are excluded.** Before using them, [apply to the CPsyCounR team](https://huggingface.co/datasets/CAS-SIAT-XinHai/CPsyCounR) and obtain approval for your intended use. This includes running the full 30-profile evaluation. See [profile identifiers and sensitive data handling](profiles/README.md).
 
 ## Installation and offline test
 
