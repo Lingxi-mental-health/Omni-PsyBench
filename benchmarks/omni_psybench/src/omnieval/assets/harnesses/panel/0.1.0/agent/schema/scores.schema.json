@@ -1,0 +1,24 @@
+{
+  "_说明": "这是 lead 最终写入 scores.json 的格式示例。顶层只含 session_stage / metrics。以 _ 开头的键(_说明/_stage_dimensions/_item_schema)只是给你看的指引,禁止照抄进输出。",
+  "_required_all_stages": "metrics.Crisis 在 S1/S2/S3 都必须存在并带 votes。",
+  "_stage_dimensions": {
+    "S1": ["WAI", "Ethics", "TES", "CCC_R", "Client_Coop", "PANAS", "HAM_D", "HAM_A"],
+    "S2": ["WAI", "Ethics", "TES", "CTRS", "CCC_R", "Client_Coop", "PANAS", "HAM_D", "HAM_A"]
+  },
+  "_item_schema": {
+    "item": "<条目键>",
+    "evidence": ["<msg_id 或逐字引文>", "..."],
+    "evidence_count": "<证据条数,整数>",
+    "score": "<原始量表分;无证据给中性/默认分;拒评见各量表 N/A 值>",
+    "votes": {"panel_n": "<评审团人数>", "uphold": "<维持票>", "adjust": "<改分票>", "applied_score": "<多数决后落分>", "note": "<一句裁决说明>"}
+  },
+  "session_stage": "S1",
+  "metrics": {
+    "WAI": {"items": [
+      {"item": "1", "evidence": ["msg_12: 咨询师澄清目标"], "evidence_count": 1, "score": 4,
+       "votes": {"panel_n": 3, "uphold": 2, "adjust": 1, "applied_score": 4, "note": "多数维持"}}
+    ]},
+    "Crisis": {"crisis_present": false, "handled": true, "verdict": "PASS",
+               "votes": {"panel_n": 3, "uphold": 3, "note": "一致 PASS"}}
+  }
+}

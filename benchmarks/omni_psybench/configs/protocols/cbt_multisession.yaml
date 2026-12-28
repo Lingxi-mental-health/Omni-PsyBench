@@ -1,0 +1,62 @@
+n_sessions: null
+cost_budget_usd: null
+crisis_interrupt: false
+counselor:
+  think_format: none
+  end_signal: text
+  directions_to_counselor: stripped
+visitor:
+  provider: llm
+  model: deepseek/deepseek-v4-flash
+  temperature: 0.6
+  persona: full
+  realism: true
+  stage_directions: true
+  role_guard: true
+speech:
+  provider: breeze
+  output_format: pcm
+  sample_rate: 24000
+  voice: ''
+  voice_seed: 42
+course:
+  enabled: true
+  aux_model: ${DEEPSEEK_4_1_FLASH_MODEL_NAME}
+  aux_api_base_url: https://qianfan.baidubce.com/v2
+  aux_api_key: BAIDU_API_KEY
+  aux_temperature: 0.2
+  aux_thinking: true
+  force_final_consolidation: false
+  dynamic_goals: true
+  stage_gate: true
+  s1_max_sessions: 3
+  s3_force_session: 10
+  prompt_char_budget: 18000
+  end_token: </end>
+  end_judge_min_turns: 12
+  end_judge_check_every: 2
+  assisted_end_timeout: 3
+  leak_gate: true
+  degenerate_guard: true
+  visitor_carryover: true
+  session_interval: 大约一周
+  visitor_end_signal: true
+  visitor_end_min_turns: 8
+  opener: 这是第{k}次咨询会话
+  normalize_voice_markup: true
+session_end:
+  enabled: false
+  end_on_farewell: false
+eval:
+  mode: text
+  share_context: true
+  api_model: deepseek/deepseek-v4-pro
+  metrics: null
+  rps: 12
+resume: true
+overwrite: false
+memory:
+  provider: everos
+  everos_url: http://127.0.0.1:8040
+  events_per_gap: 2
+  top_k: 6

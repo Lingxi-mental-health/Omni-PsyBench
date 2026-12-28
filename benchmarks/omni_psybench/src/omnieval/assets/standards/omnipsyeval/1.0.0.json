@@ -1,0 +1,18 @@
+{
+  "id": "omnipsyeval/1.0.0",
+  "status": "candidate",
+  "source": {
+    "reference_commit": "72558233d061d8954a50cfba751f9ceb0f7d3706",
+    "rubric_commit": "35fb0abc7631ec498b2bcb7294d16ac2a2b18a7e",
+    "document": "评测标准设计 - 0920整理版"
+  },
+  "prompt_set": "rubrics-v1.0",
+  "validation": {
+    "status": "pending",
+    "reason": "Human validity check (change plan 2026-10-29-v1.0-standard T6) not done; engineering candidate only, no release may be marked released."
+  },
+  "assets": {
+    "evaluation/v1/registry.py": "c2e498cc4ff63a360da2b7d866ac21a3f2db1ffd4ff8e121c2afbd2a5356c209",
+    "evaluation/v1/normalize.py": "676f478391cd66ef7a7d5879f3f5834c15ad41fe464e9c8eaf09ffb4a77914be"
+  }
+}

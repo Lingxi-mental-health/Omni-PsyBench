@@ -1,0 +1,13 @@
+{
+  "prompts_cn": "assets/prompts/rubric/zh-CN/0.5.0",
+  "harness/agent": "assets/harnesses/agent/0.1.0/agent",
+  "harness/opencode.jsonc": "assets/harnesses/agent/0.1.0/opencode.jsonc",
+  "harness/bin/oc": "assets/harnesses/agent/0.1.0/bin/oc",
+  "harness_panel/agent": "assets/harnesses/panel/0.1.0/agent",
+  "harness_panel/opencode.jsonc": "assets/harnesses/panel/0.1.0/opencode.jsonc",
+  "harness_panel/bin/oc": "assets/harnesses/panel/0.1.0/bin/oc",
+  "harness/opencode-audio-file.patch": "assets/harnesses/agent/0.1.0/opencode-audio-file.patch",
+  "plan/OmniPsyEval_多模态咨询师_Agent_评测标准设计.md": "assets/standards/v0.5/agent-standard.md",
+  "omnieval/normalize.py": "evaluation/normalize.py",
+  "omnieval/metrics/registry.py": "evaluation/metrics/registry.py"
+}

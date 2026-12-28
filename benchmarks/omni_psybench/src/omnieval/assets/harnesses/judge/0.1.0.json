@@ -1,0 +1,15 @@
+{
+  "id": "judge",
+  "version": "0.1.0",
+  "agent": "omnieval-judge",
+  "output": "scores",
+  "prompt_set": "judge-instructions-v1",
+  "source_directory": "harness",
+  "modalities": [
+    "text"
+  ],
+  "engine": {
+    "path": "harness/opencode",
+    "revision": "84427f95a410360af27c09a75c0b4fa8ac94e309"
+  }
+}

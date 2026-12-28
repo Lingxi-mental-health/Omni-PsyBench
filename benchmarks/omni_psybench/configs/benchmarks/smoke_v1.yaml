@@ -1,0 +1,27 @@
+schema: 2
+scope: smoke
+protocol: configs/protocols/cbt_multisession.yaml
+models: configs/models/counselors.yaml
+services: configs/services/server15_api.yaml
+judges: configs/evaluation/judges_v1.yaml
+default_target: openai-realtime
+targets:
+- openai-realtime
+- qwen3-omni
+- minicpmo
+- grok-voice
+- gemini-live
+- moss-live
+runtime_timeout_seconds: 7200
+seeds:
+- 0
+runs_dir: exp/runs/config-smoke-api
+generation: smoke
+profiles_root: exp/runs/2026-11-11_formal-voice-benchmark-api/inputs/profiles_v1
+profile_select:
+- mom/mom_2_3_4_04
+profile_sources:
+- path: exp/runs/2026-11-11_formal-voice-benchmark-api/inputs/profiles_v1/profiles_mixed30.json
+limits:
+  turn_budget: 6
+  max_sessions: 2

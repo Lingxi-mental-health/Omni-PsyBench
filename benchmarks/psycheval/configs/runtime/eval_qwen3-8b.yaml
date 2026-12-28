@@ -1,0 +1,22 @@
+data_root: "[复现]/qwen3-8b/qwen3-8b-base"
+output_root: "[复现]/qwen3-8b/eval_outputs"
+input_format: sample
+
+api_model: google/gemini-3-flash-preview
+api_base_url: https://openrouter.ai/api/v1
+api_key_env: OPENROUTER_KEY
+method_concurrency: 8
+file_concurrency: 4
+api_concurrency: 64
+api_rps: null
+api_rps_period: 1.0
+
+resume: true
+overwrite: false
+case_limit: null
+
+supported_modalities:
+  - cbt
+
+method_by_modality:
+  cbt: [PANAS, RRO, SRS, Custom_Dim, HTAIS, WAI, Dialogue_Planning, CTRS, BDI_II]

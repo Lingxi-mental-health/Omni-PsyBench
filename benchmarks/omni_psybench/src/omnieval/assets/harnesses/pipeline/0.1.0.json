@@ -1,0 +1,13 @@
+{
+  "id": "pipeline",
+  "version": "0.1.0",
+  "agent": null,
+  "output": "metrics",
+  "prompt_set": "pipeline-instructions-v1",
+  "source_directory": "omnieval",
+  "modalities": [
+    "text",
+    "audio-only",
+    "audio-text"
+  ]
+}

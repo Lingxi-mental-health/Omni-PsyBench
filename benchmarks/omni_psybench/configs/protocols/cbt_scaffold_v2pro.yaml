@@ -1,0 +1,58 @@
+# Stage-scaffold protocol of the text evaluation (configs/dynamic/dynamic_zl30b_scaffold.yaml),
+# with a voice counselor as the evaluated model. Client, supervisor, stage rules, session
+# ending, final-session closure and prior-session records are the text settings unchanged;
+# only ``speech`` and ``arc.transport`` are voice-specific.
+n_sessions: null
+cost_budget_usd: 8.0
+crisis_interrupt: false
+counselor:
+  # The text counselor's system prompt (providers/counselor_openai.py), so voice and text
+  # counselors start from the same instruction.
+  instructions: 你是一位专业、共情、遵循伦理的心理咨询师，正在进行多次会谈中的一次。请只用中文、以咨询师身份自然作答，每次只说一段话，不要扮演来访者，不要输出任何解释性元文本。
+  prior_sessions: true
+  prior_max_chars: 12000
+visitor:
+  provider: v2pro
+  model: qwen3.5-9b
+  temperature: 0.8
+  max_turns: 50   # above the 45-turn session cap, so the cap ends a long session, not the client
+session_end:
+  enabled: false
+  end_on_farewell: true
+  min_farewell_turns: 4
+  final_closure: true
+  final_min_turns: 8
+speech:
+  provider: breeze
+  output_format: pcm
+  sample_rate: 24000
+  voice: ''
+  voice_seed: 42
+eval:
+  mode: text
+  share_context: true
+  api_model: deepseek/deepseek-v4-pro
+  metrics: null
+  rps: 12
+resume: true
+overwrite: false
+arc:
+  stage_scaffold:
+    dynamic_goals: true
+    enabled: true
+    # The text evaluation reaches the same supervisor model as anthropic/claude-sonnet-5-5.
+    # This project's gateway key has no access to that route (403, 2026-11-12), so the supervisor
+    # is called through OpenRouter; that route adds no system prompt of its own (probed).
+    model: anthropic/claude-sonnet-5.5
+    api_base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    temperature: 0.0
+    s1_max: 3
+    s1_gate: true   # S1→S2 by the LLM conceptualization gate; unmet items become next-session focus
+    s3_max: 2
+    neg_drop: 0.30
+    insight_min: 45
+  transport:
+    opener: 这是第{k}次咨询会话
+    normalize_voice_markup: true
+    degenerate_guard: true
