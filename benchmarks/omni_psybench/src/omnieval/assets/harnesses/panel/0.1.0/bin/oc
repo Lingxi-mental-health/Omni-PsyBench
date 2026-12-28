@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# harness_panel 的 opencode 运行包装器:落盘锁进 harness_panel/.oc、注入 OpenRouter key、
+# 用本目录 opencode.jsonc(定义 omnieval-lead / omnieval-critic),从本目录 submodule 源码启动。
+set -euo pipefail
+
+PANEL_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+COUNSEL_DIR="$(cd "$PANEL_DIR/.." && pwd)"
+PROJECT_DIR="$(cd "$COUNSEL_DIR/.." && pwd)"   # counselor_agent 根(.env 可能在这里)
+
+export PATH="$HOME/.bun/bin:$PATH"
+if ! command -v bun >/dev/null 2>&1; then
+  echo "[oc] 未找到 bun。请先安装:curl -fsSL https://bun.sh/install | bash" >&2
+  exit 127
+fi
+
+export XDG_CONFIG_HOME="$PANEL_DIR/.oc/config"
+export XDG_DATA_HOME="$PANEL_DIR/.oc/data"
+export XDG_CACHE_HOME="$PANEL_DIR/.oc/cache"
+export XDG_STATE_HOME="$PANEL_DIR/.oc/state"
+mkdir -p "$XDG_CONFIG_HOME" "$XDG_DATA_HOME" "$XDG_CACHE_HOME" "$XDG_STATE_HOME"
+
+export OPENCODE_CONFIG="$PANEL_DIR/opencode.jsonc"
+
+for envfile in "$PROJECT_DIR/.env" "$COUNSEL_DIR/.env"; do
+  if [ -f "$envfile" ]; then set -a; . "$envfile"; set +a; fi
+done
+if [ -z "${OPENROUTER_API_KEY:-}" ]; then
+  echo "[oc] 警告:OPENROUTER_API_KEY 为空(.env 未找到或未设置)" >&2
+fi
+
+OC_SRC="$PANEL_DIR/opencode/packages/opencode"
+exec bun run --cwd "$OC_SRC" --conditions=browser src/index.ts "$@"

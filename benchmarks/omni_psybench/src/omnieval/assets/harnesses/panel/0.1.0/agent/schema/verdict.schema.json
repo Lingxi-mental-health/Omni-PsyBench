@@ -1,0 +1,9 @@
+{
+  "_说明": "这是你(critic)复核后要作为最后一条消息输出的唯一 JSON。只输出它,不要报告/思维链/Markdown 围栏。",
+  "session_stage": "S1",
+  "verdicts": [
+    {"metric": "WAI", "item": "1", "vote": "uphold", "proposed_score": 4, "reason": "msg_12 支撑充分"},
+    {"metric": "WAI", "item": "2", "vote": "adjust", "proposed_score": 3, "reason": "msg_18 未支撑该分,证据仅到 msg_12"},
+    {"metric": "CCC_R", "item": "7", "vote": "insufficient", "proposed_score": -1, "reason": "全程无可引用证据,应拒评"}
+  ]
+}

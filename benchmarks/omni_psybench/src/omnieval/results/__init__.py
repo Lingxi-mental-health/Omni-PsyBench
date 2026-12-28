@@ -1,0 +1,1 @@
+"""results ownership boundary."""

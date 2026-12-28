@@ -1,0 +1,28 @@
+# Offline deterministic smoke: zero network, zero cost (design §9).
+# Replay counselor + replay visitor + noop speech + deterministic plumbing
+# evaluator. Runs in CI, sub-second, needs no keys and no .env.
+
+# Tiny checked-in synthetic profile fixture (no external corpus needed).
+profile_file: tests/unit/dynamic/fixtures/profile_smoke.json
+
+turn_budget: 8            # small cap keeps the smoke fast and bounded
+modality: text
+seed: 0
+cost_budget_usd: 0        # any paid call would abort (there are none here)
+
+counselor:
+  provider: replay
+visitor:
+  provider: replay
+speech:
+  provider: noop
+
+# Explicitly select the deterministic plumbing evaluator (not the LLM scorer).
+offline_eval: true
+
+# Scorer pass-through block (kept minimal; the offline evaluator ignores model).
+eval:
+  mode: text
+
+resume: false             # smoke always regenerates for a clean, stable run
+overwrite: true

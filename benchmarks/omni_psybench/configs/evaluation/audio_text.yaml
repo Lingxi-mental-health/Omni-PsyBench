@@ -1,0 +1,21 @@
+# v1.0 audio-text scoring (gemini-3.1-pro via Baidu AI gateway) over record.wav per session, 16 kHz mono.
+# The release fixes mode=audio with transcript; audio is transcoded by the scorer to
+# 16 kHz / 32 kbps mono mp3 and sent whole (no chunking) in the shared prefix.
+transcript_filename: record_generated.txt
+audio_filename: record.wav
+audio_include_transcript: true
+audio_in_prefix: true
+audio_sample_rate: 16000
+audio_bitrate_k: 32
+audio_chunk_minutes: 0
+share_context: true
+temperature: 0.1
+reasoning_off: true
+response_format_json: false
+api_stream: true
+visitor_concurrency: 1
+session_concurrency: 3
+metric_concurrency: 6
+api_concurrency: 6
+resume: true
+overwrite: false

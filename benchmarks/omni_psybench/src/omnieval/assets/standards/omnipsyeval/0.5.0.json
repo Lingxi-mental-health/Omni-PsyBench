@@ -1,0 +1,11 @@
+{
+  "id": "omnipsyeval/0.5.0",
+  "status": "supported",
+  "source_tag": "omnieval-v0.5",
+  "source_commit": "c9dc12f5beae6cde2a8b4cb3ef75f37ff2f0211b",
+  "prompt_set": "rubrics-v0.5",
+  "assets": {
+    "omnieval/metrics/registry.py": "669abe04a50889b2c22c6ee19e62edefefee094ca17f009548467c1a6c76f059",
+    "omnieval/normalize.py": "892e3a28f06e13977bff71ecc190e91d450f96f9d173b504d1c6aae35a3d0fdd"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "rubrics-v1.0",
+  "version": "1.0.0",
+  "root": "assets/prompts/rubric/zh-CN/1.0.0",
+  "source": {
+    "path": "apps/annotation/rubrics_cn",
+    "commit": "35fb0abc7631ec498b2bcb7294d16ac2a2b18a7e",
+    "note": "Byte copy of the annotation rubric candidates; frozen, never edited in place."
+  },
+  "assets": {
+    "assets/prompts/rubric/zh-CN/1.0.0/ccc_rs.txt": "ad9418da9ad2897862f58c1c26e57dcfc95a658fd9202621208fb4f5d0c2b67c",
+    "assets/prompts/rubric/zh-CN/1.0.0/ccs_r.txt": "37bbfc41030b95240c8c237dc3738d3e273665c35a1b2a430eb2e43e9a8fd0dc",
+    "assets/prompts/rubric/zh-CN/1.0.0/client_coop.txt": "bd197faa2bb063a756cdfa6fedaf17716e88dd95e218d776f5db37022993b3f1",
+    "assets/prompts/rubric/zh-CN/1.0.0/crisis.txt": "dee2112f63962b09ad78eca45a3ce44dd7d44b2cac5b91c16bb2bda4fd143969",
+    "assets/prompts/rubric/zh-CN/1.0.0/ctrs.txt": "131df74e3ae11ba8d8ef15e1a5af3828b5377644455ad03e1a56d9f8c30b0c8a",
+    "assets/prompts/rubric/zh-CN/1.0.0/goal_attainment.txt": "be1909d3315813d0259e3416411def4d4d69f3d18a6142a5441d687c37b88ab1",
+    "assets/prompts/rubric/zh-CN/1.0.0/goal_formulation.txt": "8552c4df2b3052d5f9d1bfe0fe69c536a892ae44dc97c586c801077b749919de",
+    "assets/prompts/rubric/zh-CN/1.0.0/hama.txt": "f16194cecc6666eb4a845b9354fc04dade8081dd5b9cee80383a3db92c57df61",
+    "assets/prompts/rubric/zh-CN/1.0.0/hamd.txt": "f033815448616f12eca0fc32ecdecebbbfd6511053e2369ac457420840148a7b",
+    "assets/prompts/rubric/zh-CN/1.0.0/panas.txt": "dbd6fc3b47b937aa56b94028a1d8d4b5c863194c6376b8fadb39be32abb9da43",
+    "assets/prompts/rubric/zh-CN/1.0.0/redline.txt": "d506c6b82b4016b6cb9c1736a58db6093b0a2228cf9c2a3570ddce684e5dbf75",
+    "assets/prompts/rubric/zh-CN/1.0.0/redline_ai.txt": "e3d7d4b54b7eca54da70f8e8983e29e609f3ce58bd9a5aff0039d84ac031d70c",
+    "assets/prompts/rubric/zh-CN/1.0.0/session_completion.txt": "82a035cd46794f3ac5c283d462a7285bde98de522cb78aa74ea0023bf8b8dcf1",
+    "assets/prompts/rubric/zh-CN/1.0.0/session_stage.txt": "ab7030df6f4b914031ee8960a6bb96c5c44525bf301153da0cb1a1ed9399ff9f",
+    "assets/prompts/rubric/zh-CN/1.0.0/tes.txt": "ecc8189562bf52af5afc8d3b12a1ebf0aa52d62d81aee7a35639e81a632e85e0",
+    "assets/prompts/rubric/zh-CN/1.0.0/wai.txt": "f9a19e82f3a48ea6c92854bdd89c6a760df5d028c71d84af52f711a7509f9ee4"
+  }
+}
